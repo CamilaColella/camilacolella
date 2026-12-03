@@ -25,6 +25,7 @@
 .brand:hover { color: var(--c-ink); }
 .brand__name { font-family: var(--f-display); font-weight: 700; font-size: 1.125rem; letter-spacing: -0.01em; }
 .brand__role { font-size: var(--fs-xs); color: var(--c-muted); }
+@media (max-width: 29.99em) { .brand__role { display: none; } }
 
 .nav-toggle { display: none; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--sp-1); }

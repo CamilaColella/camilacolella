@@ -7,7 +7,7 @@ permalink: /casos/research-ops/
 short_title: Research Ops y escalabilidad de la investigación
 title: "Que la investigación sea una capacidad del equipo, no un pedido aislado"
 description: Caso de Research Ops. Manual de UX Research, plantillas, repositorio con taxonomía y criterios de calidad en una fintech; integración de research al roadmap Scrum en seguros; frameworks y workflows con IA en un laboratorio de cocreación.
-dek: En tres contextos distintos me encontré con el mismo problema: estudios que no se reutilizaban, pedidos que llegaban tarde y criterios que dependían de cada persona. Este caso reúne lo que diseñé para que la investigación sea trazable, consistente y conectada con las decisiones.
+dek: "En tres contextos distintos me encontré con el mismo problema: estudios que no se reutilizaban, pedidos que llegaban tarde y criterios que dependían de cada persona. Este caso reúne lo que diseñé para que la investigación sea trazable, consistente y conectada con las decisiones."
 card: Manual de UX Research, plantillas, repositorio con taxonomía, criterios de calidad e integración de research a la planificación Scrum. Distingo lo implementado de lo propuesto.
 capabilities: [research-ops]
 context: Fintech, seguros y consultoría · tres intervenciones
@@ -19,7 +19,7 @@ summary:
   decision: Qué estandarizar, qué dejar flexible y cómo integrar la investigación al ritmo de los equipos de producto sin volverla burocrática.
   contribution: Relevé cómo se investigaba, desarrollé y documenté el manual de UX Research, plantillas, repositorio y criterios, integré research a la planificación Scrum y diseño frameworks y workflows con IA en el Lab.
   method: Auditoría interna de estudios y entregables, diagnóstico de madurez por dimensión y diseño de un sistema de trabajo por etapas. Estandarizar sin diagnóstico suele producir plantillas que nadie usa.
-  outcome: Manual, plantillas, repositorio y prácticas de planificación desarrolladas. La reducción de retrabajo y la autonomía son observaciones cualitativas: no hay indicadores comparables de adopción.
+  outcome: "Manual, plantillas, repositorio y prácticas de planificación desarrolladas. La reducción de retrabajo y la autonomía son observaciones cualitativas: no hay indicadores comparables de adopción."
 toc:
   - { id: contexto, label: Contexto y problema }
   - { id: rol, label: Mi rol y alcance }

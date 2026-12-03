@@ -221,3 +221,17 @@
 @media (min-width: 64em) { .contact { grid-template-columns: 1.4fr 1fr; align-items: end; } }
 .contact h2 { font-size: var(--fs-h1); }
 .contact__mail { font-family: var(--f-display); font-size: clamp(1.25rem, 2vw + 0.8rem, 2rem); font-weight: 600; word-break: break-all; }
+.contact__phone { font-size: var(--fs-lead); font-weight: 600; }
+
+/* Trayectoria */
+.plain { list-style: none; padding: 0; }
+.plain > li + li { margin-top: var(--sp-2); }
+.edu-grid { display: grid; gap: var(--sp-8); }
+@media (min-width: 48em) { .edu-grid { grid-template-columns: 1fr 1fr; } }
+.edu > li { display: grid; gap: 2px; padding-block: var(--sp-3); border-top: var(--bw) solid var(--c-line); }
+.edu span { color: var(--c-muted); font-size: var(--fs-sm); }
+.edu-grid h2 { font-size: var(--fs-h3); margin-bottom: var(--sp-3); }
+.status-defs { display: grid; gap: var(--sp-2) var(--sp-4); }
+@media (min-width: 40em) { .status-defs { grid-template-columns: max-content 1fr; align-items: baseline; } }
+.status-defs dd { margin: 0 0 var(--sp-2); color: var(--c-ink-2); }
+.case-head + .section { padding-top: var(--sp-6); }

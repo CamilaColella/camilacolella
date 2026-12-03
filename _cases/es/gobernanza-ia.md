@@ -7,7 +7,7 @@ permalink: /casos/gobernanza-ia/
 short_title: Gobernanza y adopción de IA
 title: "Escalar IA exige diseñar cómo se decide: de un benchmark internacional a una gobernanza mínima viable"
 description: Caso de investigación estratégica. Desk research sobre gobernanza de IA en organizaciones avanzadas de América del Norte, revisión de NIST AI RMF, ISO/IEC 42001, principios OCDE y EU AI Act, y diseño de una oferta de adopción gobernada adaptada al contexto local.
-dek: El workshop ejecutivo sobre IA dejó una pregunta abierta: las organizaciones no se frenaban por la tecnología, sino por no tener una estructura para decidir, priorizar y controlar. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento aplicable a la realidad local.
+dek: "El workshop ejecutivo sobre IA dejó una pregunta abierta: las organizaciones no se frenaban por la tecnología, sino por no tener una estructura para decidir, priorizar y controlar. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento aplicable a la realidad local."
 card: Benchmark de organizaciones avanzadas, revisión de NIST AI RMF, ISO/IEC 42001, OCDE y EU AI Act, modelo de madurez y una propuesta de gobernanza mínima viable en fases. Implementación por validar.
 capabilities: [strategy-ai, market-research]
 context: Consultora tecnológica · investigación internacional para el diseño de oferta

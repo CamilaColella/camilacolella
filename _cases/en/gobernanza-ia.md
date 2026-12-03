@@ -1,0 +1,221 @@
+---
+lang: en
+ref: gobernanza-ia
+order: 10
+featured: false
+permalink: /en/cases/ai-governance/
+short_title: AI governance and adoption
+title: "Scaling AI means designing how decisions get made: from an international benchmark to minimum viable governance"
+description: "Strategic research case. Desk research on AI governance at advanced North American organizations, a review of NIST AI RMF, ISO/IEC 42001, the OECD principles and the EU AI Act, and the design of a governed adoption offering adapted to the local context."
+dek: "The executive AI workshop left an open question: organizations weren't held back by technology, but by having no structure to decide, prioritize and control. I researched how the most advanced organizations solve this and turned it into a support offering that fits local reality."
+card: A benchmark of advanced organizations, a review of NIST AI RMF, ISO/IEC 42001, OECD and the EU AI Act, a maturity model and a phased minimum viable governance proposal. Implementation still to be validated.
+capabilities: [strategy-ai, market-research]
+context: Technology consultancy · international research to design an offering
+role: Desk research, benchmark, synthesis and service proposal design
+status_type: recommendation
+status_label: Research done · consulting model proposed
+summary:
+  problem: Organizations were already using AI informally or in isolated pilots, but without criteria, owners or validation routes to scale with control.
+  decision: Whether the co-creation lab should offer AI governance support and with what scope, without promising certification or legal advice.
+  contribution: I did the desk research and benchmark, compared international frameworks, synthesized patterns and designed the governed adoption offering and how it applies to a typical financial sector client.
+  method: Exploratory desk research on public cases and reference frameworks, comparing mechanisms rather than structures, and translating them into usable tools.
+  outcome: A phased minimum viable governance proposal, with tools and outputs per stage. No implementation, certification or sale has been confirmed.
+toc:
+  - { id: context, label: Origin and question }
+  - { id: role, label: My role and scope }
+  - { id: maturity, label: Maturity levels }
+  - { id: benchmark, label: Benchmark }
+  - { id: frameworks, label: Reference frameworks }
+  - { id: model, label: Minimum viable governance }
+  - { id: offering, label: Adoption proposal }
+  - { id: results, label: Results and status }
+  - { id: reflection, label: Limitations and reflection }
+related: [workshop-ejecutivo-ia, portfolio-comercial, discovery-banca]
+og_image: /assets/og/en/gobernanza-ia.png
+---
+<section id="context" markdown="1">
+## Origin and question
+
+The analysis of the [executive workshop](/en/cases/executive-ai-workshop/) showed that AI adoption wasn't held back only by technical limits, but by a **lack of structure to decide, prioritize and control**. Leaders' question was shifting from "which tool do we use?" to "how do we structure this to scale without losing control?".
+
+I researched how the most advanced North American organizations structure AI governance, with a practical goal: turn the findings into input for the lab's offering.
+</section>
+
+<section id="role" markdown="1">
+## My role and scope
+
+<div class="role-split">
+<div><h3>My part</h3><ul><li>Exploratory desk research and a benchmark of public cases.</li><li>Review and comparison of international frameworks.</li><li>Synthesis of patterns and a maturity model.</li><li>Design of the governed adoption offering and its application to a typical client.</li></ul></div>
+<div><h3>Limits</h3><ul><li>The proposal is not legal advice and doesn't prepare for certification.</li><li>The typical client belongs to the financial ecosystem; its identity is omitted.</li><li>Market figures circulating about AI governance are not included because I couldn't verify their primary sources.</li></ul></div>
+</div>
+</section>
+
+<section id="maturity" markdown="1">
+## Maturity levels
+
+<figure class="artifact" aria-labelledby="g1-t">
+{% include artifact-head.html id="g1" kind="reconstruction" title="AI governance maturity model" question="Where does an organization start from, and what are the risks at each level?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Maturity model" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Level</th><th scope="col">Characteristics</th><th scope="col">Risks and impact</th></tr></thead>
+<tbody>
+<tr><th scope="row">Informal</th><td data-label="Characteristics">No policies, scattered use, no owners</td><td data-label="Risks">Use invisible to IT, Security or Compliance ("shadow AI"); inconsistency across areas</td></tr>
+<tr><th scope="row">Ad hoc</th><td data-label="Characteristics">One-off, reactive controls that depend on people</td><td data-label="Risks">Doesn't scale; creates bottlenecks</td></tr>
+<tr><th scope="row">Formal</th><td data-label="Characteristics">A full framework, defined roles, built into the lifecycle</td><td data-label="Risks">More trust and traceability; ability to scale and connect to value</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> placing each client before proposing anything, and avoiding recommending formal-level structures to organizations at the informal level. Reconstruction of the results presentation.</figcaption>
+</figure>
+
+The most frequent problems of ungoverned AI were consistent across sources: invisible tool use, duplicated initiatives with no owner, return that's impossible to measure because success criteria were never defined, and errors or bias that go unnoticed for lack of traceability.
+</section>
+
+<section id="benchmark" markdown="1">
+## Benchmark: compare mechanisms, not structures
+
+<figure class="artifact" aria-labelledby="g2-t">
+{% include artifact-head.html id="g2" kind="reconstruction" title="Reference cases and transferable lessons" question="What do the most mature organizations do differently, and what can be transferred?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Benchmark" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Organization (public case)</th><th scope="col">Lesson</th><th scope="col">Transferable mechanism</th></tr></thead>
+<tbody>
+<tr><th scope="row">JPMorgan Chase</th><td data-label="Lesson">In regulated industries, AI governance is integrated with risk, compliance, data and operational controls</td><td data-label="Mechanism">Integrate rather than build a parallel process</td></tr>
+<tr><th scope="row">Johnson &amp; Johnson</th><td data-label="Lesson">Maturity comes from reducing redundancy, prioritizing and assigning ownership</td><td data-label="Mechanism">A prioritized portfolio with owners</td></tr>
+<tr><th scope="row">Microsoft</th><td data-label="Lesson">Governance accompanies the development cycle; it isn't a final review</td><td data-label="Mechanism">Review from ideation</td></tr>
+<tr><th scope="row">Salesforce</th><td data-label="Lesson">Principles create value when they become guides and decisions</td><td data-label="Mechanism">Operational principles</td></tr>
+<tr><th scope="row">Accenture</th><td data-label="Lesson">Responsible AI requires leadership, risk assessment, controls and monitoring</td><td data-label="Mechanism">Continuous monitoring</td></tr>
+<tr><th scope="row">Walmart</th><td data-label="Lesson">To scale, correct use is built into platforms, permissions and flows</td><td data-label="Mechanism">Controls inside the tool</td></tr>
+</tbody>
+</table>
+</div>
+<h4 style="margin-top:1.5rem">Patterns of advanced organizations</h4>
+<ol class="flow-steps">
+<li><strong>They govern uses</strong>The focus is on the role AI plays in a process.</li>
+<li><strong>Control proportional to risk</strong>Not every case needs the same review.</li>
+<li><strong>Federated model</strong>Central criteria with distributed ownership.</li>
+<li><strong>Lifecycle</strong>From ideation to monitoring.</li>
+<li><strong>They start with internal uses</strong>They learn before exposing AI to customers.</li>
+</ol>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> extracting mechanisms that organizations with fewer resources can apply, instead of copying corporate structures. The organizations cited are public benchmark references, not clients.</figcaption>
+</figure>
+</section>
+
+<section id="frameworks" markdown="1">
+## Reference frameworks
+
+<figure class="artifact" aria-labelledby="g3-t">
+{% include artifact-head.html id="g3" kind="reconstruction" title="From international frameworks to usable tools" question="What does each framework contribute, and how does it become something a team can use?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Reference frameworks" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Framework</th><th scope="col">Contribution</th><th scope="col">Consulting translation</th></tr></thead>
+<tbody>
+<tr><th scope="row">NIST AI RMF</th><td data-label="Contribution">Organizes risk management in four functions: govern, map, measure and manage</td><td data-label="Translation">Risk, validation and monitoring criteria</td></tr>
+<tr><th scope="row">ISO/IEC 42001:2023</th><td data-label="Contribution">A certifiable AI management system</td><td data-label="Translation">A reference for operational maturity and audit</td></tr>
+<tr><th scope="row">OECD AI Principles</th><td data-label="Contribution">Transparency, accountability and responsible stewardship</td><td data-label="Translation">An ethical and organizational accountability frame</td></tr>
+<tr><th scope="row">EU AI Act</th><td data-label="Contribution">Classification by risk level</td><td data-label="Translation">Differentiated approval routes</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> defining the lab's value as a translator: turning frameworks into forms, matrices, checklists, approval routes and dashboards. Frameworks were used as references, not as a basis for certification.</figcaption>
+</figure>
+</section>
+
+<section id="model" markdown="1">
+## Minimum viable governance
+
+The core proposal was **minimum viable governance**: the smallest set of criteria, roles and routes that lets an organization adopt AI with control, adapted to its maturity. The sequence shows how a use case would move through that model.
+
+<figure class="artifact" aria-labelledby="g4-t">
+{% include artifact-head.html id="g4" kind="concept" title="A use case's path through minimum viable governance" question="What happens to an AI use idea from proposal to scale?" %}
+<div class="artifact__body">
+<div class="seq" data-seq data-label="A use case's path">
+<ol class="seq__steps">
+<li class="seq__step" data-title="Use case form">
+<h4 class="seq__title"><span class="n">1</span> Use case form</h4>
+<p class="seq__text">Every idea comes in with the same form: problem, process, data involved, users affected, owner and success criterion.</p>
+<div class="wf wf--desktop" style="max-width:36rem"><div class="wf__bar"><span>Form · use case</span><span>Example</span></div>
+<table class="wf-table"><tbody><tr><th scope="row">Problem</th><td>Classify internal requests</td></tr><tr><th scope="row">Data</th><td>Text with no personal data</td></tr><tr><th scope="row">Affects</th><td>Internal team</td></tr><tr><th scope="row">Owner</th><td>Business area</td></tr><tr><th scope="row">Success</th><td>Response time and accuracy</td></tr></tbody></table></div>
+</li>
+<li class="seq__step" data-title="Value and risk assessment">
+<h4 class="seq__title"><span class="n">2</span> Value and risk assessment</h4>
+<p class="seq__text">Two questions in parallel: how much value it brings and what risk it carries. Risk depends on the use, not the tool.</p>
+<div class="quad">
+<span class="quad__y">Risk of the use →</span>
+<div class="quad__grid">
+<div class="quad__cell"><h4>High risk · low value</h4><ul><li>Discard or redesign</li></ul></div>
+<div class="quad__cell quad__cell--hold"><h4>High risk · high value</h4><ul><li>Enhanced review</li></ul></div>
+<div class="quad__cell"><h4>Low risk · low value</h4><ul><li>Postpone</li></ul></div>
+<div class="quad__cell quad__cell--go"><h4>Low risk · high value</h4><ul><li>Pilot on the standard route</li></ul></div>
+</div>
+<span class="quad__x">Expected value →</span>
+</div>
+</li>
+<li class="seq__step" data-title="Approval route">
+<h4 class="seq__title"><span class="n">3</span> Proportionate approval route</h4>
+<p class="seq__text">The route depends on the quadrant. Control functions take part from the start, not at the end.</p>
+<div class="table-scroll" role="region" aria-label="Approval routes" tabindex="0"><table class="matrix matrix--stack"><thead><tr><th scope="col">Route</th><th scope="col">When</th><th scope="col">Who's involved</th></tr></thead><tbody>
+<tr><th scope="row">Standard</th><td data-label="When">Internal use, low risk</td><td data-label="Who">Case owner + central AI function</td></tr>
+<tr><th scope="row">Enhanced</th><td data-label="When">Sensitive data or customer impact</td><td data-label="Who">Adds Security, Architecture and Compliance</td></tr>
+<tr><th scope="row">Committee</th><td data-label="When">High risk and high value</td><td data-label="Who">Leadership with control functions</td></tr>
+</tbody></table></div>
+</li>
+<li class="seq__step" data-title="Pilot and follow-up">
+<h4 class="seq__title"><span class="n">4</span> Governed pilot and follow-up</h4>
+<p class="seq__text">The case is tested with an owner, value metrics and review. Only then is scaling decided.</p>
+<ol class="flow-steps"><li><strong>Pilot</strong>Narrow scope</li><li><strong>Metrics</strong>Value, not just usage</li><li><strong>Review</strong>Observed risks</li><li class="is-decision"><strong>Decision</strong>Scale, adjust or stop</li></ol>
+</li>
+</ol>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> showing clients that governance can enable rather than slow down. Conceptual prototype of the proposed tools; it isn't a system implemented at any organization.</figcaption>
+</figure>
+</section>
+
+<section id="offering" markdown="1">
+## Adoption proposal
+
+<figure class="artifact" aria-labelledby="g5-t">
+{% include artifact-head.html id="g5" kind="reconstruction" title="An incremental path to governed adoption" question="In what order to move forward, and what remains at the end of each stage?" %}
+<div class="artifact__body">
+<ol class="phases" style="--n:4">
+<li><strong>0 · Diagnosis</strong>Starting point, uses, risks and gaps<span class="ph-state">Output: current-state map</span></li>
+<li><strong>1 · Operating model</strong>Roles, responsibilities and interfaces<span class="ph-state">Output: model blueprint</span></li>
+<li><strong>2 · Business case</strong>Value, risk and investment for leadership<span class="ph-state">Output: executive narrative</span></li>
+<li><strong>3 · Prioritization</strong>Cases with the highest value and lowest relative risk<span class="ph-state">Output: prioritized backlog</span></li>
+<li><strong>4 · Approval of tools</strong>Criteria for use, approval and control<span class="ph-state">Output: tools matrix</span></li>
+<li><strong>5 · Governed pilots</strong>Test the model on real cases<span class="ph-state">Output: validated pilots</span></li>
+<li><strong>6 · Scaling</strong>Adjust and institutionalize<span class="ph-state">Output: 3, 6 and 12-month roadmap</span></li>
+</ol>
+<div class="table-scroll" role="region" aria-label="From and to" tabindex="0" style="margin-top:1rem">
+<table class="matrix"><caption>The shift the proposal aims for</caption><thead><tr><th scope="col">From</th><th scope="col">To</th></tr></thead><tbody>
+<tr><td>Scattered ideas</td><td>A prioritized portfolio</td></tr><tr><td>Isolated pilots</td><td>Cases with an owner, metrics and roadmap</td></tr><tr><td>Informal tools</td><td>Approved tools</td></tr><tr><td>Late controls</td><td>Risk assessment from the start</td></tr><tr><td>Usage metrics</td><td>Value metrics</td></tr><tr><td>Governance as a brake</td><td>Governance as an enabler</td></tr>
+</tbody></table></div>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> structuring a modular offering the client can contract stage by stage according to its maturity. Anonymized reconstruction of the application to a typical client. Pilots are a proposed stage.</figcaption>
+</figure>
+</section>
+
+<section id="results" markdown="1">
+## Results and status
+
+<ul class="outcomes">
+<li>{% include status.html type="delivered" %}<p>Desk research, benchmark, framework comparison, maturity model, operating model proposal and an incremental support roadmap.</p></li>
+<li>{% include status.html type="recommendation" %}<p>Position the lab in designing governed AI adoption models adapted to each client's maturity and operational reality.</p></li>
+<li>{% include status.html type="pending" %}<p>Implementation, certification, adoption or sale of the proposal have not been confirmed.</p></li>
+</ul>
+</section>
+
+<section id="reflection" markdown="1">
+## Limitations and reflection
+
+The benchmark relied on public information from large North American organizations. In Argentina those models can't be copied, because of regulatory, cultural and operational differences, but the same principles can guide the work. That's why the proposal starts with a diagnosis rather than a structure.
+
+This case shows how an exploratory finding from a workshop can become a line of research and a service proposal, with each step documented.
+</section>

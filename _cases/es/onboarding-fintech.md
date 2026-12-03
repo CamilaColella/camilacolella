@@ -28,6 +28,7 @@ toc:
   - { id: rol, label: Mi rol y alcance }
   - { id: metodo, label: Diseño metodológico }
   - { id: triangulacion, label: Triangulación }
+  - { id: mercado, label: Benchmark y mapa de experiencia }
   - { id: hallazgos, label: Hallazgos }
   - { id: diseno, label: De hallazgos a diseño }
   - { id: medicion, label: Hipótesis y medición }
@@ -76,6 +77,9 @@ Cada método respondía una parte distinta del problema. El orden importaba: pri
 <tr><th scope="row">Datos del funnel</th><td data-label="Método">Análisis de funnel por etapa</td><td data-label="Qué buscábamos">Dónde se concentraban las interrupciones.</td><td data-label="Por qué">Localiza el problema con datos de toda la población.</td></tr>
 <tr><th scope="row">Personas que completaron el alta</th><td data-label="Método">Entrevistas semiestructuradas</td><td data-label="Qué buscábamos">Qué dudas superaron y cómo las resolvieron.</td><td data-label="Por qué">Muestran estrategias de resolución, no solo dolores.</td></tr>
 <tr><th scope="row">Personas que abandonaron</th><td data-label="Método">Entrevistas semiestructuradas</td><td data-label="Qué buscábamos">Qué ocurrió en el momento de la interrupción.</td><td data-label="Por qué">Explican causas que el funnel no registra.</td></tr>
+<tr><th scope="row">Mercado</th><td data-label="Método">Benchmark de siete onboardings de billeteras y fintechs locales</td><td data-label="Qué buscábamos">Qué datos piden, qué muestran y qué habilitan antes de validar la identidad.</td><td data-label="Por qué">Separa lo que exige la regulación de lo que es una decisión de producto.</td></tr>
+<tr><th scope="row">Equipo de validación</th><td data-label="Método">Observación de tareas en el back office</td><td data-label="Qué buscábamos">Qué pasa del otro lado mientras la persona espera.</td><td data-label="Por qué">Explica demoras que el usuario vive como silencio.</td></tr>
+<tr><th scope="row">Conversación pública</th><td data-label="Método">Voz del usuario en redes y reportes de la industria</td><td data-label="Qué buscábamos">Quejas y expectativas sobre altas en apps financieras.</td><td data-label="Por qué">Amplía el rango de experiencias más allá de la muestra.</td></tr>
 <tr><th scope="row">Flujo completo</th><td data-label="Método">Tests moderados con think-aloud</td><td data-label="Qué buscábamos">Cómo se interpretaba cada pantalla y cada error.</td><td data-label="Por qué">Permite observar comprensión en el momento, no reconstruirla después.</td></tr>
 </tbody>
 </table>
@@ -105,6 +109,52 @@ El valor del estudio estuvo en **cruzar las fuentes**. Una señal del funnel se 
 </div>
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> priorizar fricciones con evidencia convergente y descartar explicaciones que aparecían en una sola fuente. Los textos sintetizan patrones; no son citas de participantes.</figcaption>
+</figure>
+</section>
+
+<section id="mercado" markdown="1">
+## Benchmark y mapa de experiencia
+
+La investigación partió de cuatro hipótesis: que la información poco clara provocaba abandono, que la extensión del flujo y la demora de la validación lo aumentaban, que la falta de ayuda visible impedía recuperarse de un error, y que la experiencia no tenía elementos diferenciales frente a otras billeteras. El benchmark y el mapa de experiencia sirvieron para ponerlas a prueba.
+
+<figure class="artifact" aria-labelledby="o2b-t">
+{% include artifact-head.html id="o2b" kind="anonymized" title="Benchmark de onboardings: qué se comparó" question="¿Qué prácticas del mercado podían reducir fricción sin tocar los controles obligatorios?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Dimensiones del benchmark" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Dimensión comparada</th><th scope="col">Qué se observó en el mercado</th><th scope="col">Implicancia para el producto</th></tr></thead>
+<tbody>
+<tr><th scope="row">Datos solicitados</th><td data-label="Mercado">Los requisitos regulatorios son similares; cambia cómo se explican</td><td data-label="Implicancia">El margen de mejora está en la explicación, no en quitar pasos</td></tr>
+<tr><th scope="row">Entrega de tarjeta física</th><td data-label="Mercado">Varias opciones la vuelven opcional o posponible</td><td data-label="Implicancia">Evaluar que deje de ser obligatoria en el alta</td></tr>
+<tr><th scope="row">Acceso antes de validar</th><td data-label="Mercado">Algunas apps habilitan funciones limitadas durante la espera</td><td data-label="Implicancia">Reducir la sensación de “app bloqueada”</td></tr>
+<tr><th scope="row">Indicador de progreso</th><td data-label="Mercado">Steppers con pasos nombrados</td><td data-label="Implicancia">Reemplazar una barra que casi no avanza</td></tr>
+<tr><th scope="row">Ayuda en contexto</th><td data-label="Mercado">Tooltips, glosarios y consejos para la foto del documento</td><td data-label="Implicancia">Explicar conceptos regulatorios y prevenir errores de carga</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> mostrar que otras opciones del mercado resolvían el mismo requisito con menos fricción. Anonimizado: no se nombran las apps comparadas ni se publican sus pantallas.</figcaption>
+</figure>
+
+<figure class="artifact" aria-labelledby="o2c-t">
+{% include artifact-head.html id="o2c" kind="reconstruction" title="Mapa de experiencia: dolores y oportunidades por etapa" question="¿Dónde se acumulaba la fricción y qué cambio respondía a cada dolor?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Mapa de experiencia" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Etapa</th><th scope="col">Dolor observado</th><th scope="col">Oportunidad</th></tr></thead>
+<tbody>
+<tr><th scope="row">Bienvenida</th><td data-label="Dolor">El carrusel inicial pasa demasiado rápido para leerlo</td><td data-label="Oportunidad">Carrusel controlado por la persona, tipo historias</td></tr>
+<tr><th scope="row">Datos personales</th><td data-label="Dolor">El requisito de mayoría de edad aparece recién al pedir la fecha de nacimiento</td><td data-label="Oportunidad">Anticipar requisitos antes de empezar</td></tr>
+<tr><th scope="row">Datos regulatorios</th><td data-label="Dolor">Conceptos como persona expuesta políticamente o sujeto obligado no se entienden</td><td data-label="Oportunidad">Tooltips y glosario en lenguaje claro</td></tr>
+<tr><th scope="row">Formulario</th><td data-label="Dolor">Varias pantallas seguidas sin feedback; la dirección se pide más de una vez</td><td data-label="Oportunidad">Stepper, autocompletado y no repetir datos</td></tr>
+<tr><th scope="row">Tarjeta</th><td data-label="Dolor">La tarjeta física es obligatoria para avanzar</td><td data-label="Oportunidad">Volverla opcional o posponible</td></tr>
+<tr><th scope="row">Foto del documento</th><td data-label="Dolor">Sin consejos previos ni explicación del error</td><td data-label="Oportunidad">Consejos antes de la foto y errores que digan cómo corregir</td></tr>
+<tr><th scope="row">Espera de validación</th><td data-label="Dolor">Pantalla de espera sin estado ni plazo</td><td data-label="Oportunidad">Estado visible y acceso limitado a la app mientras se valida</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> ordenar las mejoras alrededor de dos principios que salieron del mapa: <em>acompañar en el proceso</em> y <em>dar más control y flexibilidad</em>. Reconstrucción del mapa; no se publican los porcentajes de abandono por etapa, que son internos.</figcaption>
 </figure>
 </section>
 
@@ -141,7 +191,7 @@ Traduje los hallazgos en criterios de diseño para copy, feedback y estados del 
 <p class="seq__text">Criterio: todo error dice qué pasó, cómo resolverlo y ofrece una acción.</p>
 <div class="wf-row">
 <div class="wf" aria-label="Antes: patrón observado"><div class="wf__bar"><span>Antes · patrón observado</span><span>Paso 2</span></div><div class="wf__alert">Ocurrió un error. Intentá nuevamente.</div><div class="wf__btn">Reintentar</div></div>
-<div class="wf" aria-label="Después: dirección de diseño"><div class="wf__bar"><span>Después · hipótesis</span><span>Paso 2 de 4</span></div><div class="wf__alert"><strong>No pudimos leer la foto.</strong> Suele pasar con reflejos o poca luz.</div><ul><li>Apoyá el documento sobre una superficie oscura</li><li>Evitá el flash</li></ul><p class="wf__note">Causa + solución + acción</p><div class="wf__btn">Tomar otra foto</div></div>
+<div class="wf" aria-label="Después: dirección de diseño"><div class="wf__bar"><span>Después · hipótesis</span><span>Paso 2 de 4</span></div><div class="wf__alert"><strong>No pudimos leer la foto.</strong> Suele pasar con reflejos o poca luz.</div><ul><li>Apoyalo sobre un fondo liso</li><li>Evitá sombras y reflejos</li><li>Revisá que los datos se lean bien</li></ul><p class="wf__note">Causa + solución + acción</p><div class="wf__btn">Tomar otra foto</div></div>
 </div>
 </li>
 <li class="seq__step" data-title="Revisión en curso">

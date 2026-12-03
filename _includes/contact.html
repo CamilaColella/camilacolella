@@ -8,6 +8,7 @@
     </div>
     <div class="flow">
       <p><a class="contact__mail" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p><a class="contact__phone" href="tel:{{ site.phone_href }}">{{ site.phone }}</a></p>
       <div class="btn-row">
         <a class="btn btn--primary" href="{{ site.linkedin }}" target="_blank" rel="noopener">{{ t.linkedin }}<span class="visually-hidden"> {% if page.lang == "en" %}(opens in a new tab){% else %}(se abre en una pestaña nueva){% endif %}</span></a>
         <a class="btn btn--ghost" href="/assets/cv/camila-colella-cv-{{ page.lang }}.pdf">{{ t.cv }}</a>

@@ -71,6 +71,20 @@ Antes de elegir una dinámica, completo un brief con el cliente. Si alguna de es
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> detectar en preventa cuándo un pedido de workshop era en realidad una necesidad de investigación previa. Reconstrucción de la plantilla con ejemplos genéricos.</figcaption>
 </figure>
+
+Un ejemplo de preventa: una organización de salud quería "medir la experiencia digital". En lugar de proponer un tablero, propuse un plan en tres etapas que primero alinea qué medir y para qué, y solo después cómo.
+
+<figure class="artifact" aria-labelledby="l1b-t">
+{% include artifact-head.html id="l1b" kind="anonymized" title="Propuesta de preventa: métricas de experiencia en tres etapas" question="¿Cómo se convierte “queremos medir la experiencia” en un plan que UX y Tecnología puedan sostener?" %}
+<div class="artifact__body">
+<ol class="phases" style="--n:3">
+<li><strong>1. Diseño del framework</strong>Entrevistas con UX y revisión de herramientas; qué medir, en qué momento del recorrido y qué decisión habilita. Lab con IT para validar factibilidad<span class="ph-state">Output: framework consensuado</span></li>
+<li><strong>2. Lab en un flujo prioritario</strong>Journey y blueprint del servicio, priorización de pain points y definición de métricas con dueño y frecuencia<span class="ph-state">Output: caso de referencia</span></li>
+<li><strong>3. Roadmap de implementación</strong>Iniciativas de métricas, datos, procesos, gobierno y tableros, priorizadas por impacto, urgencia y factibilidad<span class="ph-state">Output: roadmap UX + IT</span></li>
+</ol>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> mostrar al cliente que medir experiencia es un acuerdo entre áreas antes que una herramienta, y empezar por un flujo acotado para demostrar valor. Propuesta anonimizada; no se publica si fue contratada.</figcaption>
+</figure>
 </section>
 
 <section id="seleccion" markdown="1">

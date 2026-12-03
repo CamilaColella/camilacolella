@@ -1,0 +1,111 @@
+---
+lang: en
+ref: home
+title: Camila Colella — UX Researcher · Product & Service Design
+seo_title: Camila Colella — UX Researcher · Product & Service Design
+description: UX Researcher based in Buenos Aires. I connect research, design, behavior and data to guide product, service and business decisions in fintech, banking, insurance and consulting.
+permalink: /en/
+og_image: /assets/og/en/home.png
+---
+{%- assign cases = site.cases | where: "lang", page.lang | sort: "order" -%}
+{%- assign featured = cases | where: "featured", true | sort: "featured_order" -%}
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="eyebrow">Camila Colella · UX Research · Product &amp; Service Design · Buenos Aires</p>
+      <h1>I connect research, design and data to decide what to build, what to change and <em>what not to do yet</em>.</h1>
+      <p class="lead">Since 2022 I have worked in fintech, banking, insurance and technology consulting. I frame the decision at stake, choose methods proportionate to the uncertainty, and turn evidence into flows, service systems, prioritization criteria and agreements between teams.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="#destacados">See featured cases</a>
+        <a class="btn btn--ghost" href="#contacto">Contact</a>
+      </div>
+    </div>
+    <aside class="hero__aside" aria-labelledby="busco-t">
+      <h2 id="busco-t">Roles where I add the most</h2>
+      <ul>
+        <li>Senior UX Researcher</li>
+        <li>Product Designer with a research and strategy focus</li>
+        <li>Service and Experience Designer</li>
+        <li>CX Strategy and Customer Insights</li>
+        <li>Research Ops and Design Strategy</li>
+      </ul>
+      <p>Psychology studies (in progress) · Native Spanish · English C1</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--alt" id="destacados" aria-labelledby="dest-t">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Featured cases</p>
+      <h2 id="dest-t">Four decisions, four ways of researching and designing.</h2>
+      <p class="lead">I chose these cases because they have the most complete evidence and, together, cover digital product, service, analytics and strategic facilitation. The rest are in the <a href="/en/cases/">full index</a>.</p>
+    </div>
+    <ol class="featured">
+      {%- for c in featured %}
+      <li>
+        <article class="feature">
+          <div class="feature__media">
+            <img src="/assets/og/en/{{ c.ref }}-thumb.webp" width="800" height="420" alt="" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">
+          </div>
+          <div>
+            <p class="feature__num">{{ forloop.index | prepend: "0" }} · {% for k in c.capabilities limit:2 %}{% assign cap = site.data.capabilities | where: "id", k | first %}{{ cap[page.lang] }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+            <h3><a href="{{ c.url }}">{{ c.title }}</a></h3>
+            <p>{{ c.card }}</p>
+            {% include status.html type=c.status_type label=c.status_label %}
+            <p class="feature__why"><strong>Why it’s here:</strong> {{ c.why }}</p>
+          </div>
+        </article>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="todos-t">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">All cases</p>
+      <h2 id="todos-t">Twelve projects, from product research to service strategy.</h2>
+      <p>Each case states what was measured, what was decided, what I delivered and what is still to be validated. <a href="/en/cases/">Browse by capability <span class="arrow" aria-hidden="true">→</span></a></p>
+    </div>
+    <ol class="case-list">
+      {%- for c in cases %}{% include case-row.html case=c %}{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="enfoque-t">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">How I work</p>
+      <h2 id="enfoque-t">The method comes after understanding the decision.</h2>
+    </div>
+    <ul class="principles">
+      <li><h3>I start with the decision</h3><p>Before proposing a method, I make explicit what the team has to decide, which alternatives exist and what evidence would change that decision.</p></li>
+      <li><h3>I size research to the risk</h3><p>A reversible decision doesn’t need the same study as an investment in a new channel. I adjust scope, sample and depth to the cost of being wrong.</p></li>
+      <li><h3>I separate what was observed from what was interpreted</h3><p>I distinguish data, patterns, interpretations and hypotheses, and state what can’t be inferred from a sample or a session.</p></li>
+      <li><h3>I design so it works without me</h3><p>Handbooks, taxonomies, routing rules and decision logs: the work has to be sustainable and reusable.</p></li>
+    </ul>
+    <p style="margin-top:var(--sp-6)"><a href="/en/how-i-work/">Read how I frame, size, triangulate and use AI <span class="arrow" aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="tray-t">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Experience</p>
+      <h2 id="tray-t">From onboarding operations to strategic consulting.</h2>
+      <p>My path started verifying users at a fintech. That operational grounding is still present in how I research and design processes.</p>
+    </div>
+    <ol class="growth">
+      <li><span class="period">2021 – 2022</span><strong>Operations and internal tools</strong><span>User verification, design of manual review flows and back office with IT and Product.</span></li>
+      <li><span class="period">2022 – 2023</span><strong>Product research</strong><span>Contextual observation, guerrilla testing, personas and JTBD in logistics and digital commerce.</span></li>
+      <li><span class="period">2023 – 2025</span><strong>Research, analytics and Research Ops</strong><span>Fintech onboarding, experimentation, behavioral analytics and standardizing research work.</span></li>
+      <li><span class="period">2025 – today</span><strong>Consulting, service and strategy</strong><span>Client discovery, listening systems, executive facilitation and offering design.</span></li>
+    </ol>
+    <p style="margin-top:var(--sp-6)"><a href="/en/experience/">See full experience and education <span class="arrow" aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+{% include contact.html %}

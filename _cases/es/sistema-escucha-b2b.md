@@ -9,7 +9,7 @@ short_title: Sistema de escucha y satisfacción B2B
 title: "Un pedido de encuesta convertido en sistema de escucha: CSAT, gestión del feedback y cierre del ciclo"
 description: Caso de CX y Service Design en una consultora B2B. Reencuadré un pedido de CSAT como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, taxonomía, reglas de derivación, automatizaciones y un piloto por validar.
 dek: El pedido inicial era medir la satisfacción de clientes con una encuesta. La investigación mostró que el problema no era la falta de un indicador, sino la falta de un circuito para escuchar, clasificar, derivar y cerrar el feedback. Diseñé ese sistema.
-card: Reencuadré un pedido de CSAT como sistema de escucha: blueprints AS-IS y TO-BE, momentos de medición, taxonomía, derivación, close-the-loop y automatizaciones. MVP diseñado; piloto pendiente.
+card: "Reencuadré un pedido de CSAT como sistema de escucha: blueprints AS-IS y TO-BE, momentos de medición, taxonomía, derivación, close-the-loop y automatizaciones. MVP diseñado; piloto pendiente."
 why: es el caso más completo de Service Design y CX, y muestra cómo paso de un diagnóstico a un modelo operativo con responsables.
 capabilities: [cx-service-design, facilitation, research-ops]
 context: Consultora tecnológica B2B · proyecto interno de Operaciones
@@ -21,7 +21,7 @@ summary:
   decision: Si alcanzaba con una encuesta de CSAT o había que diseñar un circuito completo de escucha y gestión, y cómo implementarlo sin sobrecargar a los equipos.
   contribution: Investigué el circuito actual con líderes y referentes operativos, facilité workshops, diseñé la arquitectura de escucha, instrumentos, taxonomía, reglas de derivación, automatizaciones y el plan de MVP, simulacro y piloto.
   method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables. Una encuesta sin circuito de gestión mide sin cambiar nada.
-  outcome: El sistema está diseñado y el MVP definido. Simulacro y piloto pendientes: todavía no hay resultados de satisfacción, cobertura ni retención medidos.
+  outcome: "El sistema está diseñado y el MVP definido. Simulacro y piloto pendientes: todavía no hay resultados de satisfacción, cobertura ni retención medidos."
 toc:
   - { id: contexto, label: Contexto y problema }
   - { id: decision, label: La decisión en juego }
@@ -208,29 +208,58 @@ La decisión central de diseño fue **separar dos tipos de escucha** que respond
 <section id="instrumentos" markdown="1">
 ## Instrumentos
 
+La encuesta tenía que servir a dos públicos del cliente que evalúan cosas distintas: quien decide la contratación y quien trabaja día a día con el equipo. La solución fue **una estructura común con una pregunta que cambia según el rol**.
+
 <figure class="artifact" aria-labelledby="e5-t">
-{% include artifact-head.html id="e5" kind="concept" title="Instrumento de escucha operativa" question="¿Cómo combinar una medición comparable con información que permita actuar?" %}
+{% include artifact-head.html id="e5" kind="reconstruction" title="Encuesta CSAT por rol" question="¿Cómo comparar entre cuentas y, a la vez, escuchar a perfiles que valoran cosas distintas?" %}
 <div class="artifact__body">
-<div class="wf-row">
-<div class="wf wf--desktop" aria-label="Prototipo de encuesta">
-<div class="wf__bar"><span>Encuesta · hito de proyecto</span><span>3 preguntas</span></div>
-<div class="wf__block"><strong>1.</strong> En general, ¿qué tan satisfecho estás con el servicio en esta etapa? <br><span class="muted">Escala de 1 a 5 · obligatoria</span></div>
-<div class="wf__block"><strong>2.</strong> ¿Qué es lo que más influyó en tu respuesta? <br><span class="muted">Respuesta abierta · opcional</span></div>
-<div class="wf__block"><strong>3.</strong> ¿Hay algo que necesites que revisemos? <br><span class="muted">Problema · Necesidad nueva · Reconocimiento · Nada por ahora</span></div>
-<p class="wf__note">La pregunta 3 clasifica la señal en origen y activa la derivación</p>
+<div class="table-scroll" role="region" aria-label="Estructura de la encuesta" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">#</th><th scope="col">Decisor</th><th scope="col">Referente operativo</th><th scope="col">Respuesta</th></tr></thead>
+<tbody>
+<tr><th scope="row">P1</th><td data-label="Decisor">Satisfacción general con el servicio en el período</td><td data-label="Referente">Igual</td><td data-label="Respuesta">Escala de 1 a 5</td></tr>
+<tr><th scope="row">P2</th><td data-label="Decisor">Aspectos que más influyeron en la valoración</td><td data-label="Referente">Igual</td><td data-label="Respuesta">Obligatoria · formato en prueba A/B</td></tr>
+<tr><th scope="row">P3</th><td data-label="Decisor">Satisfacción con los resultados obtenidos</td><td data-label="Referente">Satisfacción con los conocimientos técnicos del equipo</td><td data-label="Respuesta">Escala de 1 a 5</td></tr>
+<tr><th scope="row">P4</th><td data-label="Decisor">Satisfacción con el seguimiento de la persona responsable de la cuenta</td><td data-label="Referente">Igual</td><td data-label="Respuesta">Escala de 1 a 5</td></tr>
+<tr><th scope="row">P5</th><td data-label="Decisor">Algo más sobre la valoración</td><td data-label="Referente">Igual</td><td data-label="Respuesta">Opcional · texto libre</td></tr>
+</tbody>
+</table>
 </div>
-<div class="flow">
-<h4>Decisiones de diseño del instrumento</h4>
-<ul>
-<li><strong>Escala única</strong> para comparar entre momentos y cuentas.</li>
-<li><strong>Una pregunta abierta</strong> para entender el porqué sin alargar la encuesta.</li>
-<li><strong>Autoclasificación</strong> de la señal para derivar sin depender de una lectura manual previa.</li>
-<li><strong>Brevedad</strong>: en B2B responde una persona con poco tiempo, varias veces al año.</li>
-</ul>
+<div class="compare" style="margin-top:1rem">
+<div><h4>Decisiones de diseño</h4><ul>
+<li><strong>Indicador en porcentaje, no en promedio.</strong> El promedio esconde al cliente que puso un 1: cinco respuestas de 5, 5, 5, 5 y 1 promedian 4,2.</li>
+<li><strong>P4 sin siglas internas ni nombres.</strong> El cliente no conoce la sigla del rol y la pregunta busca entender qué valora del seguimiento, no evaluar a una persona.</li>
+<li><strong>De 2 a 4 minutos.</strong> En B2B responde gente con poco tiempo, varias veces al año.</li>
+</ul></div>
+<div class="after"><h4>Tres formatos para P2, a probar</h4><ul>
+<li><strong>Selección múltiple:</strong> rápida y con “Otro”, pero no distingue si un aspecto pesó a favor o en contra.</li>
+<li><strong>Abierta:</strong> da matices, pero cuesta más y se superpone con P5.</li>
+<li><strong>Cuadro de influencia:</strong> explicita el peso de cada aspecto, pero obliga a completar todas las filas y se lee peor en el celular.</li>
+</ul></div>
 </div>
 </div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> acordar un instrumento corto y comparable que también distingue lo que valora cada rol. Reconstrucción: las preguntas están parafraseadas y se omiten nombres internos.</figcaption>
+</figure>
+
+<figure class="artifact" aria-labelledby="e5b-t">
+{% include artifact-head.html id="e5b" kind="reconstruction" title="Por qué cada regla se definió así" question="¿Qué evidencia sostiene cada decisión de la medición?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Decisiones y fundamentos" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Decisión</th><th scope="col">Fundamento</th><th scope="col">Fuente</th></tr></thead>
+<tbody>
+<tr><th scope="row">La invitación la firma la persona que lleva la cuenta</th><td data-label="Fundamento">Un remitente conocido aumenta la respuesta</td><td data-label="Fuente">Investigación secundaria sobre motivación a responder</td></tr>
+<tr><th scope="row">Aviso previo al cliente</th><td data-label="Fundamento">El cliente espera la encuesta y sabe quién la pide y para qué</td><td data-label="Fuente">Investigación secundaria</td></tr>
+<tr><th scope="row">Un solo recordatorio, sin incentivos</th><td data-label="Fundamento">El segundo recordatorio suma poco; en ejecutivos, los incentivos no mejoran la respuesta</td><td data-label="Fuente">Investigación secundaria</td></tr>
+<tr><th scope="row">Contacto rápido ante una nota baja</th><td data-label="Fundamento">Pocos clientes creen que su feedback se usa: cerrar el ciclo es lo que lo vuelve creíble</td><td data-label="Fuente">Reportes públicos de la industria</td></tr>
+<tr><th scope="row">Medir cobertura de cuentas, no solo respuestas</th><td data-label="Fundamento">Más respuestas no significa escuchar a más clientes</td><td data-label="Fuente">Criterio metodológico</td></tr>
+<tr><th scope="row">Preguntar en forma directa</th><td data-label="Fundamento">La ausencia de reclamos o la renovación se leían como satisfacción</td><td data-label="Fuente">Diagnóstico propio (fase 1)</td></tr>
+<tr><th scope="row">No atar el % CSAT a la evaluación de desempeño</th><td data-label="Fundamento">Incentiva elegir contactos conformes y no registrar lo negativo, y sesga la medición</td><td data-label="Fuente">Criterio metodológico</td></tr>
+</tbody>
+</table>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> probar con stakeholders un instrumento corto que sirviera a la vez para medir y para gestionar. Prototipo conceptual; las preguntas reproducen la lógica del instrumento, no su redacción exacta.</figcaption>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> responder con fundamentos a cada “¿por qué así?” de los stakeholders. Reconstrucción del anexo de decisiones; se omiten las cifras de terceros.</figcaption>
 </figure>
 </section>
 
@@ -270,14 +299,20 @@ La taxonomía permite que todas las señales se lean con el mismo criterio. Las 
 </div>
 </form>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> acordar en workshop quién es responsable de cada señal y qué significa "cerrado", incluida la detección de oportunidades comerciales. Reconstrucción de la matriz de reglas; los nombres de áreas están generalizados y los plazos no se publican.</figcaption>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> acordar en workshop quién es responsable de cada señal y qué significa "cerrado", incluida la detección de oportunidades comerciales. Reconstrucción de la matriz de reglas; los nombres de áreas están generalizados. En el MVP, una nota de 1 o 2 o un comentario negativo genera un caso asignado en el momento, con contacto al cliente en 48 horas hábiles; si el mismo problema aparece en tres o más cuentas, pasa al tablero de acciones de mejora.</figcaption>
 </figure>
 </section>
 
 <section id="automatizacion" markdown="1">
 ## Automatización y tableros
 
-Para que el sistema no dependiera de la memoria de las personas, especifiqué un workflow automatizado sobre las herramientas que la organización ya usaba: encuestas, el gestor de proyectos y el CRM.
+Para que el sistema no dependiera de la memoria de las personas, especifiqué un workflow automatizado sobre las herramientas que la organización ya usaba: formularios, planillas, el gestor de proyectos y el CRM, conectados por un único script. Cinco criterios ordenaron el diseño:
+
+1. **Un dato se carga una sola vez, en un solo lugar.** Cada dato tiene una fuente de verdad y un responsable.
+2. **Las fechas disparan las tareas, no la memoria.** Mediciones, seguimientos y cierres se calculan desde las fechas del servicio.
+3. **Cada aviso llega a quien tiene que actuar**, con fecha límite, el link correcto y un texto sugerido.
+4. **La intervención manual queda donde aporta criterio:** conversar con el cliente, decidir una derivación, contarle qué se hizo.
+5. **Sin herramientas nuevas con costo**, para que la adopción no dependa de una compra.
 
 <figure class="artifact" aria-labelledby="e7-t">
 {% include artifact-head.html id="e7" kind="concept" title="Workflow de automatización (diseñado, no implementado)" question="¿Qué pasos puede ejecutar el sistema y cuáles requieren una persona?" %}
@@ -327,9 +362,9 @@ Para que el sistema no dependiera de la memoria de las personas, especifiqué un
 <li class="done"><strong>Diagnóstico</strong>Entrevistas, affinity, blueprint AS-IS<span class="ph-state">Realizado</span></li>
 <li class="done"><strong>Diseño del sistema</strong>TO-BE, arquitectura, instrumentos, taxonomía y reglas<span class="ph-state">Realizado</span></li>
 <li class="done"><strong>MVP definido</strong>Alcance mínimo, automatización y vistas<span class="ph-state">Especificado</span></li>
-<li class="next"><strong>Simulacro</strong>Probar el circuito completo con casos ficticios<span class="ph-state">Planificado</span></li>
-<li class="next"><strong>Piloto</strong>Cuentas seleccionadas, medir respuesta y cierre<span class="ph-state">Pendiente</span></li>
-<li><strong>Escala</strong>Ajustes y extensión a la cartera<span class="ph-state">Pendiente</span></li>
+<li class="next"><strong>Simulacro interno</strong>Personas internas y una base acotada de clientes responden; se prueban alertas y capacitación<span class="ph-state">Planificado</span></li>
+<li class="next"><strong>Piloto</strong>Medición base en 8 a 12 cuentas, al menos 2 por modalidad de servicio<span class="ph-state">Pendiente</span></li>
+<li><strong>Fase escalada</strong>Fichas de feedback en inicio, seguimiento y cierre, mediciones por hito y extensión a la cartera<span class="ph-state">Pendiente</span></li>
 </ol>
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> acordar que la validación sería del circuito completo y no solo del envío de la encuesta: el simulacro prueba derivación, responsables y cierre antes de involucrar clientes.</figcaption>

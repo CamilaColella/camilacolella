@@ -8,18 +8,18 @@ permalink: /casos/workshop-ejecutivo-ia/
 short_title: Workshop ejecutivo sobre adopción de IA
 title: "Antes de hablar de soluciones de IA, ayudar a ejecutivos a nombrar su problema"
 description: Caso de facilitación estratégica e investigación. Desk research sobre tensiones ejecutivas, diseño de un workshop con líderes de tecnología, análisis temático de su producción y traducción de barreras de adopción de IA en oportunidades de servicio.
-dek: Un encuentro con líderes de tecnología y producto de distintas industrias tenía dos objetivos a la vez: aportar valor a los participantes y abrir conversaciones comerciales. Preparé el desk research, participé en el diseño y la facilitación, y analicé lo producido para convertir barreras de adopción de IA en hipótesis de servicio.
+dek: "Un encuentro con 20 líderes de tecnología y producto de distintas industrias tenía dos objetivos a la vez: aportar valor a los participantes y abrir conversaciones comerciales. Hice la investigación que adaptó necesidades, preocupaciones, estilos de comunicación y tendencias sobre IA al tipo de público, y la traduje en el contenido, la presentación y las dinámicas del workshop."
 card: Desk research, diseño de consignas y dinámicas (Iceberg, Primer paso y Palanca), análisis temático y síntesis comercial. Hallazgos exploratorios, oportunidades por validar.
 why: muestra el proceso completo de una facilitación estratégica, desde la investigación previa hasta la aplicación comercial, con límites de inferencia explícitos.
 capabilities: [facilitation, strategy-ai, market-research]
-context: Encuentro B2B con líderes de tecnología y producto de distintas industrias, organizado junto a un proveedor tecnológico
-role: Desk research, co-diseño y co-facilitación, análisis temático y síntesis
+context: Encuentro B2B con 20 líderes de tecnología y producto de distintas industrias, organizado junto a un proveedor tecnológico
+role: Investigación de audiencia, diseño de contenido y dinámicas, co-facilitación y síntesis
 status_type: recommendation
 status_label: Análisis completado · oportunidades por validar
 summary:
   problem: Las conversaciones sobre IA con ejecutivos suelen quedarse en herramientas. El encuentro necesitaba que los participantes formularan sus propios problemas sin sentirse expuestos frente a competidores.
   decision: Qué propuesta de acompañamiento ofrecer después del encuentro y cómo diseñar futuras experiencias de cocreación con perfiles ejecutivos.
-  contribution: Preparé el desk research sobre tensiones ejecutivas, participé en el diseño de consignas y dinámicas y en la facilitación, y analicé la producción para el informe final.
+  contribution: Hice la investigación que adaptó los hallazgos sobre necesidades, preocupaciones, tipo de comunicación y tendencias de IA al público, y la traduje en el contenido del workshop, la presentación y las dinámicas. Participé en la facilitación y en la síntesis para el informe final.
   method: Desk research para anticipar tensiones, dinámicas de baja exposición para producir evidencia en vivo y análisis temático comparando acciones grupales e individuales.
   outcome: Lectura exploratoria de barreras de adopción y cinco tipos de acompañamiento como hipótesis de servicio. Motivó una investigación sobre gobernanza de IA. No hay conversiones comerciales verificadas.
 toc:
@@ -39,7 +39,7 @@ og_image: /assets/og/es/workshop-ejecutivo-ia.png
 <section id="contexto" markdown="1">
 ## Contexto y objetivos
 
-El laboratorio de cocreación de la consultora organizó, junto a un proveedor tecnológico, un workshop presencial con líderes de tecnología y producto de organizaciones de distintas industrias. El tema era la adopción de inteligencia artificial.
+El laboratorio de cocreación de la consultora organizó, junto a un proveedor tecnológico, un workshop presencial con 20 líderes de tecnología y producto de organizaciones de distintas industrias. El tema era la adopción de inteligencia artificial.
 
 El encuentro tenía **dos objetivos que podían tensionarse**:
 
@@ -53,8 +53,8 @@ Si la sesión se percibía como una presentación comercial, se perdían ambos. 
 ## Mi rol y el del equipo
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Preparé el desk research sobre desafíos ejecutivos en Argentina y Latinoamérica, con preguntas disparadoras y recomendaciones para la facilitación.</li><li>Participé en el diseño de consignas y dinámicas.</li><li>Participé en la facilitación presencial.</li><li>Analicé la producción del workshop y armé la síntesis para el informe final.</li></ul></div>
-<div><h3>Trabajo colectivo</h3><ul><li>El diseño de la experiencia y la facilitación fueron trabajo del equipo del laboratorio.</li><li>La relación con el proveedor tecnológico y el seguimiento comercial estuvieron a cargo de otras áreas.</li></ul></div>
+<div><h3>Mi parte</h3><ul><li>Hice la investigación sobre necesidades, preocupaciones, estilos de comunicación y tendencias de IA de líderes en Argentina y Latinoamérica.</li><li>Adapté esos hallazgos al público: definí el contenido, la presentación y las dinámicas del workshop, con preguntas disparadoras y recomendaciones para la facilitación.</li><li>Participé en la facilitación presencial.</li><li>Analicé la producción del workshop y armé la síntesis para el informe final.</li></ul></div>
+<div><h3>Trabajo colectivo</h3><ul><li>La facilitación y la producción del encuentro fueron trabajo compartido con el equipo del laboratorio.</li><li>La relación con el proveedor tecnológico y el seguimiento comercial estuvieron a cargo de otras áreas.</li></ul></div>
 </div>
 </section>
 
@@ -181,7 +181,7 @@ Después del encuentro analicé tres fuentes: el pulso en vivo, las acciones gru
 <li><strong>Hipótesis</strong>Tipos de acompañamiento</li>
 </ol>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada recomendación pudiera rastrearse hasta lo producido en sala. Las cantidades de participantes y acciones relevadas se publicarán cuando estén verificadas.</figcaption>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada recomendación pudiera rastrearse hasta lo producido en sala. Participaron 20 líderes; las cantidades de acciones relevadas no se publican.</figcaption>
 </figure>
 </section>
 

@@ -19,7 +19,7 @@ summary:
   decision: Cómo rediseñar la siguiente sesión para que los equipos técnicos la reconocieran como útil y participaran sin que la conversación quedara dominada por jerarquías.
   contribution: Diagnostiqué la brecha de interpretación, hice un mini desk research sobre gestión del cambio, dependency mapping y facilitación, y rediseñé encuadre, lenguaje, dinámicas y outputs.
   method: Análisis de la audiencia y de la sesión previa, desk research en fuentes de práctica (gestión del cambio, equipos IT ágiles, facilitación) y rediseño con matrices y rondas estructuradas.
-  outcome: Rediseño documentado y propuesto. La reducción de bloqueos o retrabajo es una hipótesis de valor: no hay mediciones de implementación.
+  outcome: "Rediseño documentado y propuesto. La reducción de bloqueos o retrabajo es una hipótesis de valor: no hay mediciones de implementación."
 toc:
   - { id: contexto, label: Contexto y problema }
   - { id: rol, label: Mi rol y alcance }
