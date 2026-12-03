@@ -1,4 +1,5 @@
 ---
+layout: null
 # Hoja de estilos única generada a partir de módulos en _includes/css/
 ---
 {% include css/tokens.css %}
