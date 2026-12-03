@@ -42,7 +42,7 @@ og_image: /assets/og/en/research-ops.png
 
 Research Ops is the least visible part of research work: how studies are requested and planned, where findings end up and how they connect to decisions. When that isn't solved, every study starts from scratch.
 
-This case brings together **three separate interventions**, presented together because they answer the same problem:
+These are **three interventions** in different teams that responded to the same problem:
 
 - **Fintech:** UX Research handbook, templates, repository and tracking dashboards for the Experience team.
 - **Insurance:** embedding research in Scrum teams' planning.
@@ -54,7 +54,7 @@ This case brings together **three separate interventions**, presented together b
 
 <div class="role-split">
 <div><h3>My part</h3><ul><li>I ran an internal audit of studies, deliverables and workflows.</li><li>I wrote and documented the UX Research handbook with processes, methods by type of question and quality criteria.</li><li>I designed templates, the repository taxonomy and dashboards linking studies to metrics.</li><li>I embedded research planning in Scrum teams' roadmap.</li><li>I design AI-assisted frameworks and workflows for the Lab.</li></ul></div>
-<div><h3>What I distinguish</h3><ul><li><strong>Implemented:</strong> handbook, templates and repository at the fintech; research in Scrum planning in insurance.</li><li><strong>Designed or partly in use:</strong> AI-assisted frameworks and workflows at the Lab.</li><li><strong>Not documented:</strong> a formal intake and prioritization process. It appears as a need in the diagnosis, not as an implemented component.</li></ul></div>
+<div><h3>What was implemented</h3><ul><li><strong>Implemented:</strong> handbook, templates and repository at the fintech; research in Scrum planning in insurance.</li><li><strong>Designed or partly in use:</strong> AI-assisted frameworks and workflows at the Lab.</li><li><strong>Not documented:</strong> a formal intake and prioritization process. It appears as a need in the diagnosis, not as an implemented component.</li></ul></div>
 </div>
 </section>
 
@@ -143,7 +143,7 @@ This case brings together **three separate interventions**, presented together b
 <section id="agile" markdown="1">
 ## Embedding research in Scrum
 
-In insurance, the problem lay in the **timing** of studies more than their quality: requests arrived once the solution was already decided. Bringing research into planning made it possible to anticipate questions.
+In insurance, research requests arrived once the solution was already decided. Once research was part of the teams' planning, questions started to come up earlier.
 
 <figure class="artifact" aria-labelledby="r4-t">
 {% include artifact-head.html id="r4" kind="illustrative" title="Research within the planning cycle" question="When in the cycle does a research question need to come in to arrive on time?" %}
@@ -166,7 +166,7 @@ In insurance, the problem lay in the **timing** of studies more than their quali
 <section id="ai" markdown="1">
 ## AI-assisted workflows
 
-At the co-creation lab I integrate skills, agents and automations into research, analysis and knowledge management. The rule: **AI handles repeatable tasks and a person makes the methodological decisions**.
+At the co-creation lab I integrate skills, agents and automations into research, analysis and knowledge management. AI handles the repeatable tasks; **a person makes the methodological decisions**.
 
 <figure class="artifact" aria-labelledby="r5-t">
 {% include artifact-head.html id="r5" kind="illustrative" title="Where AI assists and where a person reviews" question="How do you use AI in synthesis without losing rigor or traceability?" %}
@@ -203,5 +203,5 @@ At the co-creation lab I integrate skills, agents and automations into research,
 
 The main limitation is measurement: I designed the system but didn't measure its adoption with indicators. Today I would include two simple metrics from the start: the share of studies with a complete plan and the number of findings reused per quarter.
 
-For people to use a Research Ops system, **it has to save them work**. That's why each component starts from a problem in the diagnosis rather than from an ideal maturity model.
+Each component came from a specific problem in the diagnosis, so that it would save someone work.
 </section>

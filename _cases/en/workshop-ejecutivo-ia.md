@@ -45,12 +45,12 @@ og_image: /assets/og/en/workshop-ejecutivo-ia.png
 
 The consultancy's co-creation lab, together with a technology vendor, organized an in-person workshop with 20 technology and product leaders from organizations in different industries. The topic was AI adoption.
 
-The session had **two goals that could pull against each other**:
+The session had **two goals that could clash**:
 
 - **Internal:** improve the ability to design workshops that show the value of co-creation.
 - **Commercial:** learn participants' interests, maturity and support needs.
 
-If the session felt like a sales pitch, both goals would be lost. The design had to produce real value for attendees and, at the same time, useful evidence for the consultancy.
+If the session felt like a sales pitch, neither goal would be met. It had to be useful to attendees and, at the same time, give the consultancy useful information.
 </section>
 
 <section id="role" markdown="1">
@@ -125,7 +125,7 @@ Three design decisions responded to the audience: little time, high exposure to 
 <section id="activities" markdown="1">
 ## Activities in the room
 
-The session combined a live poll, to level the room, with three activities that moved from the surface of the problem to action.
+The session opened with a live poll, to level the group, and continued with three activities that went from the problem to action.
 
 <figure class="artifact" aria-labelledby="w3-t">
 {% include artifact-head.html id="w3" kind="reconstruction" title="Iceberg, First step and Lever" question="How do you move from visible complaints to underlying conditions, and then to actions?" %}
@@ -192,7 +192,7 @@ After the session I analyzed three sources: the live poll, the group actions and
 <section id="findings" markdown="1">
 ## Findings and evidence level
 
-The main insight was that the opportunity lay in **helping organizations move from experimentation to governed, measurable adoption**, more than in selling AI as a solution.
+The main opportunity was **supporting organizations as they move from experimentation to governed, measurable adoption**.
 
 <figure class="artifact" aria-labelledby="w5-t">
 {% include artifact-head.html id="w5" kind="reconstruction" title="Patterns and the scope of each claim" question="What can and can't be claimed from a workshop?" %}
@@ -254,7 +254,7 @@ The main insight was that the opportunity lay in **helping organizations move fr
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-The workshop format produces rich but biased evidence: those who take part are the ones who accepted the invitation, in a setting organized by vendors. That's why the analysis was presented as an exploratory reading and not as a market diagnosis.
+A workshop yields a lot of information, but it is biased: those who take part are the ones who accepted the invitation, in a setting organized by vendors. That's why the analysis was presented as an exploratory reading and not as a market diagnosis.
 
-In a session with commercial goals, **forcing the sale puts the commercial goal at risk**. It worked better to let each participant put their own problem into words.
+For the commercial side, it worked better to let each participant put their own problem into words than to present them with a solution.
 </section>

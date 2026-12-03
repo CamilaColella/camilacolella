@@ -81,7 +81,7 @@ Antes de recomendar, separé qué podía y qué no podía concluirse de cada fue
 <section id="proceso" markdown="1">
 ## De señales a oferta
 
-El razonamiento avanzó en cuatro pasos. Podés recorrerlos uno por uno o ver todos juntos.
+El análisis siguió cuatro pasos.
 
 <figure class="artifact" aria-labelledby="pc2-t">
 {% include artifact-head.html id="pc2" kind="illustrative" title="De señales de mercado a arquitectura de servicios" question="¿Cómo se pasa de lo que muestra el mercado a una oferta que un comprador entienda?" %}

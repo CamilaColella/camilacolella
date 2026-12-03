@@ -51,7 +51,7 @@ Before this role I worked as an onboarding agent at another fintech, verifying u
 
 <div class="role-split">
 <div><h3>My part</h3><ul><li>I took part in building and designing the back office for reviewers, with IT and Product.</li><li>I designed and planned manual verification flows and processes.</li><li>I worked with Support on cases that required contacting the user.</li></ul></div>
-<div><h3>How to read this case</h3><ul><li>It was a three-month role in 2022, at the start of my career.</li><li>There was no formal usability study. The flows and wireframes on this page are illustrative reconstructions with fictitious data.</li></ul></div>
+<div><h3>Scope</h3><ul><li>It was a three-month role in 2022, at the start of my career.</li><li>There was no formal usability study. The flows and wireframes on this page are illustrative reconstructions with fictitious data.</li></ul></div>
 </div>
 </section>
 
@@ -119,7 +119,7 @@ Explicit states keep an application from ending up in limbo. Each transition has
 <section id="exceptions" markdown="1">
 ## Alternative cases and exceptions
 
-In manual review, the happy path is the least frequent. That's why we worked exceptions into the main flow.
+In manual review, exceptions are the most common case, so we worked them into the main flow.
 
 <figure class="artifact" aria-labelledby="b3-t">
 {% include artifact-head.html id="b3" kind="illustrative" title="Exceptions matrix" question="What does the team do when an application doesn't fit the expected flow?" %}
@@ -192,7 +192,7 @@ The tool had to fit the task: find the next case, have the information needed to
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-This is an early case with a limited scope. I include it because that's where I learned to look at the internal process **behind every screen the user sees**, which also gets designed. That frontstage and backstage view is what I later used in onboarding research and in service design.
+This is an early case with a limited scope. I include it because that's where I started looking at the internal process **behind what the user sees**, something I later used in onboarding research and in service design.
 
 Today I would add validation with reviewers on prototypes and a time-per-state log to measure where applications pile up.
 </section>

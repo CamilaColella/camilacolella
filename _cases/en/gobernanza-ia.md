@@ -7,7 +7,7 @@ permalink: /en/cases/ai-governance/
 short_title: AI governance and adoption
 title: "Minimum viable AI governance based on an international benchmark"
 description: "Strategic research case. Desk research on AI governance at advanced North American organizations, a review of NIST AI RMF, ISO/IEC 42001, the OECD principles and the EU AI Act, and the design of a governed adoption offering adapted to the local context."
-dek: "After the executive AI workshop, a question remained open. What held organizations back was the lack of a structure to decide, prioritize and control, more than the technology. I researched how the most advanced organizations solve this and turned it into a support offering that fits local reality."
+dek: "The executive AI workshop showed that organizations were held back less by technology than by the lack of a structure to decide, prioritize and control its use. I researched how the most advanced organizations handle this and turned it into a support offering for the local context."
 card: A benchmark of advanced organizations, a review of NIST AI RMF, ISO/IEC 42001, OECD and the EU AI Act, a maturity model and a phased minimum viable governance proposal. Implementation still to be validated.
 capabilities: [strategy-ai, market-research]
 context: Technology consultancy · international research to design an offering
@@ -75,7 +75,7 @@ I researched how the most advanced North American organizations structure AI gov
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> placing each client before proposing anything, and avoiding recommending formal-level structures to organizations at the informal level. Reconstruction of the results presentation.</figcaption>
 </figure>
 
-The most frequent problems of ungoverned AI were consistent across sources: invisible tool use, duplicated initiatives with no owner, return that's impossible to measure because success criteria were never defined, and errors or bias that go unnoticed for lack of traceability.
+Sources agreed on the most common problems when AI use isn't governed: invisible tool use, duplicated initiatives with no owner, return that's impossible to measure because success criteria were never defined, and errors or bias that go unnoticed for lack of traceability.
 </section>
 
 <section id="benchmark" markdown="1">
@@ -221,6 +221,4 @@ The core proposal was **minimum viable governance**: the smallest set of criteri
 ## Limitations and reflection
 
 The benchmark relied on public information from large North American organizations. In Argentina those models can't be copied, because of regulatory, cultural and operational differences, but the same principles can guide the work. That's why the proposal starts with a diagnosis rather than a structure.
-
-The case started as an exploratory finding from a workshop and ended as a line of research and a service proposal, with each step documented.
 </section>

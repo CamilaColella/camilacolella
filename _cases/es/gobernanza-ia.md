@@ -7,7 +7,7 @@ permalink: /casos/gobernanza-ia/
 short_title: Gobernanza y adopción de IA
 title: "Una gobernanza de IA mínima viable a partir de un benchmark internacional"
 description: Caso de investigación estratégica. Desk research sobre gobernanza de IA en organizaciones avanzadas de América del Norte, revisión de NIST AI RMF, ISO/IEC 42001, principios OCDE y EU AI Act, y diseño de una oferta de adopción gobernada adaptada al contexto local.
-dek: "Después del workshop ejecutivo sobre IA quedó una pregunta abierta. Lo que frenaba a las organizaciones era la falta de una estructura para decidir, priorizar y controlar, más que la tecnología. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento aplicable a la realidad local."
+dek: "En el workshop ejecutivo sobre IA apareció que a las organizaciones las frenaba menos la tecnología que la falta de una estructura para decidir, priorizar y controlar su uso. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento para el contexto local."
 card: Benchmark de organizaciones avanzadas, revisión de NIST AI RMF, ISO/IEC 42001, OCDE y EU AI Act, modelo de madurez y una propuesta de gobernanza mínima viable en fases. Implementación por validar.
 capabilities: [strategy-ai, market-research]
 context: Consultora tecnológica · investigación internacional para el diseño de oferta
@@ -75,7 +75,7 @@ Investigué cómo estructuran la gobernanza de IA las organizaciones más avanza
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> ubicar a cada cliente antes de proponer y evitar recomendar estructuras de nivel formal a organizaciones en nivel informal. Reconstrucción de la presentación de resultados.</figcaption>
 </figure>
 
-Los problemas más frecuentes de la IA sin gobierno fueron consistentes en las fuentes: uso no visible de herramientas, iniciativas duplicadas sin responsable, retorno imposible de medir porque nunca se definió el criterio de éxito, y errores o sesgos que pasan inadvertidos por falta de trazabilidad.
+Las fuentes coincidían en los problemas más comunes cuando el uso de IA no tiene gobierno: uso no visible de herramientas, iniciativas duplicadas sin responsable, retorno imposible de medir porque nunca se definió el criterio de éxito, y errores o sesgos que pasan inadvertidos por falta de trazabilidad.
 </section>
 
 <section id="benchmark" markdown="1">
@@ -221,6 +221,4 @@ La propuesta central fue una **gobernanza mínima viable**: el menor conjunto de
 ## Limitaciones y reflexión
 
 El benchmark se apoyó en información pública de organizaciones grandes de América del Norte. En Argentina no se pueden imitar esos modelos por diferencias regulatorias, culturales y operativas, pero sí orientarse por los mismos principios. Por eso la propuesta empieza por un diagnóstico y no por una estructura.
-
-El caso empezó como un hallazgo exploratorio de un workshop y terminó en una línea de investigación y una propuesta de servicio, con cada paso documentado.
 </section>

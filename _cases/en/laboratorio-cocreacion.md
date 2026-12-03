@@ -7,7 +7,7 @@ permalink: /en/cases/co-creation-lab/
 short_title: Methodological design at a co-creation lab
 title: "Methodological design in consulting and pre-sales"
 description: "Methodological design and facilitation case at a co-creation lab. How I turn a vague request into a question that can be answered, choose techniques for the context and leave reusable decisions and resources."
-dek: In consulting, requests arrive as "we want a workshop" or "we need to align the teams." My job is to turn that request into a question that can be answered, choose the right format for that audience, and leave a decision, or a next step, the team can sustain.
+dek: In consulting, requests arrive as "we want a workshop" or "we need to align the teams." My job is to turn that request into a question that can be answered, choose the technique that works best with that audience, and close with a decision or a concrete next step.
 card: Interviews with stakeholders and executives, pre-sales methodological proposals, technique selection by context, facilitating divergence and convergence, decision logs and reusable frameworks.
 capabilities: [facilitation, research-ops, strategy-ai]
 context: Co-creation lab at a technology consultancy · clients across industries
@@ -20,7 +20,7 @@ methods:
 status_type: delivered
 status_label: Ongoing practice · reconstructed examples
 summary:
-  problem: Client requests arrive as formats ("a workshop") rather than problems. Choosing activities because they're attractive produces pleasant sessions that don't help anyone decide.
+  problem: Client requests arrive as formats ("a workshop") rather than problems. If activities are chosen because they're attractive, a session can go well and still not help anyone decide anything.
   decision: Which research or co-creation format to use for each request, with which participants, and what output should remain.
   contribution: I interview stakeholders and executives, design pre-sales methodological proposals, design and facilitate workshops, document decisions and build frameworks and resources for the Lab.
   method: A methodological brief before choosing techniques; selection by type of decision, audience and risk; agendas that alternate divergence and convergence; a decision log at the close.
@@ -42,7 +42,7 @@ og_image: /assets/og/en/laboratorio-cocreacion.png
 
 At the co-creation lab I work with clients from different industries on discovery, service design and strategic alignment. Many projects start in pre-sales, when the client isn't yet sure what they need and asks for a familiar format.
 
-More than a single project, this case describes **how I make methodological decisions** in that practice. Examples point to specific cases in this portfolio to avoid repeating content.
+This case shows **how I make methodological decisions** in that work, with examples from other cases in this portfolio.
 </section>
 
 <section id="role" markdown="1">
@@ -50,7 +50,7 @@ More than a single project, this case describes **how I make methodological deci
 
 <div class="role-split">
 <div><h3>My part</h3><ul><li>I interview users, stakeholders and executives to understand the client's need.</li><li>I design methodological proposals and discovery strategies in pre-sales.</li><li>I design and facilitate co-creation, alignment, ideation and prioritization workshops.</li><li>I build frameworks, processes and tools for the Lab.</li></ul></div>
-<div><h3>How to read this case</h3><ul><li>It's an ongoing practice, not a project with a single result.</li><li>The artifacts are templates reconstructed from my work, with generic examples.</li></ul></div>
+<div><h3>Scope</h3><ul><li>It's a way of working I apply across several projects.</li><li>The artifacts are templates reconstructed from my work, with generic examples.</li></ul></div>
 </div>
 </section>
 
@@ -171,5 +171,5 @@ I choose each technique based on the decision, the audience and the risk. This m
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-This is the least measurable case in the portfolio, so I present it as a practice: it shows why I choose one technique over another, for whom and with what risk. When a workshop request has no clear decision behind it, I recommend to **research before convening**.
+This is the least measurable case in the portfolio, so I present it as a way of working rather than a project with results. When a workshop request has no clear decision behind it, I recommend doing research before bringing people together.
 </section>

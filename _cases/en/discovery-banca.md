@@ -22,7 +22,7 @@ summary:
   problem: Product squads had open questions about flows and initiatives in an environment where every change had to be viable for Business, Technology and Compliance.
   decision: Which initiatives to prioritize, which flows to adjust and what scope to set without ignoring regulatory constraints or dependencies.
   contribution: I gathered context, constraints and stakeholder and user perspectives, and helped translate findings into prioritization criteria, flow adjustments and redefined initiatives.
-  method: Stakeholder and user interviews, flow analysis and classification of problems by type of constraint. The type of problem points to who can solve it.
+  method: Stakeholder and user interviews, flow analysis and classification of problems by type of constraint.
   outcome: Documented contribution to the squads' discovery. Specific findings and decisions per initiative are confidential and not published.
 toc:
   - { id: context, label: Context and constraints }
@@ -40,7 +40,7 @@ og_image: /assets/og/en/discovery-banca.png
 
 Designing at a bank means working with rules the product team doesn't control: regulatory requirements, risk policies, security controls, legacy systems and cross-area approval processes. Change cycles are longer and the margin for error is smaller.
 
-In that context, a discovery that only lists user pain points doesn't help anyone decide. The team needs to know **what type of problem** it is facing, because that determines who can solve it and how long it will take.
+So listing user pain points wasn't enough. For each one, the team needed to know **what type of problem** it was, because that determined who could solve it and how long it would take.
 </section>
 
 <section id="role" markdown="1">
@@ -48,7 +48,7 @@ In that context, a discovery that only lists user pain points doesn't help anyon
 
 <div class="role-split">
 <div><h3>My part</h3><ul><li>I supported product squads through discovery.</li><li>I gathered context, constraints, and internal and user perspectives.</li><li>I gave methodological guidance on framing questions and analyzing flows.</li><li>I helped translate findings into prioritization, flow adjustments and redefined initiatives.</li></ul></div>
-<div><h3>How to read this case</h3><ul><li>I worked from a consultancy, assigned to a bank.</li><li>The product squads made the decisions.</li><li>For confidentiality, initiatives, findings and screens are not described. The artifacts show the method with generic examples.</li></ul></div>
+<div><h3>Scope</h3><ul><li>I worked from a consultancy, assigned to a bank.</li><li>The product squads made the decisions.</li><li>The artifacts show the method with generic examples.</li></ul></div>
 </div>
 </section>
 
@@ -146,5 +146,5 @@ For each friction point we asked the same question: **is this design, regulation
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-Because of confidentiality, this case shows the method and not the results. In regulated environments, **classifying the problem is part of research**: it avoids building proposals that can't be approved later.
+Because of confidentiality, this case shows the method and not the results. Classifying each friction point early helps avoid bringing proposals that Compliance or Technology can't approve later.
 </section>

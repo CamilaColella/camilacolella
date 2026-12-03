@@ -42,7 +42,7 @@ og_image: /assets/og/es/research-ops.png
 
 Research Ops es la parte menos visible del trabajo de investigación: cómo se piden los estudios, cómo se planifican, dónde quedan los hallazgos y cómo se conectan con decisiones. Cuando eso no está resuelto, cada estudio empieza de cero.
 
-Este caso reúne **tres intervenciones distintas**, que presento juntas porque responden al mismo problema y no las fragmento en casos separados:
+Junto acá **tres intervenciones** en equipos distintos que respondían al mismo problema:
 
 - **Fintech:** manual de UX Research, plantillas, repositorio y tableros de seguimiento para el equipo de Experiencia.
 - **Seguros:** integración de la investigación a la planificación de equipos Scrum.
@@ -54,7 +54,7 @@ Este caso reúne **tres intervenciones distintas**, que presento juntas porque r
 
 <div class="role-split">
 <div><h3>Mi parte</h3><ul><li>Hice la auditoría interna de estudios, entregables y flujos de trabajo.</li><li>Desarrollé y documenté el manual de UX Research con procesos, métodos por tipo de pregunta y criterios de calidad.</li><li>Diseñé plantillas, la taxonomía del repositorio y tableros que vinculan estudios con métricas.</li><li>Integré la planificación de research al roadmap de equipos Scrum.</li><li>Diseño frameworks y workflows asistidos por IA para el Lab.</li></ul></div>
-<div><h3>Qué distingo</h3><ul><li><strong>Implementado:</strong> manual, plantillas y repositorio en la fintech; research en la planificación Scrum en seguros.</li><li><strong>Diseñado o en uso parcial:</strong> frameworks y workflows con IA en el Lab.</li><li><strong>No documentado:</strong> un circuito formal de intake y priorización. Aparece como necesidad del diagnóstico, no como componente implementado.</li></ul></div>
+<div><h3>Qué se implementó</h3><ul><li><strong>Implementado:</strong> manual, plantillas y repositorio en la fintech; research en la planificación Scrum en seguros.</li><li><strong>Diseñado o en uso parcial:</strong> frameworks y workflows con IA en el Lab.</li><li><strong>No documentado:</strong> un circuito formal de intake y priorización. Aparece como necesidad del diagnóstico, no como componente implementado.</li></ul></div>
 </div>
 </section>
 
@@ -143,7 +143,7 @@ Este caso reúne **tres intervenciones distintas**, que presento juntas porque r
 <section id="agil" markdown="1">
 ## Integración con Scrum
 
-En seguros, el problema estaba en el **momento** de los estudios más que en su calidad: los pedidos llegaban cuando la solución ya estaba decidida. Integrar la investigación a la planificación permitió anticipar preguntas.
+En seguros, los pedidos de investigación llegaban cuando la solución ya estaba decidida. Al sumar research a la planificación de los equipos, las preguntas empezaron a aparecer antes.
 
 <figure class="artifact" aria-labelledby="r4-t">
 {% include artifact-head.html id="r4" kind="illustrative" title="Research dentro del ciclo de planificación" question="¿En qué momento del ciclo tiene que entrar una pregunta de investigación para llegar a tiempo?" %}
@@ -166,7 +166,7 @@ En seguros, el problema estaba en el **momento** de los estudios más que en su 
 <section id="ia" markdown="1">
 ## Workflows asistidos por IA
 
-En el laboratorio de cocreación integro skills, agentes y automatizaciones a la investigación, el análisis y la gestión del conocimiento. El criterio: **la IA se ocupa de tareas repetibles y las decisiones metodológicas las toma una persona**.
+En el laboratorio de cocreación integro skills, agentes y automatizaciones a la investigación, el análisis y la gestión del conocimiento. La IA se ocupa de las tareas repetibles; **las decisiones metodológicas las toma una persona**.
 
 <figure class="artifact" aria-labelledby="r5-t">
 {% include artifact-head.html id="r5" kind="illustrative" title="Dónde asiste la IA y dónde revisa una persona" question="¿Cómo usar IA en síntesis sin perder rigor ni trazabilidad?" %}
@@ -203,5 +203,5 @@ En el laboratorio de cocreación integro skills, agentes y automatizaciones a la
 
 La principal limitación es la medición: diseñé el sistema, pero no medí su adopción con indicadores. Hoy incluiría desde el inicio dos métricas simples: porcentaje de estudios con plan completo y cantidad de hallazgos reutilizados por trimestre.
 
-Para que alguien use un sistema de Research Ops, **tiene que ahorrarle trabajo**. Por eso cada componente parte de un problema del diagnóstico y no de un modelo ideal de madurez.
+Cada componente salió de un problema concreto del diagnóstico, para que le ahorrara trabajo a alguien.
 </section>

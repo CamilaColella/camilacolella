@@ -8,7 +8,7 @@ permalink: /casos/sistema-escucha-b2b/
 short_title: Sistema de escucha y satisfacción B2B
 title: "De un pedido de encuesta a un sistema de escucha de clientes B2B"
 description: Caso de CX y Service Design en una consultora B2B. Reencuadré un pedido de CSAT como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, taxonomía, reglas de derivación, automatizaciones y un piloto por validar.
-dek: El pedido inicial era medir la satisfacción de clientes con una encuesta. La investigación mostró que faltaba algo más que un indicador. Hacía falta un circuito para escuchar, clasificar, derivar y cerrar el feedback. Diseñé ese sistema.
+dek: El pedido inicial era una encuesta de satisfacción para clientes. En la investigación vi que el feedback ya llegaba, pero sin un registro común, sin criterio para clasificarlo y sin nadie responsable de cerrarlo. Diseñé ese circuito, con la encuesta como una de sus partes.
 card: "Reencuadré un pedido de CSAT como sistema de escucha: blueprints AS-IS y TO-BE, momentos de medición, taxonomía, derivación, close-the-loop y automatizaciones. MVP diseñado; piloto pendiente."
 why: es el caso más completo de Service Design y CX, y muestra cómo paso de un diagnóstico a un modelo operativo con responsables.
 capabilities: [cx-service-design, facilitation, research-ops]
@@ -25,7 +25,7 @@ summary:
   problem: La información sobre la satisfacción de los clientes existía, pero llegaba por conversaciones informales, en momentos distintos, sin criterio común ni responsable de cierre.
   decision: Si alcanzaba con una encuesta de CSAT o había que diseñar un circuito completo de escucha y gestión, y cómo implementarlo sin sobrecargar a los equipos.
   contribution: Investigué el circuito actual con líderes y referentes operativos, facilité workshops, diseñé la arquitectura de escucha, instrumentos, taxonomía, reglas de derivación, automatizaciones y el plan de MVP, simulacro y piloto.
-  method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables. Sin un circuito de gestión, la encuesta solo habría medido.
+  method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables.
   outcome: "El sistema está diseñado y el MVP definido. Simulacro y piloto pendientes: todavía no hay resultados de satisfacción, cobertura ni retención medidos."
 toc:
   - { id: contexto, label: Contexto y problema }
@@ -55,9 +55,9 @@ La información, sin embargo, ya existía. Llegaba por conversaciones con líder
 <section id="decision" markdown="1">
 ## La decisión en juego
 
-<p class="pull">¿Medir la satisfacción o diseñar el servicio que convierte cada señal en una acción con responsable?</p>
+<p class="pull">¿Alcanzaba con medir la satisfacción o hacía falta definir quién actúa ante cada señal?</p>
 
-Una encuesta aislada habría producido un número sin capacidad de respuesta. La decisión real era **qué circuito de escucha necesitaba la organización** y cuánto de ese circuito podía implementarse primero, sin sumar una carga que los equipos no pudieran sostener.
+Con una encuesta sola, la organización iba a tener un número y nadie encargado de responder. Había que decidir **qué circuito de escucha necesitaba** y qué parte se podía implementar primero sin cargar de más a los equipos.
 </section>
 
 <section id="rol" markdown="1">
@@ -65,7 +65,7 @@ Una encuesta aislada habría producido un número sin capacidad de respuesta. La
 
 <div class="role-split">
 <div><h3>Mi parte</h3><ul><li>Planifiqué y conduje la investigación del circuito actual.</li><li>Sinteticé con affinity mapping y construí el blueprint AS-IS.</li><li>Diseñé y facilité workshops para acordar el TO-BE y los responsables.</li><li>Diseñé instrumentos, taxonomía, reglas de derivación y close-the-loop.</li><li>Especifiqué automatizaciones, vistas de seguimiento y el plan de MVP, simulacro y piloto.</li></ul></div>
-<div><h3>Cómo leer este caso</h3><ul><li>Diferencio en cada sección qué fue diagnóstico realizado, qué fue decisión de diseño y qué está pendiente de implementar o medir.</li><li>La documentación original es interna. Todos los artefactos son reconstrucciones con contenido ilustrativo y sin datos de clientes.</li></ul></div>
+<div><h3>Alcance</h3><ul><li>El diagnóstico y el diseño están hechos. La implementación y la medición están pendientes.</li><li>Los artefactos son reconstrucciones sin datos de clientes.</li></ul></div>
 </div>
 </section>
 
@@ -189,7 +189,7 @@ El blueprint hizo visible lo que pasaba detrás de la relación con el cliente. 
 <section id="arquitectura" markdown="1">
 ## Arquitectura de escucha
 
-La decisión central de diseño fue **separar dos tipos de escucha** que responden a preguntas distintas y conectarlas en un registro común.
+Separé **dos tipos de escucha**, que responden preguntas distintas, y los conecté en un registro común.
 
 <figure class="artifact" aria-labelledby="e4-t">
 {% include artifact-head.html id="e4" kind="reconstruction" title="Escucha periódica y operativa: momentos y disparadores" question="¿Cuándo preguntar, a quién y con qué propósito?" %}
@@ -213,7 +213,7 @@ La decisión central de diseño fue **separar dos tipos de escucha** que respond
 <section id="instrumentos" markdown="1">
 ## Instrumentos
 
-La encuesta tenía que servir a dos públicos del cliente que evalúan cosas distintas: quien decide la contratación y quien trabaja día a día con el equipo. La solución fue **una estructura común con una pregunta que cambia según el rol**.
+La encuesta tenía que servir a dos públicos del cliente que evalúan cosas distintas: quien decide la contratación y quien trabaja día a día con el equipo. Por eso armé **una estructura común con una pregunta que cambia según el rol**.
 
 <figure class="artifact" aria-labelledby="e5-t">
 {% include artifact-head.html id="e5" kind="reconstruction" title="Encuesta CSAT por rol" question="¿Cómo comparar entre cuentas y, a la vez, escuchar a perfiles que valoran cosas distintas?" %}
@@ -271,7 +271,7 @@ La encuesta tenía que servir a dos públicos del cliente que evalúan cosas dis
 <section id="gestion" markdown="1">
 ## Taxonomía, derivación y cierre del ciclo
 
-La taxonomía permite que todas las señales se lean con el mismo criterio. Las reglas de derivación definen quién actúa y cuándo se considera cerrada cada una. Elegí un tipo de señal para ver su recorrido.
+La taxonomía permite que todas las señales se lean con el mismo criterio. Las reglas de derivación definen quién actúa y cuándo se considera cerrada cada una. Podés elegir un tipo de señal para ver su recorrido.
 
 <figure class="artifact" aria-labelledby="e6-t">
 {% include artifact-head.html id="e6" kind="reconstruction" title="Simulador de derivación del feedback" question="¿Qué pasa con cada tipo de señal desde que llega hasta que se cierra?" %}
@@ -392,6 +392,4 @@ Para que el sistema no dependiera de la memoria de las personas, especifiqué un
 ## Limitaciones y reflexión
 
 El sistema está diseñado pero no probado en operación. El riesgo principal está en la **adopción del circuito**: que los responsables cierren los casos y que la escucha no se perciba como una carga extra. Por eso el plan empieza con un simulacro y un MVP acotado.
-
-Lo que más valoro del caso es el reencuadre: la pregunta "¿qué encuesta hacemos?" escondía otra más útil, "¿qué hacemos con lo que el cliente nos dice?".
 </section>

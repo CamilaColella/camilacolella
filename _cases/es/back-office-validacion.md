@@ -51,7 +51,7 @@ Antes de este rol trabajé como agente de onboarding en otra fintech, validando 
 
 <div class="role-split">
 <div><h3>Mi parte</h3><ul><li>Participé en el desarrollo y diseño del back office para validadores, junto a IT y Producto.</li><li>Diseñé y planifiqué flujos y procesos de validación manual.</li><li>Colaboré con Soporte en los casos que requerían contacto con la persona usuaria.</li></ul></div>
-<div><h3>Cómo leer este caso</h3><ul><li>Fue un rol de tres meses, en 2022, en el inicio de mi carrera.</li><li>No hubo un estudio formal de usabilidad. Los flujos y wireframes de esta página son reconstrucciones ilustrativas con datos ficticios.</li></ul></div>
+<div><h3>Alcance</h3><ul><li>Fue un rol de tres meses, en 2022, en el inicio de mi carrera.</li><li>No hubo un estudio formal de usabilidad. Los flujos y wireframes de esta página son reconstrucciones ilustrativas con datos ficticios.</li></ul></div>
 </div>
 </section>
 
@@ -119,7 +119,7 @@ Definir estados explícitos evita que una solicitud quede en un limbo. Cada tran
 <section id="excepciones" markdown="1">
 ## Casos alternativos y excepciones
 
-En revisión manual, el flujo feliz es el menos frecuente. Por eso trabajamos las excepciones dentro del flujo principal.
+En revisión manual, las excepciones son lo más común, así que las trabajamos dentro del flujo principal.
 
 <figure class="artifact" aria-labelledby="b3-t">
 {% include artifact-head.html id="b3" kind="illustrative" title="Matriz de excepciones" question="¿Qué hace el equipo cuando la solicitud no encaja en el flujo esperado?" %}
@@ -192,7 +192,7 @@ La herramienta debía responder a la tarea: encontrar el próximo caso, tener a 
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Es un caso temprano y de alcance acotado. Lo incluyo porque ahí aprendí a mirar el proceso interno que hay **detrás de cada pantalla que ve el usuario**, y que también se diseña. Esa mirada de frontstage y backstage es la que después usé en investigación de onboarding y en Service Design.
+Es un caso temprano y de alcance acotado. Lo incluyo porque ahí empecé a mirar el proceso interno que hay **detrás de lo que ve el usuario**, algo que después usé en la investigación de onboarding y en Service Design.
 
 Hoy sumaría una validación con validadores sobre prototipos y un registro de tiempos por estado para medir dónde se acumulan las solicitudes.
 </section>

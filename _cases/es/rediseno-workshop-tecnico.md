@@ -43,7 +43,7 @@ og_image: /assets/og/es/rediseno-workshop-tecnico.png
 
 La consultora proponía complementar un assessment técnico con una instancia de alineamiento organizacional y operativo entre áreas. En la primera presentación, parte de la audiencia, con perfiles de infraestructura, seguridad, arquitectura y operación, la interpretó como algo abstracto, poco técnico o desconectado de su trabajo.
 
-Se podía leer como resistencia, pero lo traté como **un problema de diseño de la comunicación y de la experiencia**: si el valor no se entendía, la propuesta estaba mal encuadrada para esa audiencia.
+Se podía leer como resistencia. Yo lo tomé como **un problema de encuadre**: si esa audiencia no entendía el valor, había que cambiar cómo se lo presentábamos.
 </section>
 
 <section id="rol" markdown="1">
@@ -51,7 +51,7 @@ Se podía leer como resistencia, pero lo traté como **un problema de diseño de
 
 <div class="role-split">
 <div><h3>Mi parte</h3><ul><li>Analicé la sesión previa y el perfil de la audiencia.</li><li>Hice un mini desk research en fuentes de práctica sobre gestión del cambio, equipos IT y facilitación.</li><li>Propuse el reencuadre, la traducción del lenguaje, las dinámicas y los outputs.</li></ul></div>
-<div><h3>Cómo leer este caso</h3><ul><li>Es un rediseño propuesto: no documento la ejecución de la nueva sesión ni sus resultados.</li><li>La matriz y los ejemplos son ilustrativos y no contienen iniciativas reales.</li></ul></div>
+<div><h3>Alcance</h3><ul><li>Es un rediseño propuesto: no documento la ejecución de la nueva sesión ni sus resultados.</li><li>La matriz y los ejemplos son ilustrativos y no contienen iniciativas reales.</li></ul></div>
 </div>
 </section>
 
@@ -191,7 +191,7 @@ Para limitar el peso de las jerarquías y anticipar bloqueos, la sesión combina
 <section id="outputs" markdown="1">
 ## Outputs y acuerdos
 
-Si los equipos no se llevaban algo tangible, se reforzaba la percepción de pérdida de tiempo. El rediseño definió outputs operativos y acuerdos mínimos para avanzar:
+Si los equipos se iban sin nada concreto, se confirmaba la idea de que era una pérdida de tiempo. El rediseño definió outputs operativos y acuerdos mínimos para avanzar:
 
 - matriz de impacto y dependencias;
 - riesgos por iniciativa;
@@ -218,6 +218,4 @@ También propuse que el **sponsor interno** abriera y cerrara la sesión, sin mo
 ## Limitaciones y reflexión
 
 El diagnóstico se apoyó en la experiencia de una sesión y en fuentes de práctica, no en entrevistas con la audiencia. Con más tiempo, habría validado el nuevo encuadre con dos o tres referentes técnicos antes de la sesión.
-
-Me quedo con que **un método de facilitación también tiene usuarios**. Si la audiencia no le ve valor a la dinámica, lo que hay que cambiar es la dinámica.
 </section>

@@ -7,7 +7,7 @@ permalink: /en/cases/ux-cx-role-demand/
 short_title: Demand for UX, CX and Product roles
 title: "What UX, CX and Product job ads ask for beyond the title"
 description: "Market research case. Design of a study of UX, CX and Product job ads in Argentina and Latin America, with inclusion criteria, deduplication, title normalization, coding of responsibilities and limits of inference."
-dek: The same job title can describe very different work. To understand which capabilities organizations look for, I designed a study that separates the published title from the responsibilities each ad describes, and states what can and can't be inferred from a purposive sample.
+dek: The same job title can describe very different work. To understand which capabilities organizations look for, I designed a study that separates the published title from the responsibilities each ad describes, and made explicit what can be inferred from a purposive sample.
 card: Study design, selection criteria, deduplication, title normalization and coding of responsibilities. I separated what was observed from what was interpreted and from what needs validation.
 capabilities: [market-research, strategy-ai]
 context: Job market in Argentina and Latin America · input for a consultancy's offering decisions
@@ -42,7 +42,7 @@ og_image: /assets/og/en/demanda-roles.png
 
 A technology and experience consultancy needed to decide which capabilities to strengthen and how to present its offering. One available source was job demand: which profiles organizations in the region are hiring.
 
-The risk was reading it by title. "UX Designer", "Product Designer" or "CX Analyst" can describe very different jobs depending on the company. The question had to be different:
+Reading it by title was misleading. "UX Designer", "Product Designer" or "CX Analyst" can describe very different jobs depending on the company. So the question was:
 
 <p class="pull">What work do organizations need done, and how is it split across the profiles they advertise?</p>
 </section>
@@ -52,7 +52,7 @@ The risk was reading it by title. "UX Designer", "Product Designer" or "CX Analy
 
 <div class="role-split">
 <div><h3>My part</h3><ul><li>I set the questions, units of analysis and limits of inference.</li><li>I defined markets, search strategy and inclusion and exclusion criteria.</li><li>I built the title and function taxonomy and coded responsibilities.</li><li>I did the descriptive analysis and the report.</li></ul></div>
-<div><h3>How to read this case</h3><ul><li>The original dataset and report are not in this repository. Examples on this page are synthetic and don't represent real frequencies.</li><li>Volumes, distributions and cross-tabs will be added once verified.</li></ul></div>
+<div><h3>Scope</h3><ul><li>The original dataset and report are not in this repository. Examples on this page are synthetic and don't represent real frequencies.</li><li>Volumes, distributions and cross-tabs will be added once verified.</li></ul></div>
 </div>
 </section>
 
@@ -109,7 +109,7 @@ The risk was reading it by title. "UX Designer", "Product Designer" or "CX Analy
 <section id="coding" markdown="1">
 ## Coding responsibilities
 
-The central methodological decision was to **separate the title family from the predominant function**. The sequence shows how a synthetic ad is coded.
+To do that, I separated **the title family from the predominant function**. The sequence shows how a synthetic ad is coded.
 
 <figure class="artifact" aria-labelledby="m3-t">
 {% include artifact-head.html id="m3" kind="synthetic" title="Coding an ad, step by step" question="How do you go from an ad's text to a coded function?" %}
@@ -208,5 +208,5 @@ The central methodological decision was to **separate the title family from the 
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-Job ads express what an organization says it's looking for, not the work that ends up being done. The sample is purposive and can't estimate prevalence or trends. Within those limits, the study made it possible to **read capabilities instead of titles** and separating demand for staff from demand for services, which needed a different study.
+Job ads express what an organization says it's looking for, not the work that ends up being done. The sample is purposive and can't estimate prevalence or trends. Within those limits, the study made it possible to compare **capabilities rather than titles**, and to separate demand for staff from demand for services, which needed a different study.
 </section>

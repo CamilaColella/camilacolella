@@ -52,7 +52,7 @@ The organization was considering a **dedicated mobile app** for them. The idea h
 
 <p class="pull">Did a new channel for brokers justify the build?</p>
 
-Reframing the question changed the kind of research. A request to "validate the app" usually ends in a concept test with favorable results, because people find it hard to reject a free tool presented as an improvement. The real decision was about **investment and prioritization**: build, wait, or improve what already existed.
+A request to "validate the app" usually ends in a concept test with favorable results, because people find it hard to reject a free tool presented as an improvement. The decision was **where to invest**: build the app, wait, or improve what already existed. That called for a different kind of research.
 </section>
 
 <section id="role" markdown="1">
@@ -91,7 +91,7 @@ I chose methods that allowed us to **contrast what people say with what they do*
 <section id="process" markdown="1">
 ## From stated interest to decision
 
-The sequence shows how the question changed as evidence emerged. You can step through it or see all steps at once.
+The sequence shows how the question changed as evidence emerged.
 
 <figure class="artifact" aria-labelledby="a2-t">
 {% include artifact-head.html id="a2" kind="reconstruction" title="How the reasoning evolved: from idea to recommendation" question="How did the conversation move from designing an app to deciding where to invest?" %}

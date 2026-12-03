@@ -22,7 +22,7 @@ summary:
   problem: Las células de producto tenían preguntas abiertas sobre flujos e iniciativas en un entorno donde cada cambio debía ser viable para Negocio, Tecnología y Cumplimiento.
   decision: Qué iniciativas priorizar, qué flujos ajustar y qué alcance definir sin ignorar restricciones regulatorias ni dependencias.
   contribution: Relevé contexto, restricciones y perspectivas de stakeholders y usuarios, y ayudé a traducir hallazgos en criterios de priorización, ajustes de flujos y redefinición de iniciativas.
-  method: Entrevistas con stakeholders y usuarios, análisis de flujos y clasificación de problemas por tipo de restricción. El tipo de problema indica quién puede resolverlo.
+  method: Entrevistas con stakeholders y usuarios, análisis de flujos y clasificación de problemas por tipo de restricción.
   outcome: Contribución documentada al discovery de las células. Los hallazgos y decisiones específicos por iniciativa son confidenciales y no se publican.
 toc:
   - { id: contexto, label: Contexto y restricciones }
@@ -40,7 +40,7 @@ og_image: /assets/og/es/discovery-banca.png
 
 Diseñar en un banco implica trabajar con reglas que no dependen del equipo de producto: requisitos regulatorios, políticas de riesgo, controles de seguridad, sistemas heredados y circuitos de aprobación entre áreas. Los ciclos de cambio son más largos y el margen de error, menor.
 
-En ese contexto, un discovery que solo enumera dolores de usuarios no ayuda a decidir. El equipo necesita saber **qué tipo de problema** tiene delante, porque de eso depende quién puede resolverlo y en cuánto tiempo.
+Por eso no alcanzaba con listar dolores de usuarios. Para cada uno, el equipo necesitaba saber **qué tipo de problema** era, porque de eso dependía quién podía resolverlo y en cuánto tiempo.
 </section>
 
 <section id="rol" markdown="1">
@@ -48,7 +48,7 @@ En ese contexto, un discovery que solo enumera dolores de usuarios no ayuda a de
 
 <div class="role-split">
 <div><h3>Mi parte</h3><ul><li>Acompañé células de producto en procesos de discovery.</li><li>Relevé contexto, restricciones y perspectivas internas y de usuarios.</li><li>Asesoré metodológicamente la formulación de preguntas y el análisis de flujos.</li><li>Ayudé a traducir hallazgos en priorización, ajustes de flujos y redefinición de iniciativas.</li></ul></div>
-<div><h3>Cómo leer este caso</h3><ul><li>Trabajé desde una consultora, asignada a un banco.</li><li>Las decisiones las tomaron las células de producto.</li><li>Por confidencialidad no se describen iniciativas, hallazgos ni pantallas. Los artefactos muestran el método con ejemplos genéricos.</li></ul></div>
+<div><h3>Alcance</h3><ul><li>Trabajé desde una consultora, asignada a un banco.</li><li>Las decisiones las tomaron las células de producto.</li><li>Los artefactos muestran el método con ejemplos genéricos.</li></ul></div>
 </div>
 </section>
 
@@ -146,5 +146,5 @@ Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Por confidencialidad, este caso muestra el método y no los resultados. En entornos regulados, **clasificar el problema es parte del research**: evita armar propuestas que después no se pueden aprobar.
+Por confidencialidad, este caso muestra el método y no los resultados. Clasificar cada fricción al principio ayuda a no llevar propuestas que después Cumplimiento o Tecnología no pueden aprobar.
 </section>

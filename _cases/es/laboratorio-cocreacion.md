@@ -7,7 +7,7 @@ permalink: /casos/laboratorio-cocreacion/
 short_title: Diseño metodológico en un laboratorio de cocreación
 title: "Diseño metodológico en consultoría y preventa"
 description: Caso de diseño metodológico y facilitación en un laboratorio de cocreación. Cómo convierto una demanda difusa en una pregunta abordable, selecciono técnicas según el contexto y dejo decisiones y recursos reutilizables.
-dek: En consultoría, los pedidos llegan como "queremos un workshop" o "necesitamos alinear a los equipos". Mi trabajo es convertir esa demanda en una pregunta que se pueda responder, elegir el dispositivo adecuado para esa audiencia y dejar una decisión, o un próximo paso, que el equipo pueda sostener.
+dek: En consultoría, los pedidos llegan como "queremos un workshop" o "necesitamos alinear a los equipos". Mi trabajo es convertir ese pedido en una pregunta que se pueda responder, elegir la técnica que mejor funcione con esa audiencia y cerrar con una decisión o un próximo paso concreto.
 card: Entrevistas con stakeholders y ejecutivos, propuestas metodológicas de preventa, selección de técnicas según contexto, facilitación de divergencia y convergencia, registro de decisiones y frameworks reutilizables.
 capabilities: [facilitation, research-ops, strategy-ai]
 context: Laboratorio de cocreación de una consultora tecnológica · clientes de distintas industrias
@@ -20,8 +20,8 @@ methods:
 status_type: delivered
 status_label: Práctica transversal · ejemplos reconstruidos
 summary:
-  problem: Las demandas de los clientes llegan como formatos ("un workshop") y no como problemas. Elegir dinámicas por su atractivo produce sesiones agradables que no ayudan a decidir.
-  decision: Qué dispositivo de investigación o cocreación usar para cada demanda, con qué participantes y qué output debe quedar.
+  problem: Las demandas de los clientes llegan como formatos ("un workshop") y no como problemas. Si las dinámicas se eligen porque son atractivas, la sesión puede salir bien y aun así no ayudar a decidir nada.
+  decision: Qué formato de investigación o cocreación usar para cada demanda, con qué participantes y qué output debe quedar.
   contribution: Entrevisto stakeholders y perfiles ejecutivos, diseño propuestas metodológicas de preventa, diseño y facilito workshops, documento decisiones y desarrollo frameworks y recursos para el Lab.
   method: Brief metodológico antes de elegir técnicas; selección por tipo de decisión, audiencia y riesgo; agendas que alternan divergencia y convergencia; registro de decisiones al cierre.
   outcome: Práctica aplicada en propuestas, discovery y workshops del Lab, con recursos reutilizables. No se afirma un impacto agregado medido.
@@ -42,7 +42,7 @@ og_image: /assets/og/es/laboratorio-cocreacion.png
 
 En el laboratorio de cocreación trabajo con clientes de distintas industrias en discovery, diseño de servicios y alineación estratégica. Muchos proyectos empiezan en preventa, cuando el cliente todavía no tiene claro qué necesita y pide un formato conocido.
 
-Más que un proyecto puntual, este caso describe **cómo tomo decisiones metodológicas** en esa práctica. Los ejemplos remiten a casos concretos del portfolio para no repetir contenido.
+Este caso muestra **cómo tomo decisiones metodológicas** en ese trabajo, con ejemplos de otros casos del portfolio.
 </section>
 
 <section id="rol" markdown="1">
@@ -50,7 +50,7 @@ Más que un proyecto puntual, este caso describe **cómo tomo decisiones metodol
 
 <div class="role-split">
 <div><h3>Mi parte</h3><ul><li>Entrevisto a usuarios, stakeholders y perfiles ejecutivos para entender la necesidad del cliente.</li><li>Diseño propuestas metodológicas y estrategias de discovery en preventa.</li><li>Diseño y facilito workshops de cocreación, alineación, ideación y priorización.</li><li>Desarrollo frameworks, procesos y herramientas para el Lab.</li></ul></div>
-<div><h3>Cómo leer este caso</h3><ul><li>Es una práctica transversal, no un proyecto con resultado único.</li><li>Los artefactos son plantillas reconstruidas a partir de mi trabajo, con ejemplos genéricos.</li></ul></div>
+<div><h3>Alcance</h3><ul><li>Es una forma de trabajo que aplico en varios proyectos.</li><li>Los artefactos son plantillas reconstruidas a partir de mi trabajo, con ejemplos genéricos.</li></ul></div>
 </div>
 </section>
 
@@ -171,5 +171,5 @@ Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz r
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Es el caso menos medible del portfolio, por eso lo presento como práctica: muestra por qué elijo una técnica y no otra, para quién y con qué riesgo. Cuando un pedido de workshop no tiene una decisión clara, recomiendo **investigar antes de convocar**.
+Es el caso menos medible del portfolio, por eso lo presento como una forma de trabajo y no como un proyecto con resultados. Cuando un pedido de workshop no tiene una decisión clara detrás, recomiendo investigar antes de convocar.
 </section>

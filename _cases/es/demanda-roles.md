@@ -7,7 +7,7 @@ permalink: /casos/demanda-roles-ux-cx/
 short_title: Demanda de roles UX, CX y Producto
 title: "Qué piden los avisos de UX, CX y Producto más allá del título"
 description: Caso de market research. Diseño de un estudio sobre avisos laborales de UX, CX y Producto en Argentina y Latinoamérica, con criterios de inclusión, deduplicación, normalización de títulos, codificación de responsabilidades y límites de inferencia.
-dek: Un mismo título de puesto puede describir trabajos muy distintos. Para entender qué capacidades buscan las organizaciones, diseñé un estudio que separa el título publicado de las responsabilidades que describe cada aviso, y que declara qué se puede inferir de una muestra intencional y qué no.
+dek: Un mismo título de puesto puede describir trabajos muy distintos. Para entender qué capacidades buscan las organizaciones, diseñé un estudio que separa el título publicado de las responsabilidades que describe cada aviso, y dejé explícito qué se puede inferir de una muestra intencional.
 card: Diseño del estudio, criterios de selección, deduplicación, normalización de títulos y codificación de responsabilidades. Separé lo observado de lo interpretado y de lo que exige validación.
 capabilities: [market-research, strategy-ai]
 context: Mercado laboral de Argentina y Latinoamérica · insumo para decisiones de oferta de una consultora
@@ -42,7 +42,7 @@ og_image: /assets/og/es/demanda-roles.png
 
 Una consultora de tecnología y experiencia necesitaba decidir qué capacidades fortalecer y cómo presentar su oferta. Una fuente disponible era la demanda laboral: qué perfiles buscan las organizaciones de la región.
 
-El riesgo era leerla por títulos. "UX Designer", "Product Designer" o "CX Analyst" pueden describir trabajos muy distintos según la empresa. La pregunta tenía que ser otra:
+Leerla por títulos era engañoso. "UX Designer", "Product Designer" o "CX Analyst" pueden describir trabajos muy distintos según la empresa. Por eso la pregunta fue:
 
 <p class="pull">¿Qué trabajo necesitan resolver las organizaciones y cómo se reparte entre los perfiles que publican?</p>
 </section>
@@ -52,7 +52,7 @@ El riesgo era leerla por títulos. "UX Designer", "Product Designer" o "CX Analy
 
 <div class="role-split">
 <div><h3>Mi parte</h3><ul><li>Formulé preguntas, unidades de análisis y límites de inferencia.</li><li>Definí mercados, estrategia de búsqueda y criterios de inclusión y exclusión.</li><li>Construí la taxonomía de títulos y funciones y codifiqué responsabilidades.</li><li>Hice el análisis descriptivo y el informe.</li></ul></div>
-<div><h3>Cómo leer este caso</h3><ul><li>La base y el informe originales no están en este repositorio. Los ejemplos de esta página son sintéticos y no representan frecuencias reales.</li><li>Volúmenes, distribuciones y cruces se incorporarán cuando estén verificados.</li></ul></div>
+<div><h3>Alcance</h3><ul><li>La base y el informe originales no están en este repositorio. Los ejemplos de esta página son sintéticos y no representan frecuencias reales.</li><li>Volúmenes, distribuciones y cruces se incorporarán cuando estén verificados.</li></ul></div>
 </div>
 </section>
 
@@ -109,7 +109,7 @@ El riesgo era leerla por títulos. "UX Designer", "Product Designer" o "CX Analy
 <section id="codificacion" markdown="1">
 ## Codificación de responsabilidades
 
-La decisión metodológica central fue **separar la familia del título de la función predominante**. La secuencia muestra cómo se codifica un aviso sintético.
+Para eso separé **la familia del título de la función predominante**. La secuencia muestra cómo se codifica un aviso sintético.
 
 <figure class="artifact" aria-labelledby="m3-t">
 {% include artifact-head.html id="m3" kind="synthetic" title="Codificación de un aviso, paso a paso" question="¿Cómo se pasa del texto de un aviso a una función codificada?" %}
@@ -208,5 +208,5 @@ La decisión metodológica central fue **separar la familia del título de la fu
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Los avisos expresan lo que una organización dice buscar, no el trabajo que finalmente se hace. La muestra es intencional y no permite estimar prevalencias ni tendencias. Con esas limitaciones, el estudio permitió **leer capacidades en lugar de títulos** y separar la demanda laboral de la demanda de servicios, que requería otra investigación.
+Los avisos expresan lo que una organización dice buscar, no el trabajo que finalmente se hace. La muestra es intencional y no permite estimar prevalencias ni tendencias. Con esos límites, el estudio sirvió para comparar **capacidades y no títulos**, y para separar la demanda laboral de la demanda de servicios, que pedía otra investigación.
 </section>

@@ -43,7 +43,7 @@ og_image: /assets/og/en/rediseno-workshop-tecnico.png
 
 The consultancy proposed complementing a technical assessment with a session on organizational and operational alignment across areas. In the first presentation, part of the audience, with infrastructure, security, architecture and operations profiles, read it as abstract, not technical or disconnected from their work.
 
-It could be read as resistance, but I treated it as **a problem of communication and experience design**: if the value wasn't understood, the proposal was poorly framed for that audience.
+It could be read as resistance. I took it as **a framing problem**: if that audience didn't see the value, we had to change how we presented it.
 </section>
 
 <section id="role" markdown="1">
@@ -51,7 +51,7 @@ It could be read as resistance, but I treated it as **a problem of communication
 
 <div class="role-split">
 <div><h3>My part</h3><ul><li>I analyzed the previous session and the audience profile.</li><li>I did short desk research in practitioner sources on change management, IT teams and facilitation.</li><li>I proposed the reframe, the language translation, the activities and the outputs.</li></ul></div>
-<div><h3>How to read this case</h3><ul><li>It's a proposed redesign: I don't document how the new session ran or its results.</li><li>The matrix and examples are illustrative and contain no real initiatives.</li></ul></div>
+<div><h3>Scope</h3><ul><li>It's a proposed redesign: I don't document how the new session ran or its results.</li><li>The matrix and examples are illustrative and contain no real initiatives.</li></ul></div>
 </div>
 </section>
 
@@ -191,7 +191,7 @@ To limit the weight of hierarchy and anticipate blockers, the session combined b
 <section id="outputs" markdown="1">
 ## Outputs and agreements
 
-If teams didn't leave with something tangible, the sense of wasted time would be reinforced. The redesign defined operational outputs and minimum agreements to move forward:
+If teams left with nothing concrete, it would confirm the idea that it was a waste of time. The redesign defined operational outputs and minimum agreements to move forward:
 
 - impact and dependency matrix;
 - risks per initiative;
@@ -218,6 +218,4 @@ I also proposed that the **internal sponsor** open and close the session without
 ## Limitations and reflection
 
 The diagnosis relied on the experience of one session and on practitioner sources, not on interviews with the audience. With more time, I would have validated the new framing with two or three technical leads before the session.
-
-What I take from it is that **a facilitation method also has users**. If the audience doesn't see value in the activity, the activity is what needs to change.
 </section>

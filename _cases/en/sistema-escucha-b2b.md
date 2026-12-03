@@ -8,7 +8,7 @@ permalink: /en/cases/b2b-listening-system/
 short_title: B2B customer listening and satisfaction system
 title: "From a survey request to a B2B client listening system"
 description: "CX and service design case at a B2B consultancy. I reframed a CSAT request as a listening system with AS-IS and TO-BE blueprints, instruments, taxonomy, routing rules, automations and a pilot still to be validated."
-dek: The initial request was to measure customer satisfaction with a survey. Research showed that more than a metric was missing. It needed a process to listen, classify, route and close feedback. I designed that system.
+dek: The initial request was a customer satisfaction survey. The research showed that feedback was already coming in, but with no shared record, no criteria to classify it and no one responsible for closing it. I designed that process, with the survey as one of its parts.
 card: "I reframed a CSAT request as a listening system: AS-IS and TO-BE blueprints, measurement moments, taxonomy, routing, close-the-loop and automations. MVP designed; pilot pending."
 why: it's the most complete service design and CX case, and shows how I move from diagnosis to an operating model with clear owners.
 capabilities: [cx-service-design, facilitation, research-ops]
@@ -25,7 +25,7 @@ summary:
   problem: Information about client satisfaction existed, but it arrived through informal conversations, at different times, with no shared criteria and no one responsible for closing the loop.
   decision: Whether a CSAT survey was enough or a full listening and management process was needed, and how to implement it without overloading teams.
   contribution: I researched the current process with leads and operational contacts, facilitated workshops, and designed the listening architecture, instruments, taxonomy, routing rules, automations and the MVP, dry run and pilot plan.
-  method: Semi-structured interviews and affinity mapping to understand the process; AS-IS and TO-BE service blueprints to make it visible; workshops to agree on owners. Without a management process, the survey would only have measured.
+  method: Semi-structured interviews and affinity mapping to understand the process; AS-IS and TO-BE service blueprints to make it visible; workshops to agree on owners.
   outcome: The system is designed and the MVP defined. Dry run and pilot are pending; there are no measured satisfaction, coverage or retention results yet.
 toc:
   - { id: context, label: Context and problem }
@@ -55,9 +55,9 @@ The information, however, already existed. It came through conversations with ac
 <section id="decision" markdown="1">
 ## The decision at stake
 
-<p class="pull">Measure satisfaction, or design the service that turns every signal into an action with an owner?</p>
+<p class="pull">Was measuring satisfaction enough, or did someone need to own the response to each signal?</p>
 
-A standalone survey would have produced a number with no capacity to respond. The real decision was **what listening process the organization needed** and how much of it could be implemented first without adding a load teams couldn't sustain.
+With a survey alone, the organization would have a number and no one in charge of responding. The decision was **what listening process it needed** and which part could be implemented first without overloading the teams.
 </section>
 
 <section id="role" markdown="1">
@@ -65,7 +65,7 @@ A standalone survey would have produced a number with no capacity to respond. Th
 
 <div class="role-split">
 <div><h3>My part</h3><ul><li>I planned and ran research on the current process.</li><li>I synthesized with affinity mapping and built the AS-IS blueprint.</li><li>I designed and facilitated workshops to agree on the TO-BE and owners.</li><li>I designed instruments, taxonomy, routing rules and close-the-loop.</li><li>I specified automations, tracking views and the MVP, dry run and pilot plan.</li></ul></div>
-<div><h3>How to read this case</h3><ul><li>Each section distinguishes what was diagnosis carried out, what was a design decision and what is still pending implementation or measurement.</li><li>The original documentation is internal. All artifacts are reconstructions with illustrative content and no client data.</li></ul></div>
+<div><h3>Scope</h3><ul><li>The diagnosis and design are done. Implementation and measurement are pending.</li><li>The artifacts are reconstructions with no client data.</li></ul></div>
 </div>
 </section>
 
@@ -189,7 +189,7 @@ The blueprint made visible what happened behind the client relationship. The seq
 <section id="architecture" markdown="1">
 ## Listening architecture
 
-The central design decision was to **separate two kinds of listening** that answer different questions, and connect them in a shared record.
+I separated **two kinds of listening**, which answer different questions, and connected them in a shared record.
 
 <figure class="artifact" aria-labelledby="e4-t">
 {% include artifact-head.html id="e4" kind="reconstruction" title="Periodic and operational listening: moments and triggers" question="When to ask, whom, and for what purpose?" %}
@@ -213,7 +213,7 @@ The central design decision was to **separate two kinds of listening** that answ
 <section id="instruments" markdown="1">
 ## Instruments
 
-The survey had to serve two client audiences who judge different things: the person who decides on the contract, and the person who works with the team day to day. The answer was **a shared structure with one question that changes by role**.
+The survey had to serve two client audiences who judge different things: the person who decides on the contract, and the person who works with the team day to day. So I built **a shared structure with one question that changes by role**.
 
 <figure class="artifact" aria-labelledby="e5-t">
 {% include artifact-head.html id="e5" kind="reconstruction" title="CSAT survey by role" question="How do we compare across accounts and still hear profiles who value different things?" %}
@@ -392,6 +392,4 @@ So the system wouldn't depend on people's memory, I specified an automated workf
 ## Limitations and reflection
 
 The system is designed but not yet tested in operation. The main risk lies in **adoption of the process**: that owners close cases and that listening isn't felt as extra work. That's why the plan starts with a dry run and a small MVP.
-
-What I value most in this case is the reframe: the question "which survey do we send?" hid a more useful one, "what do we do with what the client tells us?".
 </section>

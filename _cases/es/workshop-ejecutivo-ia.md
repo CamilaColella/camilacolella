@@ -45,12 +45,12 @@ og_image: /assets/og/es/workshop-ejecutivo-ia.png
 
 El laboratorio de cocreación de la consultora organizó, junto a un proveedor tecnológico, un workshop presencial con 20 líderes de tecnología y producto de organizaciones de distintas industrias. El tema era la adopción de inteligencia artificial.
 
-El encuentro tenía **dos objetivos que podían tensionarse**:
+El encuentro tenía **dos objetivos que podían chocar**:
 
 - **Interno:** mejorar la capacidad de diseñar workshops que demuestren el valor de la cocreación.
 - **Comercial:** identificar intereses, madurez y necesidades de acompañamiento de los participantes.
 
-Si la sesión se percibía como una presentación comercial, se perdían ambos. El diseño tenía que producir valor real para los asistentes y, a la vez, evidencia útil para la consultora.
+Si la sesión se sentía como una presentación comercial, no se cumplía ninguno. Tenía que servirles a los asistentes y, al mismo tiempo, darle información útil a la consultora.
 </section>
 
 <section id="rol" markdown="1">
@@ -89,7 +89,7 @@ Antes de diseñar consignas, revisé reportes públicos de consultoras y organis
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> elegir como punto de partida los dolores compartidos que no exponen ventajas competitivas, y dejar que los temas vinculados con la oferta del proveedor surgieran de los participantes. Reconstrucción del documento de desk research; se omiten las cifras citadas de terceros.</figcaption>
 </figure>
 
-El mismo desk research identificó tres patrones de segundo orden que orientaron el tono de la sesión: **urgencia simultánea** (varias transformaciones a la vez sin capacidad para secuenciarlas), **brecha entre decisión e implementación** y la región como un **entorno de adaptación constante**, que también es una capacidad.
+También aparecieron tres patrones que definieron el tono de la sesión: **urgencia simultánea** (varias transformaciones a la vez, sin capacidad para ordenarlas), **brecha entre decisión e implementación** y la **adaptación constante** como rasgo de la región.
 </section>
 
 <section id="diseno" markdown="1">
@@ -125,7 +125,7 @@ Tres decisiones de diseño respondieron a la audiencia: poco tiempo, alta exposi
 <section id="dinamicas" markdown="1">
 ## Dinámicas en sala
 
-La sesión combinó un pulso en vivo con herramientas de votación, para nivelar, con tres dinámicas que llevaban de la superficie del problema a la acción.
+La sesión empezó con un pulso en vivo con votación, para nivelar al grupo, y siguió con tres dinámicas que iban del problema a la acción.
 
 <figure class="artifact" aria-labelledby="w3-t">
 {% include artifact-head.html id="w3" kind="reconstruction" title="Iceberg, Primer paso y Palanca" question="¿Cómo pasar de quejas visibles a condiciones de fondo y luego a acciones?" %}
@@ -192,7 +192,7 @@ Después del encuentro analicé tres fuentes: el pulso en vivo, las acciones gru
 <section id="hallazgos" markdown="1">
 ## Hallazgos y nivel de evidencia
 
-El insight principal fue que la oportunidad estaba en **ayudar a las organizaciones a pasar de la experimentación a una adopción gobernada y medible**, más que en vender IA como solución.
+La oportunidad principal estaba en **acompañar a las organizaciones en el paso de la experimentación a una adopción gobernada y medible**.
 
 <figure class="artifact" aria-labelledby="w5-t">
 {% include artifact-head.html id="w5" kind="reconstruction" title="Patrones y alcance de cada afirmación" question="¿Qué se puede afirmar a partir de un workshop y qué no?" %}
@@ -254,7 +254,7 @@ El insight principal fue que la oportunidad estaba en **ayudar a las organizacio
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-El formato de workshop produce evidencia rica pero sesgada: participan quienes aceptaron la invitación, en un contexto organizado por proveedores. Por eso el análisis se presentó como lectura exploratoria y no como diagnóstico del mercado.
+Un workshop da mucha información, pero sesgada: participan quienes aceptaron la invitación, en un contexto organizado por proveedores. Por eso el análisis se presentó como lectura exploratoria y no como diagnóstico del mercado.
 
-En un encuentro con objetivos comerciales, **forzar la venta pone en riesgo el objetivo comercial**. Funcionó mejor dejar que cada participante formulara su propio problema.
+Para la parte comercial, funcionó mejor que cada participante formulara su propio problema que presentarle una solución.
 </section>

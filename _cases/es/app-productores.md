@@ -52,7 +52,7 @@ La organización estaba evaluando desarrollar una **app móvil específica** par
 
 <p class="pull">¿Se justificaba desarrollar un canal nuevo para los productores?</p>
 
-Reencuadrar la pregunta cambió el tipo de investigación. Un pedido de "validar la app" suele terminar en un testeo de concepto con resultados favorables, porque a las personas les cuesta rechazar una herramienta gratuita que se les presenta como mejora. La decisión real era de **inversión y priorización**: construir, esperar o mejorar lo que ya existía.
+Un pedido de "validar la app" suele terminar en un testeo de concepto con resultados favorables, porque a la gente le cuesta rechazar una herramienta gratis que se le presenta como mejora. Lo que había que decidir era **dónde invertir**: construir la app, esperar o mejorar lo que ya existía. Eso pedía otro tipo de investigación.
 </section>
 
 <section id="rol" markdown="1">
@@ -91,7 +91,7 @@ Elegí métodos que permitieran **contrastar lo que las personas dicen con lo qu
 <section id="proceso" markdown="1">
 ## Del interés declarado a la decisión
 
-La secuencia muestra cómo se fue transformando la pregunta a medida que aparecía evidencia. Podés recorrerla paso a paso o ver todos los pasos juntos.
+La secuencia muestra cómo cambió la pregunta a medida que aparecía evidencia.
 
 <figure class="artifact" aria-labelledby="a2-t">
 {% include artifact-head.html id="a2" kind="reconstruction" title="Evolución del razonamiento: de la idea a la recomendación" question="¿Cómo pasó la conversación de diseñar una app a decidir dónde invertir?" %}
@@ -175,5 +175,5 @@ La secuencia muestra cómo se fue transformando la pregunta a medida que aparec�
 
 La investigación fue cualitativa: permite entender por qué la app no encajaba, pero no dimensionar cuántos productores la habrían usado. Con más tiempo, hubiera sumado un análisis de uso de la web para cuantificar las fricciones detectadas.
 
-Acá el aporte del research fue **evitar construir algo que no se iba a usar**. Como la idea tenía apoyo interno, para presentar evidencia en contra tuve que encuadrar bien la pregunta desde el inicio y mostrar todo el razonamiento, además de la conclusión.
+Como la idea tenía apoyo interno, para presentar evidencia en contra tuve que encuadrar bien la pregunta desde el inicio y mostrar el razonamiento completo junto con la conclusión.
 </section>

@@ -25,7 +25,7 @@ summary:
   problem: El funnel de alta mostraba interrupciones en pasos clave, sobre todo en la validación de identidad, sin una explicación de sus causas.
   decision: Qué cambios priorizar en el onboarding y cómo medir si funcionaban.
   contribution: Diseñé y lideré la investigación, crucé datos cuantitativos y cualitativos, formulé hipótesis de mejora y definí métricas y tableros de seguimiento.
-  method: Análisis de funnel para ubicar dónde se cortaba el alta, entrevistas para entender por qué y tests moderados con think-aloud para observar el comportamiento, y un benchmark para separar regulación de decisiones de producto. Los combiné porque ninguno alcanzaba solo para explicar el abandono.
+  method: Análisis de funnel para ubicar dónde se cortaba el alta, entrevistas para entender por qué y tests moderados con think-aloud para observar el comportamiento, y un benchmark para separar regulación de decisiones de producto. Por separado, ninguno explicaba el abandono.
   outcome: El equipo priorizó mejoras de claridad, confianza, recuperación de errores y progreso, con un marco de medición en Tableau y Looker Studio. El resultado de retención se publicará cuando esté verificado.
 toc:
   - { id: contexto, label: Contexto y problema }
@@ -45,9 +45,9 @@ og_image: /assets/og/es/onboarding-fintech.png
 <section id="contexto" markdown="1">
 ## Contexto y problema
 
-En una fintech, el alta es el primer producto que usa una persona: si no se completa, no hay cuenta, ni activación, ni relación. Además, el proceso incluye una **validación de identidad** con requisitos regulatorios que no se pueden simplificar a voluntad.
+El alta es lo primero que una persona usa de una fintech, y si no la termina no hay cuenta. El proceso incluye una **validación de identidad** con requisitos regulatorios que el equipo no podía simplificar por su cuenta.
 
-El equipo de producto tenía métricas del funnel y sabía en qué pasos se perdían usuarios. Lo que faltaba era una explicación de esas interrupciones que permitiera decidir qué cambiar sin eliminar controles obligatorios.
+El equipo de producto tenía métricas del funnel y sabía en qué pasos se perdían usuarios, pero no por qué. Sin eso era difícil decidir qué cambiar sin tocar controles obligatorios.
 </section>
 
 <section id="decision" markdown="1">
@@ -55,7 +55,7 @@ El equipo de producto tenía métricas del funnel y sabía en qué pasos se perd
 
 <p class="pull">¿Qué fricciones del alta dependen del diseño y cuáles del control regulatorio, y cuáles conviene atacar primero?</p>
 
-Además de dónde mejorar, había que saber **qué se podía cambiar**. Mostrar un paso como "difícil" no alcanzaba: había que distinguir entre un requisito, una mala explicación del requisito y un error de interfaz.
+También había que saber **qué se podía cambiar**. Ante cada paso difícil, distinguimos si el problema era el requisito, cómo se explicaba o un error de interfaz.
 </section>
 
 <section id="rol" markdown="1">
@@ -70,7 +70,7 @@ Además de dónde mejorar, había que saber **qué se podía cambiar**. Mostrar 
 <section id="metodo" markdown="1">
 ## Diseño metodológico
 
-Cada método respondía una parte distinta del problema. El orden importaba: primero localizar en los datos, después comprender con las personas y finalmente observar el comportamiento en el flujo.
+Cada método cubría una parte del problema. Primero ubiqué en los datos dónde se cortaba el alta, después hablé con personas para entender por qué y por último observé cómo usaban el flujo.
 
 <figure class="artifact" aria-labelledby="o1-t">
 {% include artifact-head.html id="o1" kind="reconstruction" title="Plan de investigación: segmentos, métodos y preguntas" question="¿A quién había que escuchar y con qué método para explicar el abandono?" %}
@@ -97,7 +97,7 @@ Cada método respondía una parte distinta del problema. El orden importaba: pri
 <section id="triangulacion" markdown="1">
 ## Triangulación
 
-Lo que más sirvió fue **cruzar las fuentes**: una señal del funnel pasaba a ser hallazgo cuando las entrevistas y los tests la explicaban de forma consistente.
+Tomé una señal del funnel como hallazgo solo cuando las entrevistas y los tests la explicaban de la misma manera.
 
 <figure class="artifact" aria-labelledby="o2-t">
 {% include artifact-head.html id="o2" kind="reconstruction" title="Matriz de triangulación: del dato a la hipótesis" question="¿Qué explicación sostenían a la vez los datos, las entrevistas y la observación?" %}
@@ -166,7 +166,7 @@ La investigación partió de cuatro hipótesis: que la información poco clara p
 <section id="hallazgos" markdown="1">
 ## Hallazgos
 
-1. **La validación de identidad generaba desconfianza.** Además de la tarea en sí, las personas no sabían para qué se pedían los datos ni qué pasaría con ellos.
+1. **La validación de identidad generaba desconfianza.** Las personas no sabían para qué se pedían los datos ni qué iba a pasar con ellos.
 2. **Los errores no eran accionables.** Los mensajes informaban que algo había fallado, pero no cómo corregirlo, y eso producía reintentos y abandonos.
 3. **El progreso era invisible.** Sin una indicación de pasos y pendientes, el alta se percibía más larga de lo que era.
 
@@ -251,7 +251,5 @@ Para que las mejoras pudieran evaluarse, cada hipótesis se vinculó con una mé
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total. Por eso el estudio terminó en hipótesis medibles y no en una lista de problemas.
-
-En un proceso regulado, el diseño no siempre puede quitar pasos, pero sí puede **hacer comprensible el control**: explicar por qué existe, qué hacer cuando algo falla y cuánto falta.
+Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total. Por eso el estudio cerró con hipótesis para medir después de cada cambio.
 </section>

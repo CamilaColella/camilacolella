@@ -81,7 +81,7 @@ Before recommending anything, I separated what could and couldn't be concluded f
 <section id="process" markdown="1">
 ## From signals to offering
 
-The reasoning moved in four steps. You can go through them one by one or see them all together.
+The analysis followed four steps.
 
 <figure class="artifact" aria-labelledby="pc2-t">
 {% include artifact-head.html id="pc2" kind="illustrative" title="From market signals to a service architecture" question="How do you go from what the market shows to an offering a buyer understands?" %}
