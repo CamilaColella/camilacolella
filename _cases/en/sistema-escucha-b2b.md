@@ -175,7 +175,7 @@ The blueprint made visible what happened behind the client relationship. The seq
 </li>
 </ol>
 </div>
-<p class="bp-legend"><span><span style="color:var(--c-accent-strong);font-weight:700">▲</span> Pain point (AS-IS)</span><span><span style="color:var(--s-measured);font-weight:700">●</span> Design improvement (TO-BE)</span><span>Dashed line: line of visibility</span></p>
+<p class="bp-legend"><span><span aria-hidden="true" style="font-weight:700">▲</span> Pain point (AS-IS)</span><span><span aria-hidden="true" style="font-weight:700">●</span> Design improvement (TO-BE)</span><span>Dashed line: line of visibility</span></p>
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> helping Operations see the problem as a process and agree on the TO-BE as the design goal. Blueprint reconstruction with summarized content: stages and layers follow the original; the text doesn't reproduce the internal document. The AS-IS was diagnosis carried out; the TO-BE is a design proposal.</figcaption>
 </figure>

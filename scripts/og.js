@@ -5,14 +5,13 @@ const fs = require('fs'); const path = require('path'); const { execFileSync } =
 const root = path.resolve(__dirname, '..');
 const items = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const font = f => 'data:font/woff2;base64,' + fs.readFileSync(path.join(root, 'assets/fonts', f)).toString('base64');
-const colors = { measured:'#17663a', decision:'#1c4aa0', delivered:'#3a4250', observed:'#7a2f5e', recommendation:'#5a2fa0', hypothesis:'#874600', expected:'#0d5f5f', pending:'#8c2312' };
+const colors = { measured:'#0b4f7a', decision:'#4a3aa8', delivered:'#3a4250', observed:'#7a2f5e', recommendation:'#6e2a8f', hypothesis:'#874600', expected:'#12151a', pending:'#555e6e' };
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const html = it => `<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:H;src:url(${font('hanken-grotesk-var.woff2')})}
-@font-face{font-family:B;src:url(${font('bricolage-grotesque-var.woff2')})}
-*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;background:#fff;font-family:H;color:#12151a;padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between;border-top:14px solid #b7321c}
+*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;background:#fff;font-family:H;color:#12151a;padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between;border-top:14px solid #2b43b0}
 .k{font-size:24px;font-weight:700;color:#555e6e;letter-spacing:.01em}
-h1{font-family:B;font-weight:700;font-size:${it.title.length>110?50:it.title.length>80?58:66}px;line-height:1.06;letter-spacing:-.02em;max-width:1040px}
+h1{font-family:H;font-weight:700;font-size:${it.title.length>110?50:it.title.length>80?58:66}px;line-height:1.06;letter-spacing:-.02em;max-width:1040px}
 .f{display:flex;justify-content:space-between;align-items:center;font-size:24px}
 .s{font-weight:700;color:${colors[it.status_type]||'#12151a'};border:3px solid currentColor;border-radius:999px;padding:8px 22px}
 .n{font-weight:700}.n span{color:#555e6e;font-weight:500}

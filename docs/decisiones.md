@@ -13,4 +13,5 @@
 | 2026-12-03 | Teléfono en contacto y CV | Pedido explícito de Camila. |
 | 2026-12-03 | Workshop IA: 20 líderes y rol de Camila en la investigación de audiencia | Confirmado por Camila. |
 | 2026-12-03 | NTH: UX Researcher Sr desde julio de 2025 | Confirmado por Camila. |
-| 2026-12-03 | Sin beige ni degradados; tipografías Hanken Grotesk y Bricolage Grotesque autoalojadas | Dirección visual pedida; sin dependencias externas ni rastreo de terceros. |
+| 2026-12-03 | Sin beige ni degradados; tipografía Hanken Grotesk autoalojada | Dirección visual pedida; sin dependencias externas ni rastreo de terceros. |
+| 2026-12-03 | Una sola familia (Hanken Grotesk) también para títulos y destaques; acento azul cobalto; sin rojos ni verdes en estados ni artefactos | Pedido de Camila: más legibilidad en destaques y evitar colores que connoten éxito o error. Los estados se distinguen por texto e ícono. |

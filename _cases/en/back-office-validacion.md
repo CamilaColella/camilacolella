@@ -83,9 +83,9 @@ Explicit states keep an application from ending up in limbo. Each transition has
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3a4250"/></marker></defs>
 <g font-family="Hanken Grotesk, system-ui, sans-serif" font-size="14" fill="#12151a">
 <rect x="20" y="100" width="130" height="48" rx="24" fill="#fff0d9" stroke="#874600" stroke-width="2"/><text x="85" y="129" text-anchor="middle" font-weight="700">Pending</text>
-<rect x="250" y="100" width="150" height="48" rx="24" fill="#e5ecfa" stroke="#1c4aa0" stroke-width="2"/><text x="325" y="129" text-anchor="middle" font-weight="700">In review</text>
-<rect x="560" y="20" width="160" height="48" rx="24" fill="#e3f3e8" stroke="#17663a" stroke-width="2"/><text x="640" y="49" text-anchor="middle" font-weight="700">Approved</text>
-<rect x="560" y="100" width="160" height="48" rx="24" fill="#fbeae6" stroke="#8c2312" stroke-width="2"/><text x="640" y="129" text-anchor="middle" font-weight="700">Flagged</text>
+<rect x="250" y="100" width="150" height="48" rx="24" fill="#ecebf9" stroke="#4a3aa8" stroke-width="2"/><text x="325" y="129" text-anchor="middle" font-weight="700">In review</text>
+<rect x="560" y="20" width="160" height="48" rx="24" fill="#e1eef7" stroke="#0b4f7a" stroke-width="2"/><text x="640" y="49" text-anchor="middle" font-weight="700">Approved</text>
+<rect x="560" y="100" width="160" height="48" rx="24" fill="#f8e8f1" stroke="#7a2f5e" stroke-width="2"/><text x="640" y="129" text-anchor="middle" font-weight="700">Flagged</text>
 <rect x="560" y="180" width="160" height="48" rx="24" fill="#eceef2" stroke="#3a4250" stroke-width="2"/><text x="640" y="209" text-anchor="middle" font-weight="700">Rejected</text>
 <path d="M150 124H246" stroke="#3a4250" stroke-width="2" fill="none" marker-end="url(#ar)"/><text x="198" y="114" text-anchor="middle" font-size="12">assign</text>
 <path d="M400 112L556 50" stroke="#3a4250" stroke-width="2" fill="none" marker-end="url(#ar)"/><text x="470" y="66" text-anchor="middle" font-size="12">criteria met</text>

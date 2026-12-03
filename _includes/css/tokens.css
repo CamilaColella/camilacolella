@@ -9,16 +9,10 @@
   font-weight: 100 900;
   src: url("/assets/fonts/hanken-grotesk-var.woff2") format("woff2");
 }
-@font-face {
-  font-family: "Bricolage Grotesque";
-  font-style: normal;
-  font-display: swap;
-  font-weight: 200 800;
-  src: url("/assets/fonts/bricolage-grotesque-var.woff2") format("woff2");
-}
 
 :root {
-  /* Color — neutros fríos (sin beige), un acento y una paleta semántica de evidencia */
+  /* Color — neutros fríos (sin beige), un acento y una paleta semántica de evidencia.
+     Sin rojos ni verdes: no se usa color con connotación de éxito o error. */
   --c-bg: #ffffff;
   --c-bg-2: #f4f5f7;
   --c-bg-3: #e9ecf0;
@@ -27,34 +21,34 @@
   --c-muted: #555e6e;        /* 6.6:1 */
   --c-line: #d5dae1;         /* separadores decorativos */
   --c-line-strong: #737c8c;  /* bordes de controles: 4.2:1 */
-  --c-accent: #b7321c;       /* 5.9:1 — links, acción primaria */
-  --c-accent-strong: #8c2312;
-  --c-accent-soft: #fbeae6;
+  --c-accent: #2b43b0;       /* 8.3:1 — links, acción primaria */
+  --c-accent-strong: #1d2e80;
+  --c-accent-soft: #e8ecfa;
   --c-focus: #1849c9;        /* anillo de foco: 7.3:1 sobre blanco, 6.4:1 sobre bg-2 */
   --c-invert-bg: #12151a;
   --c-invert-ink: #f4f5f7;
 
   /* Estados de evidencia (texto/fondo, todos ≥ 4.5:1) */
-  --s-measured: #17663a;       --s-measured-bg: #e3f3e8;
-  --s-decision: #1c4aa0;       --s-decision-bg: #e5ecfa;
+  --s-measured: #0b4f7a;       --s-measured-bg: #e1eef7;
+  --s-decision: #4a3aa8;       --s-decision-bg: #ecebf9;
   --s-delivered: #3a4250;      --s-delivered-bg: #eceef2;
   --s-observed: #7a2f5e;       --s-observed-bg: #f8e8f1;
-  --s-recommendation: #5a2fa0; --s-recommendation-bg: #efe8fa;
+  --s-recommendation: #6e2a8f; --s-recommendation-bg: #f3e8f8;
   --s-hypothesis: #874600;     --s-hypothesis-bg: #fff0d9;
-  --s-expected: #0d5f5f;       --s-expected-bg: #e0f2f1;
+  --s-expected: #12151a;       --s-expected-bg: #f4f5f7;
   --s-pending: #555e6e;        --s-pending-bg: #ffffff;
 
   /* Visualización de datos: categorías (distinguibles también por patrón/etiqueta) */
-  --d-1: #1c4aa0;
-  --d-2: #b7321c;
-  --d-3: #0d5f5f;
+  --d-1: #2b43b0;
+  --d-2: #7a2f5e;
+  --d-3: #0b4f7a;
   --d-4: #874600;
-  --d-5: #5a2fa0;
+  --d-5: #6e2a8f;
   --d-neutral: #9aa3b0;
 
   /* Tipografía */
   --f-text: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --f-display: "Bricolage Grotesque", "Hanken Grotesk", system-ui, sans-serif;
+  --f-display: var(--f-text); /* una sola familia: más legible en títulos y destaques */
   --fs-xs: 0.875rem;                                   /* 14px: solo metadatos */
   --fs-sm: 0.9375rem;                                  /* 15px */
   --fs-base: clamp(1.0625rem, 0.3vw + 1rem, 1.125rem);  /* 17–18px */

@@ -175,7 +175,7 @@ El blueprint hizo visible lo que pasaba detrás de la relación con el cliente. 
 </li>
 </ol>
 </div>
-<p class="bp-legend"><span><span style="color:var(--c-accent-strong);font-weight:700">▲</span> Punto de dolor (AS-IS)</span><span><span style="color:var(--s-measured);font-weight:700">●</span> Mejora de diseño (TO-BE)</span><span>Línea punteada: línea de visibilidad</span></p>
+<p class="bp-legend"><span><span aria-hidden="true" style="font-weight:700">▲</span> Punto de dolor (AS-IS)</span><span><span aria-hidden="true" style="font-weight:700">●</span> Mejora de diseño (TO-BE)</span><span>Línea punteada: línea de visibilidad</span></p>
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que Operaciones viera el problema como un circuito y acordara el TO-BE como objetivo de diseño. Reconstrucción del blueprint con contenido sintetizado: las etapas y capas siguen el original; los textos no reproducen el documento interno. El AS-IS fue diagnóstico realizado; el TO-BE es una propuesta de diseño.</figcaption>
 </figure>
