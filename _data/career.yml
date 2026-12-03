@@ -23,11 +23,10 @@ roles:
       - period: { es: "2025", en: "2025" }
         label: { es: "Asignación a un banco: discovery con células de producto en un entorno regulado", en: "Assignment at a bank: discovery with product squads in a regulated environment" }
     gained: { es: "Consultoría, facilitación estratégica, Service Design, diseño de oferta", en: "Consulting, strategic facilitation, service design, offering design" }
-    cases: [sistema-escucha-b2b, workshop-ejecutivo-ia, gobernanza-ia, rediseno-workshop-tecnico, laboratorio-cocreacion, demanda-roles, portfolio-comercial, discovery-banca]
   - org: Provincia ART
     org_note: { es: "Seguros", en: "Insurance" }
     period: { es: "sep 2024 – 2025", en: "Sep 2024 – 2025" }
-    title: { es: "UX Researcher Ssr", en: "UX Researcher (mid-level)" }
+    title: { es: "Líder de UX Research", en: "UX Research Lead" }
     scope:
       es:
         - Integré Research a la planificación de equipos Scrum para reducir pedidos ad hoc y dar continuidad a la investigación.
@@ -38,7 +37,6 @@ roles:
         - I combined usability tests, interviews, surveys and A/B experiments with behavioral analytics (Microsoft Clarity, Qlik Sense).
         - I contrasted stated perception with observed behavior to inform product decisions, including the evaluation of an app for insurance brokers.
     gained: { es: "Analítica de comportamiento, experimentación, research integrado a Scrum", en: "Behavioral analytics, experimentation, research embedded in Scrum" }
-    cases: [app-productores, research-ops]
   - org: Prex
     org_note: { es: "Fintech · Argentina y Perú", en: "Fintech · Argentina and Peru" }
     period: { es: "jul 2023 – sep 2024", en: "Jul 2023 – Sep 2024" }
@@ -55,7 +53,6 @@ roles:
         - I developed and documented the Experience team's UX Research handbook.
         - I facilitated workshops to define hypotheses, metrics and validation dashboards.
     gained: { es: "Product analytics, Research Ops, investigación de onboarding regulado", en: "Product analytics, Research Ops, regulated onboarding research" }
-    cases: [onboarding-fintech, research-ops]
   - org: Coderhouse
     org_note: { es: "Educación tecnológica", en: "Tech education" }
     period: { es: "dic 2022 – dic 2023", en: "Dec 2022 – Dec 2023" }
@@ -64,7 +61,6 @@ roles:
       es: [Acompañé y evalué proyectos de estudiantes de UX Research.]
       en: [I supported and assessed UX Research students' projects.]
     gained: { es: "Transferencia metodológica", en: "Teaching research methods" }
-    cases: []
   - org: clicOH
     org_note: { es: "Logística last-mile", en: "Last-mile logistics" }
     period: { es: "nov 2022 – may 2023", en: "Nov 2022 – May 2023" }
@@ -79,7 +75,6 @@ roles:
         - Interviews to build user personas and jobs to be done for several products.
         - Workshops with Product and Design to co-create and validate profiles.
     gained: { es: "Investigación en campo, JTBD, primeras facilitaciones", en: "Field research, JTBD, first facilitation work" }
-    cases: []
   - org: Pency
     org_note: { es: "Startup de comercio digital", en: "Digital commerce startup" }
     period: { es: "abr – sep 2022", en: "Apr – Sep 2022" }
@@ -88,7 +83,6 @@ roles:
       es: [Entrevistas, análisis heurísticos y encuestas integrados en entregables semanales.]
       en: [Interviews, heuristic reviews and surveys delivered in weekly cycles.]
     gained: { es: "Ritmo de entrega en producto", en: "Product delivery cadence" }
-    cases: []
   - org: Tap
     org_note: { es: "Fintech", en: "Fintech" }
     period: { es: "feb – abr 2022", en: "Feb – Apr 2022" }
@@ -101,10 +95,9 @@ roles:
         - Development and design of the back office for validators, with IT and Product.
         - Design and planning of manual user validation flows and processes.
     gained: { es: "Diseño de procesos y herramientas internas", en: "Process and internal tool design" }
-    cases: [back-office-validacion]
 antecedents:
-  es: "Antes de 2022 trabajé como agente de onboarding en una fintech (Ualá, 2021–2022): validación de usuarios, pedidos de información complementaria y soporte. Esa experiencia operativa es la base de mi trabajo posterior en onboarding y back office."
-  en: "Before 2022 I worked as an onboarding agent at a fintech (Ualá, 2021–2022): user validation, requests for additional information and support. That operational experience grounds my later work on onboarding and back-office tools."
+  es: "Antes de 2022 trabajé como agente de onboarding en una fintech (Ualá, 2021–2022): validación de usuarios, pedidos de información complementaria y soporte."
+  en: "Before 2022 I worked as an onboarding agent at a fintech (Ualá, 2021–2022): user validation, requests for additional information and support."
 education:
   - name: { es: "Licenciatura en Psicología (en curso)", en: "BA in Psychology (in progress)" }
     org: Universidad del Salvador

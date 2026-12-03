@@ -5,7 +5,7 @@ Portfolio profesional de una UX Researcher. Jekyll 3.10 (gema `github-pages`), s
 
 ## Reglas que no se negocian
 1. **No inventar** entrevistas, cantidades de participantes, métricas, resultados, procesos, decisiones ni impacto. Si un dato no está en una fuente verificada, se marca como pendiente.
-2. **Confidencialidad:** los clientes se anonimizan (“consultora tecnológica B2B”, “entidad financiera”, etc.). Los empleadores pueden nombrarse solo en Trayectoria. Nunca combinar datos que identifiquen a una organización. La lista de clientes a anonimizar vive fuera del repo.
+2. **Confidencialidad:** los clientes se anonimizan (“consultora tecnológica B2B”, “entidad financiera”, etc.). Los empleadores pueden nombrarse solo en Trayectoria (página, bloque de la home y CV), sin vincularlos nunca con casos. Nunca combinar datos que identifiquen a una organización. La lista de clientes a anonimizar vive fuera del repo.
 3. **Cifras internas:** no se publican sin autorización explícita. El resultado de retención del onboarding queda como `pending` hasta verificar definición, cohorte, período, fuente y atribución.
 4. **Documentos originales:** nunca se versionan. Van en `private-research/` (ignorado por git).
 5. **Artefactos:** cada uno declara su tipo (`reconstruction`, `illustrative`, `concept`, `synthetic`, `anonymized`) y cierra con “Qué permitió”.

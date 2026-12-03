@@ -1,12 +1,11 @@
 {%- assign L = page.lang -%}
 {%- assign t = site.data.i18n[L] -%}
 {%- assign cv = site.data.career -%}
-{%- assign allcases = site.cases | where: "lang", L -%}
 <section class="case-head cv-head">
   <div class="wrap">
     <p class="eyebrow">{{ t.nav.career }}</p>
     <h1>{% if L == "en" %}Experience and education{% else %}Trayectoria y formación{% endif %}</h1>
-    <p class="lead">{% if L == "en" %}UX Researcher with experience in fintech, banking, insurance and technology consulting since 2022. Employers are named; clients in the case studies are anonymized.{% else %}UX Researcher con experiencia en fintech, banca, seguros y consultoría tecnológica desde 2022. Los empleadores figuran con su nombre; los clientes de los casos están anonimizados.{% endif %}</p>
+    <p class="lead">{% if L == "en" %}UX Researcher with experience in fintech, banking, insurance and technology consulting since 2022.{% else %}UX Researcher con experiencia en fintech, banca, seguros y consultoría tecnológica desde 2022.{% endif %}</p>
     <div class="cv-print-contact">
       <p class="cv-name">Camila Colella</p>
       <p>{{ t.role_line }} · {{ t.location }}</p>
@@ -34,10 +33,6 @@
         <dl class="timeline__side">
           <dt>{% if L == "en" %}Capabilities developed{% else %}Capacidades desarrolladas{% endif %}</dt>
           <dd>{{ r.gained[L] }}</dd>
-          {%- if r.cases.size > 0 %}
-          <dt>{% if L == "en" %}Related cases{% else %}Casos relacionados{% endif %}</dt>
-          <dd><ul class="plain">{% for ref in r.cases %}{% assign c = allcases | where: "ref", ref | first %}{% if c %}<li><a href="{{ c.url }}">{{ c.short_title }}</a></li>{% endif %}{% endfor %}</ul></dd>
-          {%- endif %}
         </dl>
       </li>
       {%- endfor %}
