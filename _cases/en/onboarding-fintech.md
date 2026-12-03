@@ -6,7 +6,7 @@ featured: true
 featured_order: 3
 permalink: /en/cases/fintech-onboarding/
 short_title: Onboarding and activation at a fintech
-title: "Why sign-up was breaking down at a fintech"
+title: "Researching drop-off in a fintech sign-up flow"
 description: "UX Research and Product Analytics case at a fintech. I triangulated funnel data, interviews, usability tests and a market benchmark to explain drop-off during identity verification and define hypotheses and tracking metrics."
 dek: Funnel data showed where sign-up broke down, but not why. I combined funnel analysis, interviews with people who completed and abandoned the process, moderated tests and a market benchmark to explain those drop-offs and turn them into measurable design hypotheses.
 card: I triangulated funnel data, interviews, think-aloud tests and a benchmark to explain drop-off in identity verification. Recommendations were tied to metrics and tracking dashboards.

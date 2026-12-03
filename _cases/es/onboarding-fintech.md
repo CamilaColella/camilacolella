@@ -6,7 +6,7 @@ featured: true
 featured_order: 3
 permalink: /casos/onboarding-fintech/
 short_title: Onboarding y activación en una fintech
-title: "Por qué se interrumpía el alta en una fintech"
+title: "Investigación del abandono en el alta de una fintech"
 description: Caso de UX Research y Product Analytics en una fintech. Triangulé funnel, entrevistas y tests de usabilidad para explicar abandonos en la validación de identidad y definir hipótesis y métricas de seguimiento.
 dek: Los datos del funnel mostraban en qué pasos se interrumpía el alta, pero no por qué. Combiné análisis de funnel, entrevistas con personas que completaron y abandonaron el proceso y tests moderados para explicar esas interrupciones y convertirlas en hipótesis de diseño medibles.
 card: Triangulé funnel, entrevistas y tests think-aloud para explicar abandonos en la validación de identidad. Las recomendaciones se vincularon a métricas y tableros de seguimiento.

@@ -6,7 +6,7 @@ featured: true
 featured_order: 4
 permalink: /en/cases/executive-ai-workshop/
 short_title: Executive workshop on AI adoption
-title: "AI adoption workshop with 20 technology and product leaders"
+title: "A workshop with 20 leaders to identify AI adoption barriers and service opportunities"
 description: "Strategic facilitation and research case. Desk research on executive tensions, design of a workshop with technology leaders, thematic analysis of what they produced and translation of AI adoption barriers into service opportunities."
 dek: "A session with 20 technology and product leaders from different industries had two goals at once: deliver value to participants and open sales conversations. I did the research that adapted needs, concerns, communication styles and AI trends to this audience, and turned it into the workshop's content, presentation and activities."
 card: Desk research, prompts and activities (Iceberg, First step and Lever), thematic analysis and a commercial synthesis. Exploratory findings; opportunities still to be validated.

@@ -6,7 +6,7 @@ featured: true
 featured_order: 4
 permalink: /casos/workshop-ejecutivo-ia/
 short_title: Workshop ejecutivo sobre adopción de IA
-title: "Workshop sobre adopción de IA con 20 líderes de tecnología y producto"
+title: "Workshop con 20 líderes para detectar barreras de adopción de IA y oportunidades de servicio"
 description: Caso de facilitación estratégica e investigación. Desk research sobre tensiones ejecutivas, diseño de un workshop con líderes de tecnología, análisis temático de su producción y traducción de barreras de adopción de IA en oportunidades de servicio.
 dek: "Un encuentro con 20 líderes de tecnología y producto de distintas industrias tenía dos objetivos a la vez: aportar valor a los participantes y abrir conversaciones comerciales. Hice la investigación que adaptó necesidades, preocupaciones, estilos de comunicación y tendencias sobre IA al tipo de público, y la traduje en el contenido, la presentación y las dinámicas del workshop."
 card: Desk research, diseño de consignas y dinámicas (Iceberg, Primer paso y Palanca), análisis temático y síntesis comercial. Hallazgos exploratorios, oportunidades por validar.
