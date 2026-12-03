@@ -3,10 +3,10 @@
    ========================================================================== */
 
 /* ---------- Hero ---------- */
-.hero { padding-block: clamp(3rem, 9vw, 7.5rem) clamp(2.5rem, 6vw, 5rem); }
+.hero { padding-block: clamp(2.5rem, 6vw, 5.5rem) clamp(2.5rem, 6vw, 5rem); }
 .hero__grid { display: grid; gap: var(--sp-7); }
 @media (min-width: 64em) { .hero__grid { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); align-items: end; } }
-.hero h1 { font-size: var(--fs-display); max-width: 15ch; }
+.hero h1 { font-size: clamp(2.375rem, 3.9vw + 1rem, 4.5rem); max-width: 21ch; }
 .hero h1 em { font-style: normal; color: var(--c-accent); }
 .hero .lead { margin-top: var(--sp-5); }
 .hero .btn-row { margin-top: var(--sp-6); }

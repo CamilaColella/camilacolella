@@ -22,7 +22,7 @@
 .artifact__cap details { margin-top: var(--sp-3); }
 .artifact__cap summary { cursor: pointer; font-weight: 700; color: var(--c-ink); min-height: var(--hit); display: inline-flex; align-items: center; }
 .artifact--wide { }
-@media (min-width: 80em) { .artifact--bleed { margin-right: calc(-1 * min(8vw, 6rem)); } }
+@media (min-width: 92em) { .artifact--bleed { margin-right: calc(-1 * min(8vw, 6rem)); } }
 
 /* ---------- Tablas / matrices ---------- */
 .table-scroll { overflow-x: auto; border-radius: var(--r-md); background: var(--c-bg); }
@@ -115,7 +115,7 @@
 .wf__progress { display: grid; grid-auto-flow: column; gap: 4px; }
 .wf__progress span { height: 4px; background: var(--c-bg-3); border-radius: 2px; }
 .wf__progress span.on { background: var(--c-ink); }
-.wf h5 { margin: 0; font-family: var(--f-display); font-size: 1.125rem; line-height: 1.2; }
+.wf h5, .wf .wf__h { margin: 0; font-family: var(--f-display); font-size: 1.125rem; line-height: 1.2; }
 .wf p { color: var(--c-ink-2); }
 .wf__block { background: var(--c-bg-2); border-radius: var(--r-sm); padding: var(--sp-3); }
 .wf__btn { margin-top: auto; background: var(--c-ink); color: #fff; text-align: center; border-radius: var(--r-md); padding: var(--sp-3); font-weight: 700; }

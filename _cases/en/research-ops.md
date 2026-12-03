@@ -118,7 +118,7 @@ This case brings together **three separate interventions**, presented together b
 <div class="artifact__body">
 <div class="wf wf--desktop" style="max-width:40rem">
 <div class="wf__bar"><span>Repository · finding</span><span>Synthetic data</span></div>
-<h5>People don't continue when they don't understand why data is requested</h5>
+<p class="wf__h">People don't continue when they don't understand why data is requested</p>
 <div class="table-scroll"><table class="wf-table">
 <tbody>
 <tr><th scope="row">Area</th><td>Onboarding</td></tr>

@@ -2,13 +2,14 @@
 {%- assign t = site.data.i18n[L] -%}
 {%- assign cv = site.data.career -%}
 {%- assign allcases = site.cases | where: "lang", L -%}
-<section class="case-head">
+<section class="case-head cv-head">
   <div class="wrap">
     <p class="eyebrow">{{ t.nav.career }}</p>
     <h1>{% if L == "en" %}Experience and education{% else %}Trayectoria y formación{% endif %}</h1>
     <p class="lead">{% if L == "en" %}UX Researcher with experience in fintech, banking, insurance and technology consulting since 2022. Employers are named; clients in the case studies are anonymized.{% else %}UX Researcher con experiencia en fintech, banca, seguros y consultoría tecnológica desde 2022. Los empleadores figuran con su nombre; los clientes de los casos están anonimizados.{% endif %}</p>
     <div class="cv-print-contact">
-      <p><strong>Camila Colella</strong> · {{ t.role_line }} · {{ t.location }}</p>
+      <p class="cv-name">Camila Colella</p>
+      <p>{{ t.role_line }} · {{ t.location }}</p>
       <p>{{ site.email }} · {{ site.phone }} · linkedin.com/in/camila-colella · camilacolella.github.io</p>
     </div>
     <div class="btn-row" style="margin-top:var(--sp-6)">

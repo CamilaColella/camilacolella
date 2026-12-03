@@ -11,7 +11,12 @@
   .seq.is-enhanced .seq__step { display: block !important; }
   .artifact, .timeline > li, .quick { break-inside: avoid; }
   a { color: #000; text-decoration: none; }
-  .cv-print-contact { display: block !important; }
+  .cv-print-contact { display: block !important; margin-top: 3mm; }
+  .cv-head .eyebrow, .cv-head h1 { display: none !important; }
+  .cv-name { font-family: var(--f-display); font-size: 22pt; font-weight: 700; line-height: 1.1; }
+  #contacto, .site-footer { display: none !important; }
+  .case-head .lead { display: none; }
+  .section--alt { background: none !important; }
   .timeline > li { padding-block: 3mm; grid-template-columns: 30mm 1fr !important; }
   .timeline__side { display: none; }
   .table-scroll { overflow: visible; }

@@ -118,7 +118,7 @@ Este caso reúne **tres intervenciones distintas**, que presento juntas porque r
 <div class="artifact__body">
 <div class="wf wf--desktop" style="max-width:40rem">
 <div class="wf__bar"><span>Repositorio · hallazgo</span><span>Datos sintéticos</span></div>
-<h5>Las personas no continúan cuando no entienden para qué se pide un dato</h5>
+<p class="wf__h">Las personas no continúan cuando no entienden para qué se pide un dato</p>
 <div class="table-scroll"><table class="wf-table">
 <tbody>
 <tr><th scope="row">Área</th><td>Onboarding</td></tr>

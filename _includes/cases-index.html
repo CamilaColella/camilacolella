@@ -28,6 +28,7 @@
   </form>
 
   <p class="muted" data-filter-empty hidden>{{ t.filter.empty }}</p>
+  <h2 class="visually-hidden">{% if page.lang == "en" %}Case list{% else %}Lista de casos{% endif %}</h2>
   <ol class="case-list" data-case-list>
     {%- for c in cases %}{% include case-row.html case=c %}{% endfor %}
   </ol>
