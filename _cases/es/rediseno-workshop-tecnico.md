@@ -5,7 +5,7 @@ order: 8
 featured: false
 permalink: /casos/rediseno-workshop-tecnico/
 short_title: Rediseño de un workshop para equipos técnicos
-title: "Cuando un workshop no conecta, el problema también es de diseño: de “cocreación” a mesa de dependencias"
+title: "Rediseño de un workshop para equipos técnicos de una entidad financiera"
 description: Caso de facilitación y gestión del cambio. Tras una primera sesión que la audiencia técnica leyó como abstracta, rediseñé encuadre, lenguaje y dinámicas hacia una mesa de dependencias, riesgos y capacidad con outputs operativos.
 dek: La primera presentación de una propuesta de cocreación a equipos de infraestructura, seguridad y operación de una entidad financiera no logró transmitir su valor. Diagnostiqué la brecha entre lo que quisimos decir y lo que se interpretó, y rediseñé la sesión con el lenguaje, las dinámicas y los outputs que esa audiencia reconoce como útiles.
 card: Diagnóstico de la brecha entre intención e interpretación, reencuadre del lenguaje y rediseño de dinámicas con dependency mapping, matrices de impacto y estimación individual antes de la discusión grupal.
@@ -38,7 +38,7 @@ og_image: /assets/og/es/rediseno-workshop-tecnico.png
 
 La consultora proponía complementar un assessment técnico con una instancia de alineamiento organizacional y operativo entre áreas. En la primera presentación, parte de la audiencia, con perfiles de infraestructura, seguridad, arquitectura y operación, la interpretó como algo abstracto, poco técnico o desconectado de su trabajo.
 
-Era tentador leerlo como resistencia. Preferí tratarlo como **un problema de diseño de la comunicación y de la experiencia**: si el valor no se entendía, la propuesta estaba mal encuadrada para esa audiencia.
+Se podía leer como resistencia, pero lo traté como **un problema de diseño de la comunicación y de la experiencia**: si el valor no se entendía, la propuesta estaba mal encuadrada para esa audiencia.
 </section>
 
 <section id="rol" markdown="1">
@@ -133,7 +133,7 @@ El desk research respaldó la hipótesis con tres ideas de práctica:
 </ol>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> mostrar al equipo y al sponsor que el cambio no era cosmético, sino de propósito, dinámica y output. Reconstrucción basada en el documento de reenfoque.</figcaption>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> mostrar al equipo y al sponsor que el cambio iba más allá de lo cosmético: cambiaban el propósito, la dinámica y el output. Reconstrucción basada en el documento de reenfoque.</figcaption>
 </figure>
 </section>
 
@@ -195,7 +195,7 @@ Si los equipos no se llevaban algo tangible, se reforzaba la percepción de pér
 - temas técnicos derivados a instancias específicas;
 - cadencia de seguimiento.
 
-También propuse que el **sponsor interno** abriera y cerrara la sesión, sin monopolizarla: la organización tenía que legitimar el espacio, no solo la consultora.
+También propuse que el **sponsor interno** abriera y cerrara la sesión, sin monopolizarla, para que el espacio tuviera el respaldo de la organización además del de la consultora.
 </section>
 
 <section id="resultados" markdown="1">
@@ -214,5 +214,5 @@ También propuse que el **sponsor interno** abriera y cerrara la sesión, sin mo
 
 El diagnóstico se apoyó en la experiencia de una sesión y en fuentes de práctica, no en entrevistas con la audiencia. Con más tiempo, habría validado el nuevo encuadre con dos o tres referentes técnicos antes de la sesión.
 
-El aprendizaje central: **un método de facilitación también tiene usuarios**. Si la audiencia no reconoce el valor de la dinámica, hay que rediseñar la dinámica, no convencer a la audiencia.
+Me quedo con que **un método de facilitación también tiene usuarios**. Si la audiencia no le ve valor a la dinámica, lo que hay que cambiar es la dinámica.
 </section>

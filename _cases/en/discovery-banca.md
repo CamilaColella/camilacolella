@@ -5,7 +5,7 @@ order: 4
 featured: false
 permalink: /en/cases/regulated-banking-discovery/
 short_title: Discovery in regulated banking
-title: "Discovery with non-negotiable constraints: banking and regulated digital products"
+title: "Discovery in banking: what can change and what can't"
 description: "Product discovery case in banking. I supported product squads in separating experience friction, regulatory constraints and technical dependencies, and in turning evidence into scope and prioritization criteria."
 dek: In banking, many friction points can't be removed because they come from regulation, risk controls or technical dependencies. I supported product squads in discovery to tell apart what could be changed, what needed a better explanation and what required coordination with other areas.
 card: I supported product squads in telling apart experience friction, regulatory constraints and technical dependencies, and in turning evidence into scope and prioritization criteria.
@@ -18,7 +18,7 @@ summary:
   problem: Product squads had open questions about flows and initiatives in an environment where every change had to be viable for Business, Technology and Compliance.
   decision: Which initiatives to prioritize, which flows to adjust and what scope to set without ignoring regulatory constraints or dependencies.
   contribution: I gathered context, constraints and stakeholder and user perspectives, and helped translate findings into prioritization criteria, flow adjustments and redefined initiatives.
-  method: Stakeholder and user interviews, flow analysis and classification of problems by type of constraint. The type of problem defines who can solve it.
+  method: Stakeholder and user interviews, flow analysis and classification of problems by type of constraint. The type of problem points to who can solve it.
   outcome: Documented contribution to the squads' discovery. Specific findings and decisions per initiative are confidential and not published.
 toc:
   - { id: context, label: Context and constraints }
@@ -74,7 +74,7 @@ In that context, a discovery that only lists user pain points doesn't help anyon
 <section id="classify" markdown="1">
 ## Classify the problem before proposing
 
-The most useful tool was a simple question applied to each friction point: **is this design, regulation or a dependency?** The answer changed the treatment and the owner.
+For each friction point we asked the same question: **is this design, regulation or a dependency?** The answer changed the treatment and the owner.
 
 <figure class="artifact" aria-labelledby="d2-t">
 {% include artifact-head.html id="d2" kind="illustrative" title="Friction points classified by type of constraint" question="What can product change, and what needs another area?" %}
@@ -142,5 +142,5 @@ The most useful tool was a simple question applied to each friction point: **is 
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-This case is told through its method more than its results, because confidentiality requires it. What I can show is the judgment behind it: in regulated environments, **classifying the problem is part of research**, and it saves cycles of proposals that can't be approved later.
+Because of confidentiality, this case shows the method and not the results. In regulated environments, **classifying the problem is part of research**: it avoids building proposals that can't be approved later.
 </section>

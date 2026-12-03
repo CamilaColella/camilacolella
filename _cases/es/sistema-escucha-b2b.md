@@ -6,9 +6,9 @@ featured: true
 featured_order: 2
 permalink: /casos/sistema-escucha-b2b/
 short_title: Sistema de escucha y satisfacción B2B
-title: "Un pedido de encuesta convertido en sistema de escucha: CSAT, gestión del feedback y cierre del ciclo"
+title: "De un pedido de encuesta a un sistema de escucha de clientes B2B"
 description: Caso de CX y Service Design en una consultora B2B. Reencuadré un pedido de CSAT como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, taxonomía, reglas de derivación, automatizaciones y un piloto por validar.
-dek: El pedido inicial era medir la satisfacción de clientes con una encuesta. La investigación mostró que el problema no era la falta de un indicador, sino la falta de un circuito para escuchar, clasificar, derivar y cerrar el feedback. Diseñé ese sistema.
+dek: El pedido inicial era medir la satisfacción de clientes con una encuesta. La investigación mostró que faltaba algo más que un indicador. Hacía falta un circuito para escuchar, clasificar, derivar y cerrar el feedback. Diseñé ese sistema.
 card: "Reencuadré un pedido de CSAT como sistema de escucha: blueprints AS-IS y TO-BE, momentos de medición, taxonomía, derivación, close-the-loop y automatizaciones. MVP diseñado; piloto pendiente."
 why: es el caso más completo de Service Design y CX, y muestra cómo paso de un diagnóstico a un modelo operativo con responsables.
 capabilities: [cx-service-design, facilitation, research-ops]
@@ -20,7 +20,7 @@ summary:
   problem: La información sobre la satisfacción de los clientes existía, pero llegaba por conversaciones informales, en momentos distintos, sin criterio común ni responsable de cierre.
   decision: Si alcanzaba con una encuesta de CSAT o había que diseñar un circuito completo de escucha y gestión, y cómo implementarlo sin sobrecargar a los equipos.
   contribution: Investigué el circuito actual con líderes y referentes operativos, facilité workshops, diseñé la arquitectura de escucha, instrumentos, taxonomía, reglas de derivación, automatizaciones y el plan de MVP, simulacro y piloto.
-  method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables. Una encuesta sin circuito de gestión mide sin cambiar nada.
+  method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables. Sin un circuito de gestión, la encuesta solo habría medido.
   outcome: "El sistema está diseñado y el MVP definido. Simulacro y piloto pendientes: todavía no hay resultados de satisfacción, cobertura ni retención medidos."
 toc:
   - { id: contexto, label: Contexto y problema }
@@ -309,7 +309,7 @@ La taxonomía permite que todas las señales se lean con el mismo criterio. Las 
 Para que el sistema no dependiera de la memoria de las personas, especifiqué un workflow automatizado sobre las herramientas que la organización ya usaba: formularios, planillas, el gestor de proyectos y el CRM, conectados por un único script. Cinco criterios ordenaron el diseño:
 
 1. **Un dato se carga una sola vez, en un solo lugar.** Cada dato tiene una fuente de verdad y un responsable.
-2. **Las fechas disparan las tareas, no la memoria.** Mediciones, seguimientos y cierres se calculan desde las fechas del servicio.
+2. **Las fechas disparan las tareas.** Mediciones, seguimientos y cierres se calculan desde las fechas del servicio.
 3. **Cada aviso llega a quien tiene que actuar**, con fecha límite, el link correcto y un texto sugerido.
 4. **La intervención manual queda donde aporta criterio:** conversar con el cliente, decidir una derivación, contarle qué se hizo.
 5. **Sin herramientas nuevas con costo**, para que la adopción no dependa de una compra.
@@ -386,7 +386,7 @@ Para que el sistema no dependiera de la memoria de las personas, especifiqué un
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-El sistema está diseñado pero no probado en operación. El riesgo principal no es el instrumento, sino la **adopción del circuito**: que los responsables cierren los casos y que la escucha no se perciba como una carga extra. Por eso el plan empieza con un simulacro y un MVP acotado.
+El sistema está diseñado pero no probado en operación. El riesgo principal está en la **adopción del circuito**: que los responsables cierren los casos y que la escucha no se perciba como una carga extra. Por eso el plan empieza con un simulacro y un MVP acotado.
 
 Lo que más valoro del caso es el reencuadre: la pregunta "¿qué encuesta hacemos?" escondía otra más útil, "¿qué hacemos con lo que el cliente nos dice?".
 </section>

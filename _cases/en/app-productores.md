@@ -10,7 +10,7 @@ title: "A new app or a better website? Research before investing in a channel"
 description: "UX Research case in insurance. The research contrasted stated interest with brokers' real routines, and the organization decided not to build the app and to prioritize the existing website."
 dek: An insurer was considering a mobile app for its brokers. I designed research to answer whether that app solved a need the website didn't cover, or just added one more channel to maintain.
 card: The research contrasted stated interest with real routines and tools. The organization decided not to move forward with the app at that time and to focus on the existing website.
-why: it shows the value of researching before building, and how research can change where an investment goes.
+why: the research happened before building and led to not investing in a new channel.
 capabilities: [product-research, strategy-ai]
 context: Insurer · digital channel for brokers (intermediaries)
 role: UX Researcher · I led the exploratory research
@@ -46,7 +46,7 @@ The organization was considering a **dedicated mobile app** for them. The idea h
 <section id="decision" markdown="1">
 ## The decision at stake
 
-<p class="pull">The question wasn't how to design the app, but whether a new channel justified building it.</p>
+<p class="pull">Did a new channel for brokers justify the build?</p>
 
 Reframing the question changed the kind of research. A request to "validate the app" usually ends in a concept test with favorable results, because people find it hard to reject a free tool presented as an improvement. The real decision was about **investment and prioritization**: build, wait, or improve what already existed.
 </section>
@@ -171,5 +171,5 @@ The sequence shows how the question changed as evidence emerged. You can step th
 
 The research was qualitative: it explains why the app didn't fit, but not how many brokers would have used it. With more time, I would have added website usage analysis to quantify the friction points.
 
-This case shows a less visible contribution of research: **avoiding building something nobody would use**. Presenting evidence that contradicts an idea with internal support requires framing the question well from the start and showing the full reasoning, not just the conclusion.
+Here, research contributed by **avoiding building something nobody would use**. Because the idea had internal support, presenting evidence against it meant framing the question well from the start and showing the whole reasoning, along with the conclusion.
 </section>

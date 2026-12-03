@@ -5,9 +5,9 @@ order: 10
 featured: false
 permalink: /casos/gobernanza-ia/
 short_title: Gobernanza y adopción de IA
-title: "Escalar IA exige diseñar cómo se decide: de un benchmark internacional a una gobernanza mínima viable"
+title: "Una gobernanza de IA mínima viable a partir de un benchmark internacional"
 description: Caso de investigación estratégica. Desk research sobre gobernanza de IA en organizaciones avanzadas de América del Norte, revisión de NIST AI RMF, ISO/IEC 42001, principios OCDE y EU AI Act, y diseño de una oferta de adopción gobernada adaptada al contexto local.
-dek: "El workshop ejecutivo sobre IA dejó una pregunta abierta: las organizaciones no se frenaban por la tecnología, sino por no tener una estructura para decidir, priorizar y controlar. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento aplicable a la realidad local."
+dek: "Después del workshop ejecutivo sobre IA quedó una pregunta abierta. Lo que frenaba a las organizaciones era la falta de una estructura para decidir, priorizar y controlar, más que la tecnología. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento aplicable a la realidad local."
 card: Benchmark de organizaciones avanzadas, revisión de NIST AI RMF, ISO/IEC 42001, OCDE y EU AI Act, modelo de madurez y una propuesta de gobernanza mínima viable en fases. Implementación por validar.
 capabilities: [strategy-ai, market-research]
 context: Consultora tecnológica · investigación internacional para el diseño de oferta
@@ -36,7 +36,7 @@ og_image: /assets/og/es/gobernanza-ia.png
 <section id="contexto" markdown="1">
 ## Origen y pregunta
 
-El análisis del [workshop ejecutivo](/casos/workshop-ejecutivo-ia/) mostró que la adopción de IA no se frenaba solo por límites técnicos, sino por **falta de estructura para decidir, priorizar y controlar**. La pregunta de los líderes estaba cambiando de "¿qué herramienta usamos?" a "¿cómo lo estructuramos para escalar sin perder control?".
+El análisis del [workshop ejecutivo](/casos/workshop-ejecutivo-ia/) mostró que, además de los límites técnicos, la adopción de IA se frenaba por **falta de estructura para decidir, priorizar y controlar**. La pregunta de los líderes estaba cambiando de "¿qué herramienta usamos?" a "¿cómo lo estructuramos para escalar sin perder control?".
 
 Investigué cómo estructuran la gobernanza de IA las organizaciones más avanzadas de América del Norte, con un objetivo práctico: convertir los hallazgos en insumos para la oferta del laboratorio.
 </section>
@@ -217,5 +217,5 @@ La propuesta central fue una **gobernanza mínima viable**: el menor conjunto de
 
 El benchmark se apoyó en información pública de organizaciones grandes de América del Norte. En Argentina no se pueden imitar esos modelos por diferencias regulatorias, culturales y operativas, pero sí orientarse por los mismos principios. Por eso la propuesta empieza por un diagnóstico y no por una estructura.
 
-Este caso muestra cómo un hallazgo exploratorio de un workshop puede convertirse en una línea de investigación y en una propuesta de servicio, con cada paso documentado.
+El caso empezó como un hallazgo exploratorio de un workshop y terminó en una línea de investigación y una propuesta de servicio, con cada paso documentado.
 </section>

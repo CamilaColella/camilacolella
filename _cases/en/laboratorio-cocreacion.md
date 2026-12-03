@@ -5,7 +5,7 @@ order: 9
 featured: false
 permalink: /en/cases/co-creation-lab/
 short_title: Methodological design at a co-creation lab
-title: "Choosing the technique by the decision: methodological design in consulting and pre-sales"
+title: "Methodological design in consulting and pre-sales"
 description: "Methodological design and facilitation case at a co-creation lab. How I turn a vague request into a question that can be answered, choose techniques for the context and leave reusable decisions and resources."
 dek: In consulting, requests arrive as "we want a workshop" or "we need to align the teams." My job is to turn that request into a question that can be answered, choose the right format for that audience, and leave a decision, or a next step, the team can sustain.
 card: Interviews with stakeholders and executives, pre-sales methodological proposals, technique selection by context, facilitating divergence and convergence, decision logs and reusable frameworks.
@@ -37,7 +37,7 @@ og_image: /assets/og/en/laboratorio-cocreacion.png
 
 At the co-creation lab I work with clients from different industries on discovery, service design and strategic alignment. Many projects start in pre-sales, when the client isn't yet sure what they need and asks for a familiar format.
 
-This case doesn't describe one project, but **how I make methodological decisions** in that practice. Examples point to specific cases in this portfolio to avoid repeating content.
+More than a single project, this case describes **how I make methodological decisions** in that practice. Examples point to specific cases in this portfolio to avoid repeating content.
 </section>
 
 <section id="role" markdown="1">
@@ -90,7 +90,7 @@ A pre-sales example: a healthcare organization wanted to "measure the digital ex
 <section id="selection" markdown="1">
 ## Choosing techniques for the context
 
-There are no good or bad techniques, only ones that fit a decision, an audience and a risk. This matrix summarizes criteria I applied in cases in this portfolio.
+I choose each technique based on the decision, the audience and the risk. This matrix summarizes the criteria I applied in cases in this portfolio.
 
 <figure class="artifact" aria-labelledby="l2-t">
 {% include artifact-head.html id="l2" kind="reconstruction" title="Technique selection matrix" question="Which technique fits the type of decision and audience, and why?" %}
@@ -166,5 +166,5 @@ There are no good or bad techniques, only ones that fit a decision, an audience 
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-This is the least measurable case in the portfolio, and I present it as a practice. Its value is in showing judgment: why one technique and not another, for whom and with what risk. Facilitation doesn't replace research: when a workshop request has no clear decision behind it, my recommendation is to **research before convening**.
+This is the least measurable case in the portfolio, so I present it as a practice: it shows why I choose one technique over another, for whom and with what risk. When a workshop request has no clear decision behind it, I recommend to **research before convening**.
 </section>

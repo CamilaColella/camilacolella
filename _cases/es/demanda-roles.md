@@ -5,9 +5,9 @@ order: 11
 featured: false
 permalink: /casos/demanda-roles-ux-cx/
 short_title: Demanda de roles UX, CX y Producto
-title: "Qué piden realmente los avisos: investigar la demanda de roles UX, CX y Producto"
+title: "Qué piden los avisos de UX, CX y Producto más allá del título"
 description: Caso de market research. Diseño de un estudio sobre avisos laborales de UX, CX y Producto en Argentina y Latinoamérica, con criterios de inclusión, deduplicación, normalización de títulos, codificación de responsabilidades y límites de inferencia.
-dek: Los títulos de puesto cambian más rápido que el trabajo. Para entender qué capacidades buscan las organizaciones, diseñé un estudio que separa el título publicado de las responsabilidades que realmente describe cada aviso, y que declara qué se puede inferir de una muestra intencional y qué no.
+dek: Un mismo título de puesto puede describir trabajos muy distintos. Para entender qué capacidades buscan las organizaciones, diseñé un estudio que separa el título publicado de las responsabilidades que describe cada aviso, y que declara qué se puede inferir de una muestra intencional y qué no.
 card: Diseño del estudio, criterios de selección, deduplicación, normalización de títulos y codificación de responsabilidades. Separé lo observado de lo interpretado y de lo que exige validación.
 capabilities: [market-research, strategy-ai]
 context: Mercado laboral de Argentina y Latinoamérica · insumo para decisiones de oferta de una consultora
@@ -204,5 +204,5 @@ La decisión metodológica central fue **separar la familia del título de la fu
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Los avisos expresan lo que una organización dice buscar, no el trabajo que finalmente se hace. La muestra es intencional y no permite estimar prevalencias ni tendencias. Con esas limitaciones, el estudio sirvió para algo concreto: **leer capacidades en lugar de títulos** y separar la demanda laboral de la demanda de servicios, que requería otra investigación.
+Los avisos expresan lo que una organización dice buscar, no el trabajo que finalmente se hace. La muestra es intencional y no permite estimar prevalencias ni tendencias. Con esas limitaciones, el estudio permitió **leer capacidades en lugar de títulos** y separar la demanda laboral de la demanda de servicios, que requería otra investigación.
 </section>

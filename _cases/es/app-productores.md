@@ -10,7 +10,7 @@ title: "¿Una app nueva o una web mejor? Investigar antes de invertir en un cana
 description: Caso de UX Research en seguros. La investigación contrastó interés declarado y rutinas reales de productores, y la organización decidió no desarrollar la app y priorizar la web existente.
 dek: Una aseguradora evaluaba desarrollar una app móvil para sus productores. Diseñé una investigación para responder si esa app resolvía una necesidad que la web no cubría, o si sumaba un canal más que mantener.
 card: La investigación contrastó interés declarado con rutinas y herramientas reales. La organización decidió no avanzar con la app en ese momento y concentrar el esfuerzo en la web existente.
-why: muestra el valor de investigar antes de construir y cómo una investigación puede cambiar el destino de una inversión.
+why: la investigación se hizo antes de construir y llevó a no invertir en un canal nuevo.
 capabilities: [product-research, strategy-ai]
 context: Aseguradora · canal digital para productores (intermediarios)
 role: UX Researcher · lideré la investigación exploratoria
@@ -46,7 +46,7 @@ La organización estaba evaluando desarrollar una **app móvil específica** par
 <section id="decision" markdown="1">
 ## La decisión en juego
 
-<p class="pull">No era cómo diseñar la app, sino si un canal nuevo justificaba su desarrollo.</p>
+<p class="pull">¿Se justificaba desarrollar un canal nuevo para los productores?</p>
 
 Reencuadrar la pregunta cambió el tipo de investigación. Un pedido de "validar la app" suele terminar en un testeo de concepto con resultados favorables, porque a las personas les cuesta rechazar una herramienta gratuita que se les presenta como mejora. La decisión real era de **inversión y priorización**: construir, esperar o mejorar lo que ya existía.
 </section>
@@ -171,5 +171,5 @@ La secuencia muestra cómo se fue transformando la pregunta a medida que aparec�
 
 La investigación fue cualitativa: permite entender por qué la app no encajaba, pero no dimensionar cuántos productores la habrían usado. Con más tiempo, hubiera sumado un análisis de uso de la web para cuantificar las fricciones detectadas.
 
-Este caso muestra una contribución poco visible del research: **evitar construir algo que no se iba a usar**. Presentar evidencia que contradice una idea con apoyo interno requiere encuadrar bien la pregunta desde el inicio y mostrar el razonamiento completo, no solo la conclusión.
+Acá el aporte del research fue **evitar construir algo que no se iba a usar**. Como la idea tenía apoyo interno, para presentar evidencia en contra tuve que encuadrar bien la pregunta desde el inicio y mostrar todo el razonamiento, además de la conclusión.
 </section>

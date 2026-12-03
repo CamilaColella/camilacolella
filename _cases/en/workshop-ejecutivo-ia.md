@@ -6,7 +6,7 @@ featured: true
 featured_order: 4
 permalink: /en/cases/executive-ai-workshop/
 short_title: Executive workshop on AI adoption
-title: "Before talking about AI solutions, help executives name their problem"
+title: "AI adoption workshop with 20 technology and product leaders"
 description: "Strategic facilitation and research case. Desk research on executive tensions, design of a workshop with technology leaders, thematic analysis of what they produced and translation of AI adoption barriers into service opportunities."
 dek: "A session with 20 technology and product leaders from different industries had two goals at once: deliver value to participants and open sales conversations. I did the research that adapted needs, concerns, communication styles and AI trends to this audience, and turned it into the workshop's content, presentation and activities."
 card: Desk research, prompts and activities (Iceberg, First step and Lever), thematic analysis and a commercial synthesis. Exploratory findings; opportunities still to be validated.
@@ -61,7 +61,7 @@ If the session felt like a sales pitch, both goals would be lost. The design had
 <section id="desk" markdown="1">
 ## Prior desk research
 
-Before designing prompts, I reviewed public reports from consultancies and institutions (2023 to 2025) to understand the tensions leaders in the region were facing. The aim wasn't to bring answers into the room, but to **anticipate which topics would open conversation and which would expose participants**.
+Before designing prompts, I reviewed public reports from consultancies and institutions (2023 to 2025) to understand the tensions leaders in the region were facing. I wanted to **anticipate which topics would open conversation and which would expose participants**.
 
 <figure class="artifact" aria-labelledby="w1-t">
 {% include artifact-head.html id="w1" kind="reconstruction" title="Eight executive tensions and how they were used in the design" question="Which tensions did leaders share, and which were good starting points?" %}
@@ -188,7 +188,7 @@ After the session I analyzed three sources: the live poll, the group actions and
 <section id="findings" markdown="1">
 ## Findings and evidence level
 
-The main insight was that **the opportunity wasn't in selling AI as a solution**, but in helping organizations move from experimentation to adoption that is governed, prioritized, secure and measurable.
+The main insight was that the opportunity lay in **helping organizations move from experimentation to governed, measurable adoption**, more than in selling AI as a solution.
 
 <figure class="artifact" aria-labelledby="w5-t">
 {% include artifact-head.html id="w5" kind="reconstruction" title="Patterns and the scope of each claim" question="What can and can't be claimed from a workshop?" %}
@@ -252,5 +252,5 @@ The main insight was that **the opportunity wasn't in selling AI as a solution**
 
 The workshop format produces rich but biased evidence: those who take part are the ones who accepted the invitation, in a setting organized by vendors. That's why the analysis was presented as an exploratory reading and not as a market diagnosis.
 
-I learned that in a session with commercial goals, **the best way to protect the commercial goal is not to force it**: value appears when participants put their own problem into words.
+In a session with commercial goals, **forcing the sale puts the commercial goal at risk**. It worked better to let each participant put their own problem into words.
 </section>

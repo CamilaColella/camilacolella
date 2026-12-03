@@ -5,7 +5,7 @@ order: 3
 featured: false
 permalink: /en/cases/validation-back-office/
 short_title: Back office and manual review flows
-title: "The onboarding users never see: designing the manual review back office"
+title: "Back office and manual review flows for a fintech sign-up"
 description: "Interaction and process design case at a fintech. I contributed to designing a back office for reviewers and the manual review flows, states and exceptions, together with IT and Product."
 dek: When automatic verification isn't enough, a person reviews the application. I took part in designing and building the back office those reviewers used, and in planning the manual review flows, together with IT and Product.
 card: "I helped design the internal tool and the manual review flows: an application's journey, states, transitions and exceptions. Prototypes are illustrative reconstructions."
@@ -115,7 +115,7 @@ Explicit states keep an application from ending up in limbo. Each transition has
 <section id="exceptions" markdown="1">
 ## Alternative cases and exceptions
 
-The happy path is the easiest to design and the least frequent in manual review. That's why we treated exceptions as part of the flow, not as separate cases.
+In manual review, the happy path is the least frequent. That's why we worked exceptions into the main flow.
 
 <figure class="artifact" aria-labelledby="b3-t">
 {% include artifact-head.html id="b3" kind="illustrative" title="Exceptions matrix" question="What does the team do when an application doesn't fit the expected flow?" %}
@@ -188,7 +188,7 @@ The tool had to fit the task: find the next case, have the information needed to
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-This is an early case with a limited scope. I include it because it explains where my way of looking at services comes from: **behind every user screen there's an internal process** that is also designed. That double view, frontstage and backstage, is what I later used in onboarding research and in service design.
+This is an early case with a limited scope. I include it because that's where I learned to look at the internal process **behind every screen the user sees**, which also gets designed. That frontstage and backstage view is what I later used in onboarding research and in service design.
 
 Today I would add validation with reviewers on prototypes and a time-per-state log to measure where applications pile up.
 </section>

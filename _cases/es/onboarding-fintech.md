@@ -6,7 +6,7 @@ featured: true
 featured_order: 3
 permalink: /casos/onboarding-fintech/
 short_title: Onboarding y activación en una fintech
-title: "Dónde y por qué se interrumpe el alta: investigar un onboarding financiero"
+title: "Por qué se interrumpía el alta en una fintech"
 description: Caso de UX Research y Product Analytics en una fintech. Triangulé funnel, entrevistas y tests de usabilidad para explicar abandonos en la validación de identidad y definir hipótesis y métricas de seguimiento.
 dek: Los datos del funnel mostraban en qué pasos se interrumpía el alta, pero no por qué. Combiné análisis de funnel, entrevistas con personas que completaron y abandonaron el proceso y tests moderados para explicar esas interrupciones y convertirlas en hipótesis de diseño medibles.
 card: Triangulé funnel, entrevistas y tests think-aloud para explicar abandonos en la validación de identidad. Las recomendaciones se vincularon a métricas y tableros de seguimiento.
@@ -20,7 +20,7 @@ summary:
   problem: El funnel de alta mostraba interrupciones en pasos clave, sobre todo en la validación de identidad, sin una explicación de sus causas.
   decision: Qué cambios priorizar en el onboarding y cómo medir si funcionaban.
   contribution: Diseñé y lideré la investigación, crucé datos cuantitativos y cualitativos, formulé hipótesis de mejora y definí métricas y tableros de seguimiento.
-  method: Análisis de funnel para localizar, entrevistas para comprender y tests moderados con think-aloud para observar. Ningún método por sí solo explicaba el abandono.
+  method: Análisis de funnel para ubicar dónde se cortaba el alta, entrevistas para entender por qué y tests moderados con think-aloud para observar el comportamiento, y un benchmark para separar regulación de decisiones de producto. Los combiné porque ninguno alcanzaba solo para explicar el abandono.
   outcome: El equipo priorizó mejoras de claridad, confianza, recuperación de errores y progreso, con un marco de medición en Tableau y Looker Studio. El resultado de retención se publicará cuando esté verificado.
 toc:
   - { id: contexto, label: Contexto y problema }
@@ -50,7 +50,7 @@ El equipo de producto tenía métricas del funnel y sabía en qué pasos se perd
 
 <p class="pull">¿Qué fricciones del alta dependen del diseño y cuáles del control regulatorio, y cuáles conviene atacar primero?</p>
 
-La incertidumbre no era solo dónde mejorar, sino **qué se podía cambiar**. Mostrar un paso como "difícil" no alcanzaba: había que distinguir entre un requisito, una mala explicación del requisito y un error de interfaz.
+Además de dónde mejorar, había que saber **qué se podía cambiar**. Mostrar un paso como "difícil" no alcanzaba: había que distinguir entre un requisito, una mala explicación del requisito y un error de interfaz.
 </section>
 
 <section id="rol" markdown="1">
@@ -92,7 +92,7 @@ Cada método respondía una parte distinta del problema. El orden importaba: pri
 <section id="triangulacion" markdown="1">
 ## Triangulación
 
-El valor del estudio estuvo en **cruzar las fuentes**. Una señal del funnel se convertía en hallazgo cuando las entrevistas y los tests la explicaban de forma consistente.
+Lo que más sirvió fue **cruzar las fuentes**: una señal del funnel pasaba a ser hallazgo cuando las entrevistas y los tests la explicaban de forma consistente.
 
 <figure class="artifact" aria-labelledby="o2-t">
 {% include artifact-head.html id="o2" kind="reconstruction" title="Matriz de triangulación: del dato a la hipótesis" question="¿Qué explicación sostenían a la vez los datos, las entrevistas y la observación?" %}
@@ -161,11 +161,11 @@ La investigación partió de cuatro hipótesis: que la información poco clara p
 <section id="hallazgos" markdown="1">
 ## Hallazgos
 
-1. **La validación de identidad generaba desconfianza.** El problema no era solo la tarea, sino no saber para qué se pedían los datos ni qué pasaría con ellos.
+1. **La validación de identidad generaba desconfianza.** Además de la tarea en sí, las personas no sabían para qué se pedían los datos ni qué pasaría con ellos.
 2. **Los errores no eran accionables.** Los mensajes informaban que algo había fallado, pero no cómo corregirlo, y eso producía reintentos y abandonos.
 3. **El progreso era invisible.** Sin una indicación de pasos y pendientes, el alta se percibía más larga de lo que era.
 
-Los tres hallazgos tienen algo en común: eran problemas de **comprensión y confianza** en un proceso con controles obligatorios. La respuesta no era quitar pasos, sino explicar mejor los que no se podían quitar.
+Los tres eran problemas de **comprensión y confianza** en un proceso con controles obligatorios. Como esos pasos no se podían quitar, la propuesta fue explicarlos mejor.
 </section>
 
 <section id="diseno" markdown="1">
@@ -248,5 +248,5 @@ Para que las mejoras pudieran evaluarse, cada hipótesis se vinculó con una mé
 
 Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total. Por eso el estudio terminó en hipótesis medibles y no en una lista de problemas.
 
-En un proceso regulado, el diseño no siempre puede quitar pasos. Puede, en cambio, **hacer comprensible el control**: explicar por qué existe, qué hacer cuando algo falla y cuánto falta. Ese cambio de foco fue la contribución más importante del estudio.
+En un proceso regulado, el diseño no siempre puede quitar pasos, pero sí puede **hacer comprensible el control**: explicar por qué existe, qué hacer cuando algo falla y cuánto falta.
 </section>

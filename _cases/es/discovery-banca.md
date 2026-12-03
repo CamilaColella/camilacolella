@@ -5,7 +5,7 @@ order: 4
 featured: false
 permalink: /casos/discovery-banca-regulada/
 short_title: Discovery en banca regulada
-title: "Discovery con restricciones que no se negocian: banca y productos digitales regulados"
+title: "Discovery en banca: qué se puede cambiar y qué no"
 description: Caso de Product Discovery en banca. Acompañé células de producto para separar fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y traducir evidencia en criterios de alcance y priorización.
 dek: En banca, muchas fricciones no se pueden eliminar porque responden a normas, controles de riesgo o dependencias técnicas. Acompañé células de producto en discovery para distinguir qué se podía cambiar, qué había que explicar mejor y qué exigía coordinar con otras áreas.
 card: Acompañé células de producto para distinguir fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y convertir la evidencia en criterios de alcance y priorización.
@@ -18,7 +18,7 @@ summary:
   problem: Las células de producto tenían preguntas abiertas sobre flujos e iniciativas en un entorno donde cada cambio debía ser viable para Negocio, Tecnología y Cumplimiento.
   decision: Qué iniciativas priorizar, qué flujos ajustar y qué alcance definir sin ignorar restricciones regulatorias ni dependencias.
   contribution: Relevé contexto, restricciones y perspectivas de stakeholders y usuarios, y ayudé a traducir hallazgos en criterios de priorización, ajustes de flujos y redefinición de iniciativas.
-  method: Entrevistas con stakeholders y usuarios, análisis de flujos y clasificación de problemas por tipo de restricción. Separar el tipo de problema define quién puede resolverlo.
+  method: Entrevistas con stakeholders y usuarios, análisis de flujos y clasificación de problemas por tipo de restricción. El tipo de problema indica quién puede resolverlo.
   outcome: Contribución documentada al discovery de las células. Los hallazgos y decisiones específicos por iniciativa son confidenciales y no se publican.
 toc:
   - { id: contexto, label: Contexto y restricciones }
@@ -74,7 +74,7 @@ En ese contexto, un discovery que solo enumera dolores de usuarios no ayuda a de
 <section id="clasificar" markdown="1">
 ## Clasificar el problema antes de proponer
 
-La herramienta más útil fue una pregunta simple aplicada a cada fricción: **¿esto es diseño, es norma o es dependencia?** La respuesta cambiaba el tratamiento y el responsable.
+Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o es dependencia?** La respuesta cambiaba el tratamiento y el responsable.
 
 <figure class="artifact" aria-labelledby="d2-t">
 {% include artifact-head.html id="d2" kind="illustrative" title="Clasificación de fricciones por tipo de restricción" question="¿Qué se puede cambiar desde el producto y qué requiere otra área?" %}
@@ -142,5 +142,5 @@ La herramienta más útil fue una pregunta simple aplicada a cada fricción: **�
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Este caso se cuenta más por el método que por los resultados, porque así lo exige la confidencialidad. Lo que sí puedo mostrar es el criterio: en entornos regulados, **clasificar el problema es parte del research**, y ahorra ciclos de propuestas que después no se pueden aprobar.
+Por confidencialidad, este caso muestra el método y no los resultados. En entornos regulados, **clasificar el problema es parte del research**: evita armar propuestas que después no se pueden aprobar.
 </section>

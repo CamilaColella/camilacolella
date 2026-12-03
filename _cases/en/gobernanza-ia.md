@@ -5,9 +5,9 @@ order: 10
 featured: false
 permalink: /en/cases/ai-governance/
 short_title: AI governance and adoption
-title: "Scaling AI means designing how decisions get made: from an international benchmark to minimum viable governance"
+title: "Minimum viable AI governance based on an international benchmark"
 description: "Strategic research case. Desk research on AI governance at advanced North American organizations, a review of NIST AI RMF, ISO/IEC 42001, the OECD principles and the EU AI Act, and the design of a governed adoption offering adapted to the local context."
-dek: "The executive AI workshop left an open question: organizations weren't held back by technology, but by having no structure to decide, prioritize and control. I researched how the most advanced organizations solve this and turned it into a support offering that fits local reality."
+dek: "After the executive AI workshop, a question remained open. What held organizations back was the lack of a structure to decide, prioritize and control, more than the technology. I researched how the most advanced organizations solve this and turned it into a support offering that fits local reality."
 card: A benchmark of advanced organizations, a review of NIST AI RMF, ISO/IEC 42001, OECD and the EU AI Act, a maturity model and a phased minimum viable governance proposal. Implementation still to be validated.
 capabilities: [strategy-ai, market-research]
 context: Technology consultancy · international research to design an offering
@@ -36,7 +36,7 @@ og_image: /assets/og/en/gobernanza-ia.png
 <section id="context" markdown="1">
 ## Origin and question
 
-The analysis of the [executive workshop](/en/cases/executive-ai-workshop/) showed that AI adoption wasn't held back only by technical limits, but by a **lack of structure to decide, prioritize and control**. Leaders' question was shifting from "which tool do we use?" to "how do we structure this to scale without losing control?".
+The analysis of the [executive workshop](/en/cases/executive-ai-workshop/) showed that, beyond technical limits, AI adoption was held back by a **lack of structure to decide, prioritize and control**. Leaders' question was shifting from "which tool do we use?" to "how do we structure this to scale without losing control?".
 
 I researched how the most advanced North American organizations structure AI governance, with a practical goal: turn the findings into input for the lab's offering.
 </section>
@@ -217,5 +217,5 @@ The core proposal was **minimum viable governance**: the smallest set of criteri
 
 The benchmark relied on public information from large North American organizations. In Argentina those models can't be copied, because of regulatory, cultural and operational differences, but the same principles can guide the work. That's why the proposal starts with a diagnosis rather than a structure.
 
-This case shows how an exploratory finding from a workshop can become a line of research and a service proposal, with each step documented.
+The case started as an exploratory finding from a workshop and ended as a line of research and a service proposal, with each step documented.
 </section>

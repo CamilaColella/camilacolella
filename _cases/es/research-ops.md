@@ -5,9 +5,9 @@ order: 6
 featured: false
 permalink: /casos/research-ops/
 short_title: Research Ops y escalabilidad de la investigación
-title: "Que la investigación sea una capacidad del equipo, no un pedido aislado"
+title: "Research Ops en tres equipos: manual, repositorio y planificación"
 description: Caso de Research Ops. Manual de UX Research, plantillas, repositorio con taxonomía y criterios de calidad en una fintech; integración de research al roadmap Scrum en seguros; frameworks y workflows con IA en un laboratorio de cocreación.
-dek: "En tres contextos distintos me encontré con el mismo problema: estudios que no se reutilizaban, pedidos que llegaban tarde y criterios que dependían de cada persona. Este caso reúne lo que diseñé para que la investigación sea trazable, consistente y conectada con las decisiones."
+dek: "En tres contextos distintos me encontré con el mismo problema: estudios que no se reutilizaban, pedidos que llegaban tarde y criterios que dependían de cada persona. Este caso reúne lo que diseñé para que los estudios se pudieran encontrar, siguieran criterios comunes y llegaran a tiempo a las decisiones."
 card: Manual de UX Research, plantillas, repositorio con taxonomía, criterios de calidad e integración de research a la planificación Scrum. Distingo lo implementado de lo propuesto.
 capabilities: [research-ops]
 context: Fintech, seguros y consultoría · tres intervenciones
@@ -18,7 +18,7 @@ summary:
   problem: La investigación dependía de pedidos ad hoc, formatos heterogéneos y memoria individual. Los aprendizajes eran difíciles de encontrar y reutilizar.
   decision: Qué estandarizar, qué dejar flexible y cómo integrar la investigación al ritmo de los equipos de producto sin volverla burocrática.
   contribution: Relevé cómo se investigaba, desarrollé y documenté el manual de UX Research, plantillas, repositorio y criterios, integré research a la planificación Scrum y diseño frameworks y workflows con IA en el Lab.
-  method: Auditoría interna de estudios y entregables, diagnóstico de madurez por dimensión y diseño de un sistema de trabajo por etapas. Estandarizar sin diagnóstico suele producir plantillas que nadie usa.
+  method: Auditoría interna de estudios y entregables, diagnóstico de madurez por dimensión y diseño de un sistema de trabajo por etapas. Empecé por el diagnóstico para no estandarizar a ciegas.
   outcome: "Manual, plantillas, repositorio y prácticas de planificación desarrolladas. La reducción de retrabajo y la autonomía son observaciones cualitativas: no hay indicadores comparables de adopción."
 toc:
   - { id: contexto, label: Contexto y problema }
@@ -139,7 +139,7 @@ Este caso reúne **tres intervenciones distintas**, que presento juntas porque r
 <section id="agil" markdown="1">
 ## Integración con Scrum
 
-En seguros, el problema no era la calidad de los estudios sino su **momento**: los pedidos llegaban cuando la solución ya estaba decidida. Integrar la investigación a la planificación permitió anticipar preguntas.
+En seguros, el problema estaba en el **momento** de los estudios más que en su calidad: los pedidos llegaban cuando la solución ya estaba decidida. Integrar la investigación a la planificación permitió anticipar preguntas.
 
 <figure class="artifact" aria-labelledby="r4-t">
 {% include artifact-head.html id="r4" kind="illustrative" title="Research dentro del ciclo de planificación" question="¿En qué momento del ciclo tiene que entrar una pregunta de investigación para llegar a tiempo?" %}
@@ -162,7 +162,7 @@ En seguros, el problema no era la calidad de los estudios sino su **momento**: l
 <section id="ia" markdown="1">
 ## Workflows asistidos por IA
 
-En el laboratorio de cocreación integro skills, agentes y automatizaciones a la investigación, el análisis y la gestión del conocimiento. El criterio de diseño es simple: **la IA acelera tareas repetibles; las decisiones metodológicas quedan en manos de una persona**.
+En el laboratorio de cocreación integro skills, agentes y automatizaciones a la investigación, el análisis y la gestión del conocimiento. El criterio: **la IA se ocupa de tareas repetibles y las decisiones metodológicas las toma una persona**.
 
 <figure class="artifact" aria-labelledby="r5-t">
 {% include artifact-head.html id="r5" kind="illustrative" title="Dónde asiste la IA y dónde revisa una persona" question="¿Cómo usar IA en síntesis sin perder rigor ni trazabilidad?" %}
@@ -199,5 +199,5 @@ En el laboratorio de cocreación integro skills, agentes y automatizaciones a la
 
 La principal limitación es la medición: diseñé el sistema, pero no medí su adopción con indicadores. Hoy incluiría desde el inicio dos métricas simples: porcentaje de estudios con plan completo y cantidad de hallazgos reutilizados por trimestre.
 
-Un sistema de Research Ops se sostiene si **ahorra trabajo a quien lo usa**. Por eso diseñé cada componente a partir de un problema del diagnóstico y no de un modelo ideal de madurez.
+Para que alguien use un sistema de Research Ops, **tiene que ahorrarle trabajo**. Por eso cada componente parte de un problema del diagnóstico y no de un modelo ideal de madurez.
 </section>

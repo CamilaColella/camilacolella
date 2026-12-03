@@ -5,9 +5,9 @@ order: 6
 featured: false
 permalink: /en/cases/research-ops/
 short_title: Research Ops and scaling research
-title: "Making research a team capability, not a one-off request"
+title: "Research Ops across three teams: handbook, repository and planning"
 description: "Research Ops case. A UX Research handbook, templates, a repository with a taxonomy and quality criteria at a fintech; research embedded in Scrum roadmap planning in insurance; AI-assisted frameworks and workflows at a co-creation lab."
-dek: "In three different contexts I ran into the same problem: studies that weren't reused, requests that came too late and criteria that depended on each person. This case brings together what I designed to make research traceable, consistent and connected to decisions."
+dek: "In three different contexts I ran into the same problem: studies that weren't reused, requests that came too late and criteria that depended on each person. This case brings together what I designed so studies could be found, followed shared criteria and reached decisions in time."
 card: A UX Research handbook, templates, a repository with a taxonomy, quality criteria and research embedded in Scrum planning. I separate what was implemented from what was proposed.
 capabilities: [research-ops]
 context: Fintech, insurance and consulting · three interventions
@@ -18,7 +18,7 @@ summary:
   problem: Research depended on ad hoc requests, inconsistent formats and individual memory. Learnings were hard to find and reuse.
   decision: What to standardize, what to keep flexible and how to fit research into product teams' rhythm without making it bureaucratic.
   contribution: I mapped how research was done, wrote and documented the UX Research handbook, templates, repository and criteria, embedded research in Scrum planning, and design AI-assisted frameworks and workflows at the Lab.
-  method: Internal audit of studies and deliverables, maturity diagnosis by dimension and design of a stage-based working system. Standardizing without a diagnosis usually produces templates nobody uses.
+  method: Internal audit of studies and deliverables, maturity diagnosis by dimension and design of a stage-based working system. I started with the diagnosis so as not to standardize blindly.
   outcome: "Handbook, templates, repository and planning practices delivered. Less rework and more autonomy are qualitative observations: there are no comparable adoption indicators."
 toc:
   - { id: context, label: Context and problem }
@@ -139,7 +139,7 @@ This case brings together **three separate interventions**, presented together b
 <section id="agile" markdown="1">
 ## Embedding research in Scrum
 
-In insurance, the problem wasn't the quality of studies but their **timing**: requests arrived once the solution was already decided. Bringing research into planning made it possible to anticipate questions.
+In insurance, the problem lay in the **timing** of studies more than their quality: requests arrived once the solution was already decided. Bringing research into planning made it possible to anticipate questions.
 
 <figure class="artifact" aria-labelledby="r4-t">
 {% include artifact-head.html id="r4" kind="illustrative" title="Research within the planning cycle" question="When in the cycle does a research question need to come in to arrive on time?" %}
@@ -162,7 +162,7 @@ In insurance, the problem wasn't the quality of studies but their **timing**: re
 <section id="ai" markdown="1">
 ## AI-assisted workflows
 
-At the co-creation lab I integrate skills, agents and automations into research, analysis and knowledge management. The design rule is simple: **AI speeds up repeatable tasks; methodological decisions stay with a person**.
+At the co-creation lab I integrate skills, agents and automations into research, analysis and knowledge management. The rule: **AI handles repeatable tasks and a person makes the methodological decisions**.
 
 <figure class="artifact" aria-labelledby="r5-t">
 {% include artifact-head.html id="r5" kind="illustrative" title="Where AI assists and where a person reviews" question="How do you use AI in synthesis without losing rigor or traceability?" %}
@@ -199,5 +199,5 @@ At the co-creation lab I integrate skills, agents and automations into research,
 
 The main limitation is measurement: I designed the system but didn't measure its adoption with indicators. Today I would include two simple metrics from the start: the share of studies with a complete plan and the number of findings reused per quarter.
 
-A Research Ops system lasts if it **saves work for the people who use it**. That's why I designed each component from a problem in the diagnosis rather than from an ideal maturity model.
+For people to use a Research Ops system, **it has to save them work**. That's why each component starts from a problem in the diagnosis rather than from an ideal maturity model.
 </section>

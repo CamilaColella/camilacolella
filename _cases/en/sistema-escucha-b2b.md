@@ -6,9 +6,9 @@ featured: true
 featured_order: 2
 permalink: /en/cases/b2b-listening-system/
 short_title: B2B customer listening and satisfaction system
-title: "From a survey request to a listening system: CSAT, feedback management and closing the loop"
+title: "From a survey request to a B2B client listening system"
 description: "CX and service design case at a B2B consultancy. I reframed a CSAT request as a listening system with AS-IS and TO-BE blueprints, instruments, taxonomy, routing rules, automations and a pilot still to be validated."
-dek: The initial request was to measure customer satisfaction with a survey. Research showed the problem wasn't the lack of a metric, but the lack of a process to listen, classify, route and close feedback. I designed that system.
+dek: The initial request was to measure customer satisfaction with a survey. Research showed that more than a metric was missing. It needed a process to listen, classify, route and close feedback. I designed that system.
 card: "I reframed a CSAT request as a listening system: AS-IS and TO-BE blueprints, measurement moments, taxonomy, routing, close-the-loop and automations. MVP designed; pilot pending."
 why: it's the most complete service design and CX case, and shows how I move from diagnosis to an operating model with clear owners.
 capabilities: [cx-service-design, facilitation, research-ops]
@@ -20,7 +20,7 @@ summary:
   problem: Information about client satisfaction existed, but it arrived through informal conversations, at different times, with no shared criteria and no one responsible for closing the loop.
   decision: Whether a CSAT survey was enough or a full listening and management process was needed, and how to implement it without overloading teams.
   contribution: I researched the current process with leads and operational contacts, facilitated workshops, and designed the listening architecture, instruments, taxonomy, routing rules, automations and the MVP, dry run and pilot plan.
-  method: Semi-structured interviews and affinity mapping to understand the process; AS-IS and TO-BE service blueprints to make it visible; workshops to agree on owners. A survey without a management process measures without changing anything.
+  method: Semi-structured interviews and affinity mapping to understand the process; AS-IS and TO-BE service blueprints to make it visible; workshops to agree on owners. Without a management process, the survey would only have measured.
   outcome: The system is designed and the MVP defined. Dry run and pilot are pending; there are no measured satisfaction, coverage or retention results yet.
 toc:
   - { id: context, label: Context and problem }
@@ -309,7 +309,7 @@ The taxonomy lets every signal be read with the same criteria. Routing rules def
 So the system wouldn't depend on people's memory, I specified an automated workflow on the tools the organization already used: forms, spreadsheets, the project management tool and the CRM, connected by a single script. Five criteria shaped the design:
 
 1. **Data is entered once, in one place.** Each piece of data has one source of truth and one owner.
-2. **Dates trigger tasks, not memory.** Measurements, follow-ups and closes are calculated from the service dates.
+2. **Dates trigger tasks.** Measurements, follow-ups and closes are calculated from the service dates.
 3. **Each alert reaches whoever has to act**, with a due date, the right link and suggested text.
 4. **Manual work stays where it adds judgment:** talking with the client, deciding a routing, telling them what was done.
 5. **No new paid tools**, so adoption doesn't depend on a purchase.
@@ -386,7 +386,7 @@ So the system wouldn't depend on people's memory, I specified an automated workf
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-The system is designed but not yet tested in operation. The main risk isn't the instrument but **adoption of the process**: that owners close cases and that listening isn't felt as extra work. That's why the plan starts with a dry run and a small MVP.
+The system is designed but not yet tested in operation. The main risk lies in **adoption of the process**: that owners close cases and that listening isn't felt as extra work. That's why the plan starts with a dry run and a small MVP.
 
 What I value most in this case is the reframe: the question "which survey do we send?" hid a more useful one, "what do we do with what the client tells us?".
 </section>

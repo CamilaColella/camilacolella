@@ -5,7 +5,7 @@ order: 12
 featured: false
 permalink: /casos/portfolio-comercial/
 short_title: Estrategia de portfolio comercial
-title: "Antes de crear prácticas nuevas, comunicar mejor lo que ya se sabe hacer"
+title: "Estrategia de oferta de servicios para una consultora"
 description: Caso de estrategia de negocio y Service Design. Benchmark de oferta, triangulación de señales de compra y diseño de una arquitectura de servicios organizada por problema, entregable y resultado esperado, con criterios para decidir qué validar antes de invertir.
 dek: "Una consultora quería saber si debía crear nuevas prácticas para responder al mercado. Contrasté oferta publicada, casos documentados y señales de compra, y recomendé empezar por movimientos reversibles: presentar los servicios por problema y validar comprador, presupuesto y margen antes de reconvertir equipos."
 card: Benchmark de oferta, triangulación de señales de compra y arquitectura de servicios por problema. Recomendé ajustes reversibles antes de crear prácticas nuevas. Validación comercial pendiente.
@@ -38,7 +38,7 @@ El [estudio de demanda de roles](/casos/demanda-roles-ux-cx/) mostró qué capac
 
 <p class="pull">¿Qué problemas justifican una contratación externa y qué cambios de oferta conviene probar antes de invertir en una reconversión del equipo?</p>
 
-La tentación era responder con nuevas prácticas. La pregunta de research era previa: si el problema estaba en lo que la consultora sabía hacer o en cómo lo comunicaba.
+La respuesta obvia era crear prácticas nuevas. Antes había que ver si el problema estaba en lo que la consultora sabía hacer o en cómo lo comunicaba.
 </section>
 
 <section id="rol" markdown="1">
@@ -155,5 +155,5 @@ El razonamiento avanzó en cuatro pasos. Podés recorrerlos uno por uno o ver to
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Todas las fuentes eran públicas y declarativas: muestran cómo se presentan las firmas, no lo que venden ni con qué margen. Por eso la recomendación más importante no fue una línea de servicio, sino **un orden de decisiones**: primero lo que se puede probar barato, después lo que exige evidencia que este estudio no tenía.
+Todas las fuentes eran públicas y declarativas: muestran cómo se presentan las firmas, no lo que venden ni con qué margen. Por eso la recomendación principal fue **un orden de decisiones**: primero lo que se puede probar barato, después lo que exige evidencia que este estudio no tenía.
 </section>

@@ -5,7 +5,7 @@ order: 9
 featured: false
 permalink: /casos/laboratorio-cocreacion/
 short_title: Diseño metodológico en un laboratorio de cocreación
-title: "Elegir la técnica según la decisión: diseño metodológico en consultoría y preventa"
+title: "Diseño metodológico en consultoría y preventa"
 description: Caso de diseño metodológico y facilitación en un laboratorio de cocreación. Cómo convierto una demanda difusa en una pregunta abordable, selecciono técnicas según el contexto y dejo decisiones y recursos reutilizables.
 dek: En consultoría, los pedidos llegan como "queremos un workshop" o "necesitamos alinear a los equipos". Mi trabajo es convertir esa demanda en una pregunta que se pueda responder, elegir el dispositivo adecuado para esa audiencia y dejar una decisión, o un próximo paso, que el equipo pueda sostener.
 card: Entrevistas con stakeholders y ejecutivos, propuestas metodológicas de preventa, selección de técnicas según contexto, facilitación de divergencia y convergencia, registro de decisiones y frameworks reutilizables.
@@ -37,7 +37,7 @@ og_image: /assets/og/es/laboratorio-cocreacion.png
 
 En el laboratorio de cocreación trabajo con clientes de distintas industrias en discovery, diseño de servicios y alineación estratégica. Muchos proyectos empiezan en preventa, cuando el cliente todavía no tiene claro qué necesita y pide un formato conocido.
 
-Este caso no describe un proyecto, sino **cómo tomo decisiones metodológicas** en esa práctica. Los ejemplos remiten a casos concretos del portfolio para no repetir contenido.
+Más que un proyecto puntual, este caso describe **cómo tomo decisiones metodológicas** en esa práctica. Los ejemplos remiten a casos concretos del portfolio para no repetir contenido.
 </section>
 
 <section id="rol" markdown="1">
@@ -90,7 +90,7 @@ Un ejemplo de preventa: una organización de salud quería "medir la experiencia
 <section id="seleccion" markdown="1">
 ## Seleccionar técnicas según el contexto
 
-No hay técnicas buenas o malas, sino adecuadas a una decisión, una audiencia y un riesgo. Esta matriz resume criterios que apliqué en casos del portfolio.
+Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz resume los criterios que apliqué en casos del portfolio.
 
 <figure class="artifact" aria-labelledby="l2-t">
 {% include artifact-head.html id="l2" kind="reconstruction" title="Matriz de selección de técnicas" question="¿Qué técnica conviene según el tipo de decisión y de audiencia, y por qué?" %}
@@ -166,5 +166,5 @@ No hay técnicas buenas o malas, sino adecuadas a una decisión, una audiencia y
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Es el caso menos medible del portfolio, y lo presento como práctica. Su valor está en mostrar criterio: por qué una técnica y no otra, para quién y con qué riesgo. La facilitación no reemplaza a la investigación: cuando un pedido de workshop no tiene una decisión clara, mi recomendación es **investigar antes de convocar**.
+Es el caso menos medible del portfolio, por eso lo presento como práctica: muestra por qué elijo una técnica y no otra, para quién y con qué riesgo. Cuando un pedido de workshop no tiene una decisión clara, recomiendo **investigar antes de convocar**.
 </section>

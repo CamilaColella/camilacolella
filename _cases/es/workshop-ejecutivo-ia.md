@@ -6,7 +6,7 @@ featured: true
 featured_order: 4
 permalink: /casos/workshop-ejecutivo-ia/
 short_title: Workshop ejecutivo sobre adopción de IA
-title: "Antes de hablar de soluciones de IA, ayudar a ejecutivos a nombrar su problema"
+title: "Workshop sobre adopción de IA con 20 líderes de tecnología y producto"
 description: Caso de facilitación estratégica e investigación. Desk research sobre tensiones ejecutivas, diseño de un workshop con líderes de tecnología, análisis temático de su producción y traducción de barreras de adopción de IA en oportunidades de servicio.
 dek: "Un encuentro con 20 líderes de tecnología y producto de distintas industrias tenía dos objetivos a la vez: aportar valor a los participantes y abrir conversaciones comerciales. Hice la investigación que adaptó necesidades, preocupaciones, estilos de comunicación y tendencias sobre IA al tipo de público, y la traduje en el contenido, la presentación y las dinámicas del workshop."
 card: Desk research, diseño de consignas y dinámicas (Iceberg, Primer paso y Palanca), análisis temático y síntesis comercial. Hallazgos exploratorios, oportunidades por validar.
@@ -61,7 +61,7 @@ Si la sesión se percibía como una presentación comercial, se perdían ambos. 
 <section id="desk" markdown="1">
 ## Desk research previo
 
-Antes de diseñar consignas, revisé reportes públicos de consultoras y organismos (2023 a 2025) para entender qué tensiones atravesaban a líderes de la región. El objetivo no era llevar respuestas a la sala, sino **anticipar qué temas podían abrir conversación y cuáles exponían a los participantes**.
+Antes de diseñar consignas, revisé reportes públicos de consultoras y organismos (2023 a 2025) para entender qué tensiones atravesaban a líderes de la región. Buscaba **anticipar qué temas podían abrir conversación y cuáles exponían a los participantes**.
 
 <figure class="artifact" aria-labelledby="w1-t">
 {% include artifact-head.html id="w1" kind="reconstruction" title="Ocho tensiones ejecutivas y su uso en el diseño" question="¿Qué tensiones compartían los líderes y cuáles convenía usar como punto de partida?" %}
@@ -188,7 +188,7 @@ Después del encuentro analicé tres fuentes: el pulso en vivo, las acciones gru
 <section id="hallazgos" markdown="1">
 ## Hallazgos y nivel de evidencia
 
-El insight principal fue que **la oportunidad no estaba en vender IA como solución**, sino en ayudar a las organizaciones a pasar de la experimentación a una adopción gobernada, priorizada, segura y medible.
+El insight principal fue que la oportunidad estaba en **ayudar a las organizaciones a pasar de la experimentación a una adopción gobernada y medible**, más que en vender IA como solución.
 
 <figure class="artifact" aria-labelledby="w5-t">
 {% include artifact-head.html id="w5" kind="reconstruction" title="Patrones y alcance de cada afirmación" question="¿Qué se puede afirmar a partir de un workshop y qué no?" %}
@@ -252,5 +252,5 @@ El insight principal fue que **la oportunidad no estaba en vender IA como soluci
 
 El formato de workshop produce evidencia rica pero sesgada: participan quienes aceptaron la invitación, en un contexto organizado por proveedores. Por eso el análisis se presentó como lectura exploratoria y no como diagnóstico del mercado.
 
-Aprendí que en un encuentro con objetivos comerciales, **la mejor forma de proteger el objetivo comercial es no forzarlo**: el valor aparece cuando el participante articula su propio problema.
+En un encuentro con objetivos comerciales, **forzar la venta pone en riesgo el objetivo comercial**. Funcionó mejor dejar que cada participante formulara su propio problema.
 </section>

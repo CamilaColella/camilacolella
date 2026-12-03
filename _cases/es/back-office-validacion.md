@@ -5,7 +5,7 @@ order: 3
 featured: false
 permalink: /casos/back-office-validacion/
 short_title: Back office y flujos de validación manual
-title: "El onboarding que no ve el usuario: diseñar el back office de validación manual"
+title: "Back office y flujos de validación manual en el alta de una fintech"
 description: Caso de diseño de interacción y procesos en una fintech. Contribuí al diseño de un back office para validadores y a los flujos de revisión manual, estados y excepciones, junto a IT y Producto.
 dek: Cuando una validación automática no alcanza, una persona revisa la solicitud. Participé en el diseño y desarrollo del back office que usaban esos validadores y en la planificación de los flujos de revisión manual, junto a IT y Producto.
 card: "Contribuí a diseñar la herramienta interna y los flujos de revisión manual: recorrido de una solicitud, estados, transiciones y excepciones. Los prototipos son reconstrucciones ilustrativas."
@@ -115,7 +115,7 @@ Definir estados explícitos evita que una solicitud quede en un limbo. Cada tran
 <section id="excepciones" markdown="1">
 ## Casos alternativos y excepciones
 
-El flujo feliz es el más fácil de diseñar y el menos frecuente en revisión manual. Por eso trabajamos las excepciones como parte del flujo, no como casos aparte.
+En revisión manual, el flujo feliz es el menos frecuente. Por eso trabajamos las excepciones dentro del flujo principal.
 
 <figure class="artifact" aria-labelledby="b3-t">
 {% include artifact-head.html id="b3" kind="illustrative" title="Matriz de excepciones" question="¿Qué hace el equipo cuando la solicitud no encaja en el flujo esperado?" %}
@@ -188,7 +188,7 @@ La herramienta debía responder a la tarea: encontrar el próximo caso, tener a 
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Es un caso temprano y de alcance acotado. Lo incluyo porque explica de dónde viene mi forma de mirar los servicios: **detrás de cada pantalla de un usuario hay un proceso interno** que también se diseña. Esa doble mirada, frontstage y backstage, es la que después usé en investigación de onboarding y en Service Design.
+Es un caso temprano y de alcance acotado. Lo incluyo porque ahí aprendí a mirar el proceso interno que hay **detrás de cada pantalla que ve el usuario**, y que también se diseña. Esa mirada de frontstage y backstage es la que después usé en investigación de onboarding y en Service Design.
 
 Hoy sumaría una validación con validadores sobre prototipos y un registro de tiempos por estado para medir dónde se acumulan las solicitudes.
 </section>

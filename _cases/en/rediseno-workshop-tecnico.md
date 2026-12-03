@@ -5,7 +5,7 @@ order: 8
 featured: false
 permalink: /en/cases/technical-workshop-redesign/
 short_title: Redesigning a workshop for technical teams
-title: "When a workshop doesn't land, the problem is also design: from “co-creation” to a dependency table"
+title: "Redesigning a workshop for technical teams at a financial institution"
 description: "Facilitation and change management case. After a first session that a technical audience read as abstract, I redesigned the framing, language and activities into a working session on dependencies, risks and capacity with operational outputs."
 dek: The first presentation of a co-creation proposal to infrastructure, security and operations teams at a financial institution didn't get its value across. I diagnosed the gap between what we meant and what was understood, and redesigned the session with the language, activities and outputs that audience recognizes as useful.
 card: Diagnosis of the gap between intent and interpretation, reframed language and redesigned activities with dependency mapping, impact matrices and individual estimation before group discussion.
@@ -38,7 +38,7 @@ og_image: /assets/og/en/rediseno-workshop-tecnico.png
 
 The consultancy proposed complementing a technical assessment with a session on organizational and operational alignment across areas. In the first presentation, part of the audience, with infrastructure, security, architecture and operations profiles, read it as abstract, not technical or disconnected from their work.
 
-It was tempting to read that as resistance. I chose to treat it as **a problem of communication and experience design**: if the value wasn't understood, the proposal was poorly framed for that audience.
+It could be read as resistance, but I treated it as **a problem of communication and experience design**: if the value wasn't understood, the proposal was poorly framed for that audience.
 </section>
 
 <section id="role" markdown="1">
@@ -133,7 +133,7 @@ The desk research supported the hypothesis with three practitioner ideas:
 </ol>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>What it enabled:</strong> showing the team and the sponsor that the change wasn't cosmetic but one of purpose, activity and output. Reconstruction based on the reframing document.</figcaption>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> showing the team and the sponsor that the change went beyond the cosmetic: purpose, activity and output changed. Reconstruction based on the reframing document.</figcaption>
 </figure>
 </section>
 
@@ -195,7 +195,7 @@ If teams didn't leave with something tangible, the sense of wasted time would be
 - technical topics routed to dedicated sessions;
 - follow-up cadence.
 
-I also proposed that the **internal sponsor** open and close the session without taking it over: the organization had to legitimize the space, not just the consultancy.
+I also proposed that the **internal sponsor** open and close the session without taking it over, so the space had the backing of the organization as well as the consultancy.
 </section>
 
 <section id="results" markdown="1">
@@ -214,5 +214,5 @@ I also proposed that the **internal sponsor** open and close the session without
 
 The diagnosis relied on the experience of one session and on practitioner sources, not on interviews with the audience. With more time, I would have validated the new framing with two or three technical leads before the session.
 
-The core lesson: **a facilitation method also has users**. If the audience doesn't see the value of the activity, redesign the activity rather than trying to convince the audience.
+What I take from it is that **a facilitation method also has users**. If the audience doesn't see value in the activity, the activity is what needs to change.
 </section>

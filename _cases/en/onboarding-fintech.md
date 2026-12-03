@@ -6,7 +6,7 @@ featured: true
 featured_order: 3
 permalink: /en/cases/fintech-onboarding/
 short_title: Onboarding and activation at a fintech
-title: "Where and why sign-up breaks down: researching a financial onboarding flow"
+title: "Why sign-up was breaking down at a fintech"
 description: "UX Research and Product Analytics case at a fintech. I triangulated funnel data, interviews, usability tests and a market benchmark to explain drop-off during identity verification and define hypotheses and tracking metrics."
 dek: Funnel data showed where sign-up broke down, but not why. I combined funnel analysis, interviews with people who completed and abandoned the process, moderated tests and a market benchmark to explain those drop-offs and turn them into measurable design hypotheses.
 card: I triangulated funnel data, interviews, think-aloud tests and a benchmark to explain drop-off in identity verification. Recommendations were tied to metrics and tracking dashboards.
@@ -20,7 +20,7 @@ summary:
   problem: The sign-up funnel showed drop-offs at key steps, especially identity verification, with no explanation of their causes.
   decision: Which onboarding changes to prioritize and how to measure whether they worked.
   contribution: I designed and led the research, combined quantitative and qualitative data, formulated improvement hypotheses and defined metrics and tracking dashboards.
-  method: Funnel analysis to locate, interviews to understand, moderated think-aloud tests to observe, and a benchmark to separate regulation from product choices. No single method explained drop-off on its own.
+  method: Funnel analysis to find where sign-up broke down, interviews to understand why, moderated think-aloud tests to observe behavior, and a benchmark to separate regulation from product choices. I combined them because none was enough on its own to explain drop-off.
   outcome: The team prioritized improvements in clarity, trust, error recovery and progress, with a measurement framework in Tableau and Looker Studio. The retention result will be published once verified.
 toc:
   - { id: context, label: Context and problem }
@@ -50,7 +50,7 @@ The product team had funnel metrics and knew where users dropped. What was missi
 
 <p class="pull">Which sign-up friction comes from design and which from regulatory control, and which should be tackled first?</p>
 
-The uncertainty wasn't just where to improve, but **what could be changed**. Calling a step "hard" wasn't enough: we had to tell apart a requirement, a poor explanation of the requirement, and an interface error.
+Beyond where to improve, we needed to know **what could be changed**. Calling a step "hard" wasn't enough: we had to tell apart a requirement, a poor explanation of the requirement, and an interface error.
 </section>
 
 <section id="role" markdown="1">
@@ -161,11 +161,11 @@ The research started from four hypotheses: that unclear information caused drop-
 <section id="findings" markdown="1">
 ## Findings
 
-1. **Identity verification created distrust.** The problem wasn't just the task, but not knowing why the data was requested or what would happen to it.
+1. **Identity verification created distrust.** Beyond the task itself, people didn't know why the data was requested or what would happen to it.
 2. **Errors weren't actionable.** Messages said something had failed, but not how to fix it, which led to retries and drop-off.
 3. **Progress was invisible.** Without an indication of steps and what was pending, sign-up felt longer than it was.
 
-All three findings had something in common: they were problems of **understanding and trust** in a process with mandatory controls. The answer wasn't to remove steps, but to better explain the ones that couldn't be removed.
+All three were problems of **understanding and trust** in a process with mandatory controls. Since those steps couldn't be removed, the proposal was to explain them better.
 </section>
 
 <section id="design" markdown="1">
@@ -248,5 +248,5 @@ So the improvements could be evaluated, each hypothesis was tied to a primary me
 
 Qualitative findings explain mechanisms, but they can't estimate how much each friction point contributes to total drop-off. That's why the study ended in measurable hypotheses rather than a list of problems.
 
-In a regulated process, design can't always remove steps. It can, however, **make the control understandable**: explain why it exists, what to do when something fails and how much is left. That shift in focus was the study's most important contribution.
+In a regulated process, design can't always remove steps, but it can **make the control understandable**: explain why it exists, what to do when something fails and how much is left.
 </section>

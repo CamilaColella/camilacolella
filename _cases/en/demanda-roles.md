@@ -5,9 +5,9 @@ order: 11
 featured: false
 permalink: /en/cases/ux-cx-role-demand/
 short_title: Demand for UX, CX and Product roles
-title: "What job ads really ask for: researching demand for UX, CX and Product roles"
+title: "What UX, CX and Product job ads ask for beyond the title"
 description: "Market research case. Design of a study of UX, CX and Product job ads in Argentina and Latin America, with inclusion criteria, deduplication, title normalization, coding of responsibilities and limits of inference."
-dek: Job titles change faster than the work. To understand which capabilities organizations look for, I designed a study that separates the published title from the responsibilities each ad actually describes, and states what can and can't be inferred from a purposive sample.
+dek: The same job title can describe very different work. To understand which capabilities organizations look for, I designed a study that separates the published title from the responsibilities each ad describes, and states what can and can't be inferred from a purposive sample.
 card: Study design, selection criteria, deduplication, title normalization and coding of responsibilities. I separated what was observed from what was interpreted and from what needs validation.
 capabilities: [market-research, strategy-ai]
 context: Job market in Argentina and Latin America · input for a consultancy's offering decisions
@@ -204,5 +204,5 @@ The central methodological decision was to **separate the title family from the 
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-Job ads express what an organization says it's looking for, not the work that ends up being done. The sample is purposive and can't estimate prevalence or trends. Within those limits, the study served a concrete purpose: **reading capabilities instead of titles** and separating demand for staff from demand for services, which needed a different study.
+Job ads express what an organization says it's looking for, not the work that ends up being done. The sample is purposive and can't estimate prevalence or trends. Within those limits, the study made it possible to **read capabilities instead of titles** and separating demand for staff from demand for services, which needed a different study.
 </section>

@@ -5,7 +5,7 @@ order: 12
 featured: false
 permalink: /en/cases/service-portfolio-strategy/
 short_title: Service portfolio strategy
-title: "Before creating new practices, communicate better what you already know how to do"
+title: "Service offering strategy for a consultancy"
 description: "Business strategy and service design case. An offering benchmark, triangulation of buying signals and the design of a service architecture organized by problem, deliverable and expected outcome, with criteria for what to validate before investing."
 dek: "A consultancy wanted to know whether it should create new practices to respond to the market. I contrasted published offerings, documented cases and buying signals, and recommended starting with reversible moves: present services by problem, and validate buyer, budget and margin before retraining teams."
 card: An offering benchmark, triangulation of buying signals and a service architecture organized by problem. I recommended reversible adjustments before creating new practices. Commercial validation pending.
@@ -38,7 +38,7 @@ The [role demand study](/en/cases/ux-cx-role-demand/) showed which capabilities 
 
 <p class="pull">Which problems justify hiring an outside firm, and which offering changes should be tested before investing in retraining the team?</p>
 
-The temptation was to answer with new practices. The research question came first: was the problem in what the consultancy knew how to do, or in how it communicated it?
+The obvious answer was to create new practices. First we needed to see whether the problem was in what the consultancy knew how to do, or in how it communicated it?
 </section>
 
 <section id="role" markdown="1">
@@ -155,5 +155,5 @@ The reasoning moved in four steps. You can go through them one by one or see the
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-All sources were public and declarative: they show how firms present themselves, not what they sell or at what margin. That's why the most important recommendation wasn't a service line but **an order of decisions**: first what can be tested cheaply, then what requires evidence this study didn't have.
+All sources were public and declarative: they show how firms present themselves, not what they sell or at what margin. That's why the main recommendation was **an order of decisions**: first what can be tested cheaply, then what requires evidence this study didn't have.
 </section>
