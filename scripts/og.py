@@ -15,7 +15,7 @@ for p in sorted(glob.glob('_cases/*/*.md')):
         'status': fm.get('status_label') or i18n[L]['status'][fm['status_type']],
         'status_type': fm['status_type'],
     })
-for L, t, k in [('es', 'Investigo para que los equipos decidan con evidencia.', 'UX Research · Product & Service Design'),
-                ('en', 'I do research so teams can decide with evidence.', 'UX Research · Product & Service Design')]:
+for L, t, k in [('es', 'Investigo y diseño para que los equipos decidan con evidencia.', 'UX Research · Product & Service Design'),
+                ('en', 'I research and design so teams can decide with evidence.', 'UX Research · Product & Service Design')]:
     items.append({'lang': L, 'ref': 'home', 'title': t, 'kicker': k, 'status': '', 'status_type': ''})
 print(json.dumps(items, ensure_ascii=False))
