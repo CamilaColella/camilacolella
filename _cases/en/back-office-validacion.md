@@ -12,6 +12,10 @@ card: "I helped design the internal tool and the manual review flows: an applica
 capabilities: [product-design, cx-service-design]
 context: Fintech · onboarding operations
 role: Onboarding Analyst · collaborative design with IT and Product
+methods:
+  - { icon: map, label: "Operational process mapping" }
+  - { icon: flow, label: "User flows, states and transitions" }
+  - { icon: exception, label: "Exception cases" }
 status_type: delivered
 status_label: Contribution to the back office and flows
 summary:

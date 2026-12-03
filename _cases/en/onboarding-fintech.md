@@ -14,6 +14,11 @@ why: it combines qualitative research, funnel analysis and interface design crit
 capabilities: [product-research, product-design]
 context: Fintech · sign-up and activation of new users
 role: UX Researcher · I designed and led generative and evaluative research
+methods:
+  - { icon: funnel, label: "Funnel analysis" }
+  - { icon: interview, label: "Interviews" }
+  - { icon: test, label: "Moderated think-aloud tests" }
+  - { icon: benchmark, label: "Benchmark" }
 status_type: pending
 status_label: Retention metric under verification
 summary:

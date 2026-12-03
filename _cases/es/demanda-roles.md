@@ -12,6 +12,10 @@ card: Diseño del estudio, criterios de selección, deduplicación, normalizaci�
 capabilities: [market-research, strategy-ai]
 context: Mercado laboral de Argentina y Latinoamérica · insumo para decisiones de oferta de una consultora
 role: Diseño de investigación, desk research y análisis
+methods:
+  - { icon: desk, label: "Muestreo intencional de avisos" }
+  - { icon: filter, label: "Deduplicación y normalización de títulos" }
+  - { icon: coding, label: "Codificación de responsabilidades" }
 status_type: delivered
 status_label: Investigación exploratoria completada
 summary:

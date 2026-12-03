@@ -14,6 +14,11 @@ why: es el caso más completo de Service Design y CX, y muestra cómo paso de un
 capabilities: [cx-service-design, facilitation, research-ops]
 context: Consultora tecnológica B2B · proyecto interno de Operaciones
 role: Research, Service Design y diseño metodológico
+methods:
+  - { icon: interview, label: "Entrevistas semiestructuradas" }
+  - { icon: affinity, label: "Affinity mapping" }
+  - { icon: blueprint, label: "Service blueprint AS-IS y TO-BE" }
+  - { icon: workshop, label: "Workshops" }
 status_type: pending
 status_label: MVP diseñado · simulacro y piloto pendientes
 summary:

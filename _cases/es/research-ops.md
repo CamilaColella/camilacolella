@@ -12,6 +12,10 @@ card: Manual de UX Research, plantillas, repositorio con taxonomía, criterios d
 capabilities: [research-ops]
 context: Fintech, seguros y consultoría · tres intervenciones
 role: UX Researcher · diseño de procesos y acompañamiento metodológico
+methods:
+  - { icon: audit, label: "Auditoría de estudios y entregables" }
+  - { icon: ladder, label: "Diagnóstico de madurez" }
+  - { icon: flow, label: "Sistema de trabajo por etapas" }
 status_type: delivered
 status_label: Manual y prácticas desarrolladas · adopción no cuantificada
 summary:

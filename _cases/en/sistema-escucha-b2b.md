@@ -14,6 +14,11 @@ why: it's the most complete service design and CX case, and shows how I move fro
 capabilities: [cx-service-design, facilitation, research-ops]
 context: B2B technology consultancy · internal Operations project
 role: Research, service design and methodological design
+methods:
+  - { icon: interview, label: "Semi-structured interviews" }
+  - { icon: affinity, label: "Affinity mapping" }
+  - { icon: blueprint, label: "AS-IS and TO-BE service blueprint" }
+  - { icon: workshop, label: "Workshops" }
 status_type: pending
 status_label: MVP designed · dry run and pilot pending
 summary:

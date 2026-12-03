@@ -12,6 +12,10 @@ card: I supported product squads in telling apart experience friction, regulator
 capabilities: [product-research, cx-service-design]
 context: Banking · digital products with regulatory requirements
 role: Senior UX Researcher · methodological support to product squads (through a consultancy)
+methods:
+  - { icon: interview, label: "Stakeholder and user interviews" }
+  - { icon: flow, label: "Flow analysis" }
+  - { icon: coding, label: "Classification by type of constraint" }
 status_type: delivered
 status_label: Support to product squads
 summary:

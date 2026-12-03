@@ -70,9 +70,8 @@
 .invert .muted, .invert .eyebrow { color: #b9c0cc; }
 
 /* ---------- Pie ---------- */
-.site-footer { border-top: var(--bw) solid var(--c-line); padding-block: var(--sp-7); font-size: var(--fs-sm); color: var(--c-ink-2); }
-.site-footer__grid { display: grid; gap: var(--sp-5); }
-@media (min-width: 48em) { .site-footer__grid { grid-template-columns: 2fr 1fr 1fr; } }
+.site-footer { color: var(--c-ink-2); }
+.site-footer__bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--sp-2) var(--sp-5); padding-block: var(--sp-5); font-size: var(--fs-sm); }
 .site-footer ul { list-style: none; padding: 0; }
 .site-footer li + li { margin-top: var(--sp-1); }
 .site-footer a { display: inline-flex; min-height: 32px; align-items: center; }

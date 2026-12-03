@@ -14,6 +14,11 @@ why: integra investigación cualitativa, análisis de funnel y criterios de dise
 capabilities: [product-research, product-design]
 context: Fintech · alta y activación de nuevos usuarios
 role: UX Researcher · diseñé y lideré la investigación generativa y evaluativa
+methods:
+  - { icon: funnel, label: "Análisis de funnel" }
+  - { icon: interview, label: "Entrevistas" }
+  - { icon: test, label: "Tests moderados con think-aloud" }
+  - { icon: benchmark, label: "Benchmark" }
 status_type: pending
 status_label: Métrica de retención en verificación
 summary:

@@ -12,6 +12,10 @@ card: Study design, selection criteria, deduplication, title normalization and c
 capabilities: [market-research, strategy-ai]
 context: Job market in Argentina and Latin America · input for a consultancy's offering decisions
 role: Research design, desk research and analysis
+methods:
+  - { icon: desk, label: "Purposive sample of job ads" }
+  - { icon: filter, label: "Deduplication and title normalization" }
+  - { icon: coding, label: "Coding of responsibilities" }
 status_type: delivered
 status_label: Exploratory research completed
 summary:

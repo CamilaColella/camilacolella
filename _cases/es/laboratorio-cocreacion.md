@@ -12,6 +12,11 @@ card: Entrevistas con stakeholders y ejecutivos, propuestas metodológicas de pr
 capabilities: [facilitation, research-ops, strategy-ai]
 context: Laboratorio de cocreación de una consultora tecnológica · clientes de distintas industrias
 role: Diseño metodológico, facilitación y desarrollo de frameworks
+methods:
+  - { icon: brief, label: "Brief metodológico" }
+  - { icon: matrix, label: "Selección de técnicas" }
+  - { icon: diamond, label: "Divergencia y convergencia" }
+  - { icon: audit, label: "Registro de decisiones" }
 status_type: delivered
 status_label: Práctica transversal · ejemplos reconstruidos
 summary:

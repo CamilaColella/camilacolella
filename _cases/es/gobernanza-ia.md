@@ -12,6 +12,11 @@ card: Benchmark de organizaciones avanzadas, revisión de NIST AI RMF, ISO/IEC 4
 capabilities: [strategy-ai, market-research]
 context: Consultora tecnológica · investigación internacional para el diseño de oferta
 role: Desk research, benchmark, síntesis y diseño de la propuesta de servicio
+methods:
+  - { icon: desk, label: "Desk research" }
+  - { icon: benchmark, label: "Benchmark de casos y marcos" }
+  - { icon: ladder, label: "Modelo de madurez" }
+  - { icon: tool, label: "Traducción a herramientas" }
 status_type: recommendation
 status_label: Investigación realizada · modelo consultivo propuesto
 summary:

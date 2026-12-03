@@ -14,6 +14,10 @@ why: muestra el proceso completo de una facilitación estratégica, desde la inv
 capabilities: [facilitation, strategy-ai, market-research]
 context: Encuentro B2B con 20 líderes de tecnología y producto de distintas industrias, organizado junto a un proveedor tecnológico
 role: Investigación de audiencia, diseño de contenido y dinámicas, co-facilitación y síntesis
+methods:
+  - { icon: desk, label: "Desk research" }
+  - { icon: workshop, label: "Dinámicas de baja exposición" }
+  - { icon: coding, label: "Análisis temático" }
 status_type: recommendation
 status_label: Análisis completado · oportunidades por validar
 summary:

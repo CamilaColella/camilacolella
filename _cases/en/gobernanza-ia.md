@@ -12,6 +12,11 @@ card: A benchmark of advanced organizations, a review of NIST AI RMF, ISO/IEC 42
 capabilities: [strategy-ai, market-research]
 context: Technology consultancy · international research to design an offering
 role: Desk research, benchmark, synthesis and service proposal design
+methods:
+  - { icon: desk, label: "Desk research" }
+  - { icon: benchmark, label: "Benchmark of cases and frameworks" }
+  - { icon: ladder, label: "Maturity model" }
+  - { icon: tool, label: "Translation into tools" }
 status_type: recommendation
 status_label: Research done · consulting model proposed
 summary:

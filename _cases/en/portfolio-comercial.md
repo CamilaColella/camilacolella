@@ -12,6 +12,10 @@ card: An offering benchmark, triangulation of buying signals and a service archi
 capabilities: [strategy-ai, market-research, cx-service-design]
 context: Technology and experience consultancy · follow-up to the role demand study
 role: Benchmark, source triangulation and offering proposal design
+methods:
+  - { icon: benchmark, label: "Offering benchmark" }
+  - { icon: desk, label: "Triangulation with the demand study" }
+  - { icon: matrix, label: "Problem, capability and deliverable map" }
 status_type: recommendation
 status_label: Recommendations made · commercial validation pending
 summary:

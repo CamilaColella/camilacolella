@@ -14,6 +14,10 @@ why: la investigación se hizo antes de construir y llevó a no invertir en un c
 capabilities: [product-research, strategy-ai]
 context: Aseguradora · canal digital para productores (intermediarios)
 role: UX Researcher · lideré la investigación exploratoria
+methods:
+  - { icon: interview, label: "Entrevistas en profundidad" }
+  - { icon: test, label: "Testeo de concepto" }
+  - { icon: audit, label: "Revisión de las herramientas en uso" }
 status_type: decision
 status_label: No desarrollar la app y priorizar la web
 summary:

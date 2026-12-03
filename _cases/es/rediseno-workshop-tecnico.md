@@ -12,6 +12,11 @@ card: Diagnóstico de la brecha entre intención e interpretación, reencuadre d
 capabilities: [facilitation, cx-service-design]
 context: Entidad financiera · equipos técnicos y operativos
 role: Diagnóstico del encuadre, mini desk research y diseño metodológico
+methods:
+  - { icon: audit, label: "Análisis de la audiencia y de la sesión previa" }
+  - { icon: desk, label: "Desk research" }
+  - { icon: map, label: "Dependency mapping" }
+  - { icon: workshop, label: "Rondas estructuradas" }
 status_type: recommendation
 status_label: Rediseño propuesto · resultado operativo no medido
 summary:

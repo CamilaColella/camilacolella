@@ -12,6 +12,11 @@ card: Diagnosis of the gap between intent and interpretation, reframed language 
 capabilities: [facilitation, cx-service-design]
 context: Financial institution · technical and operations teams
 role: Framing diagnosis, short desk research and methodological design
+methods:
+  - { icon: audit, label: "Analysis of the audience and previous session" }
+  - { icon: desk, label: "Desk research" }
+  - { icon: map, label: "Dependency mapping" }
+  - { icon: workshop, label: "Structured rounds" }
 status_type: recommendation
 status_label: Redesign proposed · operational result not measured
 summary:

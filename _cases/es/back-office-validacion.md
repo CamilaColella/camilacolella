@@ -12,6 +12,10 @@ card: "Contribuí a diseñar la herramienta interna y los flujos de revisión ma
 capabilities: [product-design, cx-service-design]
 context: Fintech · operación de onboarding
 role: Onboarding Analyst · diseño colaborativo con IT y Producto
+methods:
+  - { icon: map, label: "Mapeo del proceso operativo" }
+  - { icon: flow, label: "User flows, estados y transiciones" }
+  - { icon: exception, label: "Casos de excepción" }
 status_type: delivered
 status_label: Contribución al diseño del back office y los flujos
 summary:

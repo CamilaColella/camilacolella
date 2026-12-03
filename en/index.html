@@ -44,7 +44,7 @@ og_image: /assets/og/en/home.png
       <li>
         <article class="feature">
           <div class="feature__media">
-            <img src="/assets/og/en/{{ c.ref }}-thumb.webp" width="800" height="420" alt="" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">
+            <img src="/assets/img/cases/{{ c.ref }}.svg" width="800" height="420" alt="" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">
           </div>
           <div>
             <p class="feature__num">{{ forloop.index | prepend: "0" }} · {% for k in c.capabilities limit:2 %}{% assign cap = site.data.capabilities | where: "id", k | first %}{{ cap[page.lang] }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
@@ -62,33 +62,15 @@ og_image: /assets/og/en/home.png
 <section class="section" aria-labelledby="todos-t">
   <div class="wrap">
     <div class="section__head">
-      <p class="eyebrow">All cases</p>
-      <h2 id="todos-t">Twelve projects in product, service and strategy.</h2>
-      <p>Each case states what was measured, what was decided, what I delivered and what is still to be validated. <a href="/en/cases/">Browse by capability <span class="arrow" aria-hidden="true">→</span></a></p>
+      <h2 id="todos-t">More case studies</h2>
     </div>
-    <ol class="case-list">
-      {%- for c in cases %}{% include case-row.html case=c %}{% endfor %}
-    </ol>
-  </div>
-</section>
-
-<section class="section section--alt" aria-labelledby="enfoque-t">
-  <div class="wrap">
-    <div class="section__head">
-      <p class="eyebrow">How I work</p>
-      <h2 id="enfoque-t">First I understand the decision, then I choose the method.</h2>
-    </div>
-    <ul class="principles">
-      <li><h3>I start with the decision</h3><p>Before proposing a method, I make explicit what the team has to decide, which alternatives exist and what evidence would change that decision.</p></li>
-      <li><h3>I size research to the risk</h3><p>A reversible decision doesn’t need the same study as an investment in a new channel. I adjust scope, sample and depth to the cost of being wrong.</p></li>
-      <li><h3>I separate what was observed from what was interpreted</h3><p>I distinguish data, patterns, interpretations and hypotheses, and state what can’t be inferred from a sample or a session.</p></li>
-      <li><h3>I design so it works without me</h3><p>Handbooks, taxonomies, routing rules and decision logs: the work has to be sustainable and reusable.</p></li>
+    <ul class="case-cards">
+      {%- for c in cases %}{% unless c.featured %}{% include case-card.html case=c %}{% endunless %}{% endfor %}
     </ul>
-    <p style="margin-top:var(--sp-6)"><a href="/en/how-i-work/">Read how I frame, size, triangulate and use AI <span class="arrow" aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
-<section class="section" aria-labelledby="tray-t">
+<section class="section section--alt" aria-labelledby="tray-t">
   <div class="wrap">
     <div class="section__head">
       <h2 id="tray-t">Experience</h2>
@@ -104,4 +86,3 @@ og_image: /assets/og/en/home.png
   </div>
 </section>
 
-{% include contact.html %}

@@ -12,6 +12,10 @@ card: Acompañé células de producto para distinguir fricciones de experiencia,
 capabilities: [product-research, cx-service-design]
 context: Banca · productos digitales con requisitos regulatorios
 role: Senior UX Researcher · soporte metodológico a células de producto (vía consultora)
+methods:
+  - { icon: interview, label: "Entrevistas con stakeholders y usuarios" }
+  - { icon: flow, label: "Análisis de flujos" }
+  - { icon: coding, label: "Clasificación por tipo de restricción" }
 status_type: delivered
 status_label: Acompañamiento a células de producto
 summary:

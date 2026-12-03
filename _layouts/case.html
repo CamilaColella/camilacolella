@@ -5,13 +5,6 @@ layout: default
 {%- assign all = site.cases | where: "lang", page.lang | sort: "order" -%}
 {%- if page.lang == "en" -%}{%- assign index_url = "/en/cases/" -%}{%- else -%}{%- assign index_url = "/casos/" -%}{%- endif -%}
 <div class="wrap">
-  <nav class="crumbs" aria-label="{{ t.breadcrumb }}">
-    <ol>
-      <li><a href="{% if page.lang == 'en' %}/en/{% else %}/{% endif %}">{{ t.nav.home }}</a></li>
-      <li><a href="{{ index_url }}">{{ t.cases_crumb }}</a></li>
-      <li><a href="{{ page.url }}" aria-current="page">{{ page.short_title }}</a></li>
-    </ol>
-  </nav>
 
   <header class="case-head">
     <ul class="caps" aria-label="{{ t.capabilities }}">
@@ -26,16 +19,20 @@ layout: default
     </dl>
   </header>
 
-  <section class="quick" aria-labelledby="quick-t">
-    <h2 id="quick-t">{{ t.quick_read }}</h2>
-    <dl>
-      <div><dt>{{ t.summary.problem }}</dt><dd>{{ page.summary.problem }}</dd></div>
-      <div><dt>{{ t.summary.decision }}</dt><dd>{{ page.summary.decision }}</dd></div>
-      <div><dt>{{ t.summary.contribution }}</dt><dd>{{ page.summary.contribution }}</dd></div>
-      <div><dt>{{ t.summary.method }}</dt><dd>{{ page.summary.method }}</dd></div>
-      <div class="quick__wide"><dt>{{ t.summary.outcome }}</dt><dd>{{ page.summary.outcome }}</dd></div>
-    </dl>
+  <div class="case-intro">
+  <figure class="case-cover"><img src="/assets/img/cases/{{ page.ref }}.svg" width="800" height="420" alt="" decoding="async"></figure>
+
+  {%- if page.methods %}
+  <section class="approach" aria-labelledby="approach-t">
+    <h2 id="approach-t">{{ t.approach }}</h2>
+    <ol class="methods">
+      {%- for m in page.methods %}
+      <li>{% include method-icon.html name=m.icon %}<span>{{ m.label }}</span></li>
+      {%- endfor %}
+    </ol>
   </section>
+  {%- endif %}
+  </div>
 
   <div class="case-body">
     <nav class="toc" aria-label="{{ t.on_this_page }}">
@@ -64,18 +61,4 @@ layout: default
     <a class="case-nav__next" href="{{ next.url }}" rel="next"><span>{{ t.next }} →</span><span>{{ next.short_title }}</span></a>
   </nav>
 
-  {%- if page.related %}
-  <section class="related-wrap section--tight" aria-labelledby="rel-t">
-    <h2 id="rel-t" style="font-size:var(--fs-h3);margin-bottom:var(--sp-4)">{{ t.related }}</h2>
-    <ul class="related">
-      {%- for r in page.related -%}
-        {%- assign rc = all | where: "ref", r | first -%}
-        {%- if rc %}
-      <li><a href="{{ rc.url }}">{{ rc.short_title }}<small>{% for c in rc.capabilities limit:2 %}{% assign cap = site.data.capabilities | where: "id", c | first %}{{ cap[page.lang] }}{% unless forloop.last %} · {% endunless %}{% endfor %}</small></a></li>
-        {%- endif -%}
-      {%- endfor %}
-    </ul>
-  </section>
-  {%- endif %}
-  <p class="section--tight"><a href="{{ index_url }}"><span class="arrow" aria-hidden="true">←</span> {{ t.back_to_cases }}</a></p>
 </div>

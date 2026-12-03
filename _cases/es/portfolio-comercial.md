@@ -12,6 +12,10 @@ card: Benchmark de oferta, triangulación de señales de compra y arquitectura d
 capabilities: [strategy-ai, market-research, cx-service-design]
 context: Consultora de tecnología y experiencia · continuación del estudio de demanda de roles
 role: Benchmark, triangulación de fuentes y diseño de la propuesta de oferta
+methods:
+  - { icon: benchmark, label: "Benchmark de oferta" }
+  - { icon: desk, label: "Triangulación con el estudio de demanda" }
+  - { icon: matrix, label: "Mapa problema, capacidad y entregable" }
 status_type: recommendation
 status_label: Recomendaciones formuladas · validación comercial pendiente
 summary:

@@ -12,6 +12,11 @@ card: Interviews with stakeholders and executives, pre-sales methodological prop
 capabilities: [facilitation, research-ops, strategy-ai]
 context: Co-creation lab at a technology consultancy · clients across industries
 role: Methodological design, facilitation and framework development
+methods:
+  - { icon: brief, label: "Methodological brief" }
+  - { icon: matrix, label: "Technique selection" }
+  - { icon: diamond, label: "Divergence and convergence" }
+  - { icon: audit, label: "Decision log" }
 status_type: delivered
 status_label: Ongoing practice · reconstructed examples
 summary:

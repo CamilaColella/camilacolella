@@ -14,6 +14,10 @@ why: the research happened before building and led to not investing in a new cha
 capabilities: [product-research, strategy-ai]
 context: Insurer · digital channel for brokers (intermediaries)
 role: UX Researcher · I led the exploratory research
+methods:
+  - { icon: interview, label: "In-depth interviews" }
+  - { icon: test, label: "Concept testing" }
+  - { icon: audit, label: "Review of tools in use" }
 status_type: decision
 status_label: Don't build the app; prioritize the website
 summary:

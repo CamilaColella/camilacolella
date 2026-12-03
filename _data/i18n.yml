@@ -25,6 +25,7 @@ es:
   back_to_cases: Volver a todos los casos
   breadcrumb: Ruta de navegación
   cases_crumb: Casos
+  approach: Cómo lo abordé
   quick_read: Lectura rápida
   on_this_page: En esta página
   prev: Caso anterior
@@ -46,7 +47,7 @@ es:
   filter:
     legend: Filtrar por capacidad
     all: Todas
-    help: Podés elegir varias. Un caso puede pertenecer a más de una capacidad.
+    help: Podés elegir más de una.
     count_one: "1 caso visible"
     count_many: "__N__ casos visibles"
     clear: Mostrar todos
@@ -111,6 +112,7 @@ en:
   back_to_cases: Back to all case studies
   breadcrumb: Breadcrumb
   cases_crumb: Case studies
+  approach: How I approached it
   quick_read: At a glance
   on_this_page: On this page
   prev: Previous case
@@ -132,7 +134,7 @@ en:
   filter:
     legend: Filter by capability
     all: All
-    help: You can select several. A case can belong to more than one capability.
+    help: You can select more than one.
     count_one: "1 case shown"
     count_many: "__N__ cases shown"
     clear: Show all

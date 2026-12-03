@@ -12,6 +12,10 @@ card: A UX Research handbook, templates, a repository with a taxonomy, quality c
 capabilities: [research-ops]
 context: Fintech, insurance and consulting · three interventions
 role: UX Researcher · process design and methodological support
+methods:
+  - { icon: audit, label: "Audit of studies and deliverables" }
+  - { icon: ladder, label: "Maturity diagnosis" }
+  - { icon: flow, label: "Stage-based working system" }
 status_type: delivered
 status_label: Handbook and practices delivered · adoption not quantified
 summary:

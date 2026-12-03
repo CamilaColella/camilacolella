@@ -14,6 +14,10 @@ why: it shows the full arc of strategic facilitation, from prior research to com
 capabilities: [facilitation, strategy-ai, market-research]
 context: B2B session with 20 technology and product leaders from different industries, co-organized with a technology vendor
 role: Audience research, content and activity design, co-facilitation and synthesis
+methods:
+  - { icon: desk, label: "Desk research" }
+  - { icon: workshop, label: "Low-exposure activities" }
+  - { icon: coding, label: "Thematic analysis" }
 status_type: recommendation
 status_label: Analysis completed · opportunities to validate
 summary:
