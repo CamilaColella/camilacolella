@@ -1,0 +1,17 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<section class="section invert" id="contacto" aria-labelledby="contact-t" tabindex="-1">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">{{ t.nav.contact }}</p>
+      <h2 id="contact-t">{% if page.lang == "en" %}Let’s talk.{% else %}Hablemos.{% endif %}</h2>
+      <p class="lead" style="color:#d6dbe3;margin-top:var(--sp-4)">{% if page.lang == "en" %}Open to conversations about research, product design, service design and CX roles, in Spanish or English.{% else %}Estoy abierta a conversar sobre roles de research, diseño de producto, servicio y CX, en español o en inglés.{% endif %}</p>
+    </div>
+    <div class="flow">
+      <p><a class="contact__mail" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="{{ site.linkedin }}" target="_blank" rel="noopener">{{ t.linkedin }}<span class="visually-hidden"> {% if page.lang == "en" %}(opens in a new tab){% else %}(se abre en una pestaña nueva){% endif %}</span></a>
+        <a class="btn btn--ghost" href="/assets/cv/camila-colella-cv-{{ page.lang }}.pdf">{{ t.cv }}</a>
+      </div>
+    </div>
+  </div>
+</section>

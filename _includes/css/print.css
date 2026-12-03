@@ -1,0 +1,20 @@
+/* ==========================================================================
+   Impresión: casos legibles en papel y página de trayectoria como CV
+   ========================================================================== */
+@media print {
+  @page { margin: 14mm 14mm 16mm; }
+  :root { --fs-base: 10.5pt; --fs-sm: 9.5pt; --fs-xs: 8.5pt; --fs-h1: 22pt; --fs-h2: 15pt; --fs-h3: 12pt; --fs-lead: 11pt; --fs-display: 24pt; }
+  body { color: #000; }
+  .site-header, .site-footer, .skip-link, .toc, .case-nav, .related-wrap, .seq__bar, .filters, .no-print, .btn-row { display: none !important; }
+  .section, .hero, .case-head, .case-body { padding-block: 0 !important; }
+  .section + .section { margin-top: 8mm; }
+  .seq.is-enhanced .seq__step { display: block !important; }
+  .artifact, .timeline > li, .quick { break-inside: avoid; }
+  a { color: #000; text-decoration: none; }
+  .cv-print-contact { display: block !important; }
+  .timeline > li { padding-block: 3mm; grid-template-columns: 30mm 1fr !important; }
+  .timeline__side { display: none; }
+  .table-scroll { overflow: visible; }
+  .matrix, .blueprint { min-width: 0; }
+}
+.cv-print-contact { display: none; }

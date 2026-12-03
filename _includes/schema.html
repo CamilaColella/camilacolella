@@ -1,0 +1,42 @@
+{%- assign home = "/" -%}{%- if page.lang == "en" -%}{%- assign home = "/en/" -%}{%- endif -%}
+<script type="application/ld+json">
+{%- if page.collection == "cases" %}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | strip_html | jsonify }},
+      "inLanguage": "{{ page.lang }}",
+      "url": "{{ page.url | absolute_url }}",
+      "image": "{{ page.og_image | absolute_url }}",
+      "author": { "@type": "Person", "name": "Camila Colella", "url": "{{ home | absolute_url }}" },
+      "about": {{ page.capabilities | jsonify }}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Camila Colella", "item": "{{ home | absolute_url }}" },
+        { "@type": "ListItem", "position": 2, "name": {{ site.data.i18n[page.lang].cases_crumb | jsonify }}, "item": "{% if page.lang == 'en' %}{{ '/en/cases/' | absolute_url }}{% else %}{{ '/casos/' | absolute_url }}{% endif %}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.short_title | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+      ]
+    }
+  ]
+}
+{%- else %}
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Camila Colella",
+  "jobTitle": "UX Researcher",
+  "description": {{ site.data.i18n[page.lang].role_line | jsonify }},
+  "url": "{{ home | absolute_url }}",
+  "email": "mailto:{{ site.email }}",
+  "sameAs": ["{{ site.linkedin }}"],
+  "address": { "@type": "PostalAddress", "addressLocality": "Buenos Aires", "addressCountry": "AR" },
+  "knowsLanguage": ["es", "en"],
+  "knowsAbout": ["UX Research", "Product Discovery", "Service Design", "Customer Experience", "Research Operations", "Facilitation", "Product Analytics"]
+}
+{%- endif %}
+</script>

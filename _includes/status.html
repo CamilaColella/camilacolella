@@ -1,0 +1,6 @@
+{%- comment -%}
+  Etiqueta de estado de evidencia. Parámetros: type (measured|decision|delivered|observed|recommendation|hypothesis|expected|pending) y label opcional.
+  El tipo siempre se nombra en texto (no depende del color).
+{%- endcomment -%}
+{%- assign st = site.data.i18n[page.lang].status -%}
+<span class="status status--{{ include.type }}">{% include icon.html name=include.type %}<span>{{ st[include.type] }}{% if include.label %}<span class="visually-hidden">:</span> · {{ include.label }}{% endif %}</span></span>

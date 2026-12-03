@@ -1,0 +1,41 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.seo_title -%}{%- assign doc_title = page.seo_title -%}{%- elsif page.short_title -%}{%- assign doc_title = page.short_title | append: " — Camila Colella" -%}{%- else -%}{%- assign doc_title = page.title | append: " — Camila Colella" -%}{%- endif -%}
+{%- assign desc = page.description | default: site.description | strip_html | strip_newlines | truncate: 170 -%}
+{%- assign canonical = page.url | absolute_url -%}
+{%- if page.og_image -%}{%- assign og = page.og_image | absolute_url -%}{%- else -%}{%- capture og %}/assets/og/{{ page.lang }}/home.png{% endcapture %}{%- assign og = og | absolute_url -%}{%- endif -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ doc_title | escape }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ canonical }}">
+{%- include alternates.html %}
+<meta name="author" content="Camila Colella">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:site_name" content="Camila Colella">
+<meta property="og:title" content="{{ doc_title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:type" content="{% if page.collection == 'cases' %}article{% else %}website{% endif %}">
+<meta property="og:locale" content="{{ t.locale }}">
+<meta property="og:locale:alternate" content="{% if page.lang == 'es' %}en_US{% else %}es_AR{% endif %}">
+<meta property="og:image" content="{{ og }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.og_alt | default: doc_title | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ doc_title | escape }}">
+<meta name="twitter:description" content="{{ desc | escape }}">
+<meta name="twitter:image" content="{{ og }}">
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+<link rel="preload" href="/assets/fonts/hanken-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v={{ site.time | date: '%s' }}">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js');</script>
+<script src="/assets/js/main.js?v={{ site.time | date: '%s' }}" defer></script>
+{% include schema.html %}

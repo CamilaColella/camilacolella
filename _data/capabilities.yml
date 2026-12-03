@@ -1,0 +1,23 @@
+# Taxonomía de capacidades para filtrar casos. Un caso puede tener varias.
+# id: clave usada en el front matter de cada caso (capabilities: [...]).
+- id: product-design
+  es: Product Design
+  en: Product Design
+- id: product-research
+  es: Product Research
+  en: Product Research
+- id: cx-service-design
+  es: CX y Service Design
+  en: CX & Service Design
+- id: research-ops
+  es: Research Ops
+  en: Research Ops
+- id: facilitation
+  es: Facilitación
+  en: Facilitation
+- id: market-research
+  es: Market Research
+  en: Market Research
+- id: strategy-ai
+  es: Estrategia e IA
+  en: Strategy & AI

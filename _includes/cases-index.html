@@ -1,0 +1,41 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign cases = site.cases | where: "lang", page.lang | sort: "order" -%}
+<div class="wrap">
+  <header class="case-head">
+    <p class="eyebrow">{{ t.cases_crumb }}</p>
+    <h1>{% if page.lang == "en" %}Case studies{% else %}Casos de estudio{% endif %}</h1>
+    <p class="lead">{% if page.lang == "en" %}Twelve anonymized projects. Each one states what was measured, what was decided, what I delivered and what still needs validation. Filter by capability; a case can belong to several.{% else %}Doce proyectos anonimizados. Cada uno indica qué se midió, qué se decidió, qué entregué y qué queda por validar. Filtrá por capacidad: un caso puede pertenecer a varias.{% endif %}</p>
+  </header>
+
+  <form class="js-only" data-filters aria-describedby="filters-help">
+    <fieldset class="filters" style="margin:0">
+      <legend>{{ t.filter.legend }}</legend>
+      <p class="filters__help" id="filters-help">{{ t.filter.help }}</p>
+      <div class="filters__opts">
+        {%- for cap in site.data.capabilities %}
+        {%- assign n = 0 -%}{%- for c in cases -%}{%- if c.capabilities contains cap.id -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor %}
+        <div class="filter-opt">
+          <input type="checkbox" id="f-{{ cap.id }}" name="cap" value="{{ cap.id }}">
+          <label for="f-{{ cap.id }}">{{ cap[page.lang] }} <span class="muted">({{ n }})</span></label>
+        </div>
+        {%- endfor %}
+      </div>
+    </fieldset>
+    <div class="filters__status">
+      <p role="status" data-filter-status>{{ t.filter.count_many | replace: "__N__", cases.size }}</p>
+      <button type="button" class="link-btn js-only" data-filter-clear hidden>{{ t.filter.clear }}</button>
+    </div>
+  </form>
+
+  <p class="muted" data-filter-empty hidden>{{ t.filter.empty }}</p>
+  <ol class="case-list" data-case-list>
+    {%- for c in cases %}{% include case-row.html case=c %}{% endfor %}
+  </ol>
+
+  <section class="section--tight" aria-labelledby="legend-t">
+    <h2 id="legend-t" style="font-size:var(--fs-h3)">{{ t.legend_status }}</h2>
+    <ul class="status-legend" style="margin-top:var(--sp-4)">
+      {%- for s in t.status %}{% assign sk = s[0] %}<li>{% include status.html type=sk %}</li>{% endfor %}
+    </ul>
+  </section>
+</div>

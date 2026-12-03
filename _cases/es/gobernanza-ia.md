@@ -1,0 +1,221 @@
+---
+lang: es
+ref: gobernanza-ia
+order: 10
+featured: false
+permalink: /casos/gobernanza-ia/
+short_title: Gobernanza y adopción de IA
+title: "Escalar IA exige diseñar cómo se decide: de un benchmark internacional a una gobernanza mínima viable"
+description: Caso de investigación estratégica. Desk research sobre gobernanza de IA en organizaciones avanzadas de América del Norte, revisión de NIST AI RMF, ISO/IEC 42001, principios OCDE y EU AI Act, y diseño de una oferta de adopción gobernada adaptada al contexto local.
+dek: El workshop ejecutivo sobre IA dejó una pregunta abierta: las organizaciones no se frenaban por la tecnología, sino por no tener una estructura para decidir, priorizar y controlar. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento aplicable a la realidad local.
+card: Benchmark de organizaciones avanzadas, revisión de NIST AI RMF, ISO/IEC 42001, OCDE y EU AI Act, modelo de madurez y una propuesta de gobernanza mínima viable en fases. Implementación por validar.
+capabilities: [strategy-ai, market-research]
+context: Consultora tecnológica · investigación internacional para el diseño de oferta
+role: Desk research, benchmark, síntesis y diseño de la propuesta de servicio
+status_type: recommendation
+status_label: Investigación realizada · modelo consultivo propuesto
+summary:
+  problem: Las organizaciones ya usaban IA de manera informal o en pilotos aislados, pero sin criterios, responsables ni rutas de validación para escalar con control.
+  decision: Si el laboratorio de cocreación debía ofrecer acompañamiento en gobernanza de IA y con qué alcance, sin prometer certificación ni asesoramiento legal.
+  contribution: Hice el desk research y el benchmark, comparé marcos internacionales, sinteticé patrones y diseñé la oferta de adopción gobernada y su aplicación a un cliente tipo del sector financiero.
+  method: Desk research exploratorio sobre casos públicos y marcos de referencia, comparación por mecanismos y no por estructuras, y traducción a herramientas utilizables.
+  outcome: Propuesta de gobernanza mínima viable en fases, con herramientas y outputs por etapa. No se acreditó implementación, certificación ni venta.
+toc:
+  - { id: contexto, label: Origen y pregunta }
+  - { id: rol, label: Mi rol y alcance }
+  - { id: madurez, label: Niveles de madurez }
+  - { id: benchmark, label: Benchmark }
+  - { id: marcos, label: Marcos de referencia }
+  - { id: modelo, label: Gobernanza mínima viable }
+  - { id: oferta, label: Propuesta de adopción }
+  - { id: resultados, label: Resultados y estado }
+  - { id: reflexion, label: Limitaciones y reflexión }
+related: [workshop-ejecutivo-ia, portfolio-comercial, discovery-banca]
+og_image: /assets/og/es/gobernanza-ia.png
+---
+<section id="contexto" markdown="1">
+## Origen y pregunta
+
+El análisis del [workshop ejecutivo](/casos/workshop-ejecutivo-ia/) mostró que la adopción de IA no se frenaba solo por límites técnicos, sino por **falta de estructura para decidir, priorizar y controlar**. La pregunta de los líderes estaba cambiando de "¿qué herramienta usamos?" a "¿cómo lo estructuramos para escalar sin perder control?".
+
+Investigué cómo estructuran la gobernanza de IA las organizaciones más avanzadas de América del Norte, con un objetivo práctico: convertir los hallazgos en insumos para la oferta del laboratorio.
+</section>
+
+<section id="rol" markdown="1">
+## Mi rol y alcance
+
+<div class="role-split">
+<div><h3>Mi parte</h3><ul><li>Desk research exploratorio y benchmark de casos públicos.</li><li>Revisión y comparación de marcos internacionales.</li><li>Síntesis de patrones y modelo de madurez.</li><li>Diseño de la oferta de adopción gobernada y de su aplicación a un cliente tipo.</li></ul></div>
+<div><h3>Límites</h3><ul><li>La propuesta no constituye asesoramiento legal ni prepara para una certificación.</li><li>El cliente tipo pertenece al ecosistema financiero; su identidad se omite.</li><li>Las cifras de mercado que circulan sobre gobernanza de IA no se incluyen porque no pude verificar sus fuentes primarias.</li></ul></div>
+</div>
+</section>
+
+<section id="madurez" markdown="1">
+## Niveles de madurez
+
+<figure class="artifact" aria-labelledby="g1-t">
+{% include artifact-head.html id="g1" kind="reconstruction" title="Modelo de madurez de gobernanza de IA" question="¿Desde dónde parte una organización y qué riesgos tiene en cada nivel?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Modelo de madurez" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Nivel</th><th scope="col">Características</th><th scope="col">Riesgos e impacto</th></tr></thead>
+<tbody>
+<tr><th scope="row">Informal</th><td data-label="Características">Sin políticas, uso disperso, sin responsables</td><td data-label="Riesgos">Uso no visible para IT, Seguridad o Cumplimiento ("shadow AI"); inconsistencia entre áreas</td></tr>
+<tr><th scope="row">Ad hoc</th><td data-label="Características">Controles puntuales y reactivos que dependen de personas</td><td data-label="Riesgos">No escala; genera cuellos de botella</td></tr>
+<tr><th scope="row">Formal</th><td data-label="Características">Marco integral, roles definidos, integrado al ciclo de vida</td><td data-label="Riesgos">Mayor confianza y trazabilidad; capacidad de escalar y de conectar con el valor</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> ubicar a cada cliente antes de proponer y evitar recomendar estructuras de nivel formal a organizaciones en nivel informal. Reconstrucción de la presentación de resultados.</figcaption>
+</figure>
+
+Los problemas más frecuentes de la IA sin gobierno fueron consistentes en las fuentes: uso no visible de herramientas, iniciativas duplicadas sin responsable, retorno imposible de medir porque nunca se definió el criterio de éxito, y errores o sesgos que pasan inadvertidos por falta de trazabilidad.
+</section>
+
+<section id="benchmark" markdown="1">
+## Benchmark: comparar mecanismos, no estructuras
+
+<figure class="artifact" aria-labelledby="g2-t">
+{% include artifact-head.html id="g2" kind="reconstruction" title="Casos de referencia y aprendizajes transferibles" question="¿Qué hacen distinto las organizaciones más maduras y qué se puede transferir?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Benchmark" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Organización (caso público)</th><th scope="col">Aprendizaje</th><th scope="col">Mecanismo transferible</th></tr></thead>
+<tbody>
+<tr><th scope="row">JPMorgan Chase</th><td data-label="Aprendizaje">En industrias reguladas, la gobernanza de IA se integra con riesgo, cumplimiento, datos y controles operativos</td><td data-label="Mecanismo">Integrar, no crear un circuito paralelo</td></tr>
+<tr><th scope="row">Johnson &amp; Johnson</th><td data-label="Aprendizaje">La madurez aparece al reducir redundancias, priorizar y asignar ownership</td><td data-label="Mecanismo">Portfolio priorizado con dueños</td></tr>
+<tr><th scope="row">Microsoft</th><td data-label="Aprendizaje">La gobernanza acompaña el ciclo de desarrollo, no es una revisión final</td><td data-label="Mecanismo">Revisión desde la ideación</td></tr>
+<tr><th scope="row">Salesforce</th><td data-label="Aprendizaje">Los principios generan valor cuando se traducen en guías y decisiones</td><td data-label="Mecanismo">Principios operativos</td></tr>
+<tr><th scope="row">Accenture</th><td data-label="Aprendizaje">La IA responsable requiere liderazgo, evaluación de riesgos, controles y monitoreo</td><td data-label="Mecanismo">Monitoreo continuo</td></tr>
+<tr><th scope="row">Walmart</th><td data-label="Aprendizaje">Para escalar, el uso correcto se embebe en plataformas, permisos y flujos</td><td data-label="Mecanismo">Controles en la herramienta</td></tr>
+</tbody>
+</table>
+</div>
+<h4 style="margin-top:1.5rem">Patrones de las organizaciones avanzadas</h4>
+<ol class="flow-steps">
+<li><strong>Gobiernan usos</strong>El foco está en la función que cumple la IA en un proceso.</li>
+<li><strong>Control proporcional al riesgo</strong>No todos los casos requieren la misma revisión.</li>
+<li><strong>Modelo federado</strong>Criterios centrales con ownership distribuido.</li>
+<li><strong>Ciclo de vida</strong>De la ideación al monitoreo.</li>
+<li><strong>Empiezan por usos internos</strong>Aprenden antes de exponer IA al cliente.</li>
+</ol>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> extraer mecanismos aplicables a organizaciones con menos recursos, en lugar de copiar estructuras corporativas. Las organizaciones citadas son referencias públicas del benchmark, no clientes.</figcaption>
+</figure>
+</section>
+
+<section id="marcos" markdown="1">
+## Marcos de referencia
+
+<figure class="artifact" aria-labelledby="g3-t">
+{% include artifact-head.html id="g3" kind="reconstruction" title="De los marcos internacionales a herramientas utilizables" question="¿Qué aporta cada marco y cómo se traduce en algo que un equipo pueda usar?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Marcos de referencia" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Marco</th><th scope="col">Aporte</th><th scope="col">Traducción consultiva</th></tr></thead>
+<tbody>
+<tr><th scope="row">NIST AI RMF</th><td data-label="Aporte">Ordena la gestión de riesgos en cuatro funciones: gobernar, mapear, medir y gestionar</td><td data-label="Traducción">Criterios de riesgo, validación y monitoreo</td></tr>
+<tr><th scope="row">ISO/IEC 42001:2023</th><td data-label="Aporte">Sistema de gestión de IA certificable</td><td data-label="Traducción">Referencia para madurez operativa y auditoría</td></tr>
+<tr><th scope="row">Principios de IA de la OCDE</th><td data-label="Aporte">Transparencia, rendición de cuentas y administración responsable</td><td data-label="Traducción">Marco ético y de responsabilidad organizacional</td></tr>
+<tr><th scope="row">EU AI Act</th><td data-label="Aporte">Clasificación por niveles de riesgo</td><td data-label="Traducción">Rutas diferenciadas de aprobación</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> definir el valor del laboratorio como traductor: convertir marcos en fichas, matrices, checklists, rutas de aprobación y tableros. Los marcos se usaron como referencia, no como base de certificación.</figcaption>
+</figure>
+</section>
+
+<section id="modelo" markdown="1">
+## Gobernanza mínima viable
+
+La propuesta central fue una **gobernanza mínima viable**: el menor conjunto de criterios, roles y rutas que permite adoptar IA con control, adaptado a la madurez de cada organización. La secuencia muestra cómo recorrería ese modelo un caso de uso.
+
+<figure class="artifact" aria-labelledby="g4-t">
+{% include artifact-head.html id="g4" kind="concept" title="Recorrido de un caso de uso por la gobernanza mínima viable" question="¿Qué pasa con una idea de uso de IA desde que se propone hasta que se escala?" %}
+<div class="artifact__body">
+<div class="seq" data-seq data-label="Recorrido de un caso de uso">
+<ol class="seq__steps">
+<li class="seq__step" data-title="Ficha de caso de uso">
+<h4 class="seq__title"><span class="n">1</span> Ficha de caso de uso</h4>
+<p class="seq__text">Toda idea entra con la misma ficha: problema, proceso, datos involucrados, usuarios afectados, responsable y criterio de éxito.</p>
+<div class="wf wf--desktop" style="max-width:36rem"><div class="wf__bar"><span>Ficha · caso de uso</span><span>Ejemplo</span></div>
+<table class="wf-table"><tbody><tr><th scope="row">Problema</th><td>Clasificar consultas internas</td></tr><tr><th scope="row">Datos</th><td>Textos sin datos personales</td></tr><tr><th scope="row">Afecta a</th><td>Equipo interno</td></tr><tr><th scope="row">Responsable</th><td>Área de negocio</td></tr><tr><th scope="row">Éxito</th><td>Tiempo de respuesta y precisión</td></tr></tbody></table></div>
+</li>
+<li class="seq__step" data-title="Evaluación de valor y riesgo">
+<h4 class="seq__title"><span class="n">2</span> Evaluación de valor y riesgo</h4>
+<p class="seq__text">Dos preguntas en paralelo: cuánto valor aporta y qué riesgo implica. El riesgo depende del uso, no de la herramienta.</p>
+<div class="quad">
+<span class="quad__y">Riesgo del uso →</span>
+<div class="quad__grid">
+<div class="quad__cell"><h4>Alto riesgo · bajo valor</h4><ul><li>Descartar o rediseñar</li></ul></div>
+<div class="quad__cell quad__cell--hold"><h4>Alto riesgo · alto valor</h4><ul><li>Revisión reforzada</li></ul></div>
+<div class="quad__cell"><h4>Bajo riesgo · bajo valor</h4><ul><li>Postergar</li></ul></div>
+<div class="quad__cell quad__cell--go"><h4>Bajo riesgo · alto valor</h4><ul><li>Piloto con ruta estándar</li></ul></div>
+</div>
+<span class="quad__x">Valor esperado →</span>
+</div>
+</li>
+<li class="seq__step" data-title="Ruta de aprobación">
+<h4 class="seq__title"><span class="n">3</span> Ruta de aprobación proporcional</h4>
+<p class="seq__text">La ruta depende del cuadrante. Las áreas de control participan desde el inicio y no al final.</p>
+<div class="table-scroll" role="region" aria-label="Rutas de aprobación" tabindex="0"><table class="matrix matrix--stack"><thead><tr><th scope="col">Ruta</th><th scope="col">Cuándo</th><th scope="col">Quién interviene</th></tr></thead><tbody>
+<tr><th scope="row">Estándar</th><td data-label="Cuándo">Uso interno, bajo riesgo</td><td data-label="Quién">Responsable del caso + función central de IA</td></tr>
+<tr><th scope="row">Reforzada</th><td data-label="Cuándo">Datos sensibles o impacto en clientes</td><td data-label="Quién">Suma Seguridad, Arquitectura y Cumplimiento</td></tr>
+<tr><th scope="row">Comité</th><td data-label="Cuándo">Alto riesgo y alto valor</td><td data-label="Quién">Dirección con las áreas de control</td></tr>
+</tbody></table></div>
+</li>
+<li class="seq__step" data-title="Piloto y seguimiento">
+<h4 class="seq__title"><span class="n">4</span> Piloto gobernado y seguimiento</h4>
+<p class="seq__text">El caso se prueba con responsable, métricas de valor y revisión. Solo después se decide escalar.</p>
+<ol class="flow-steps"><li><strong>Piloto</strong>Alcance acotado</li><li><strong>Métricas</strong>De valor, no solo de uso</li><li><strong>Revisión</strong>Riesgos observados</li><li class="is-decision"><strong>Decisión</strong>Escalar, ajustar o cerrar</li></ol>
+</li>
+</ol>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> mostrar a clientes que la gobernanza puede habilitar en lugar de frenar. Prototipo conceptual de las herramientas propuestas; no es un sistema implementado en ninguna organización.</figcaption>
+</figure>
+</section>
+
+<section id="oferta" markdown="1">
+## Propuesta de adopción
+
+<figure class="artifact" aria-labelledby="g5-t">
+{% include artifact-head.html id="g5" kind="reconstruction" title="Camino incremental hacia una adopción gobernada" question="¿En qué orden avanzar y qué queda al final de cada etapa?" %}
+<div class="artifact__body">
+<ol class="phases" style="--n:4">
+<li><strong>0 · Diagnóstico</strong>Punto de partida, usos, riesgos y brechas<span class="ph-state">Output: mapa de situación</span></li>
+<li><strong>1 · Modelo operativo</strong>Roles, responsabilidades e interfaces<span class="ph-state">Output: blueprint del modelo</span></li>
+<li><strong>2 · Business case</strong>Valor, riesgo e inversión ante la dirección<span class="ph-state">Output: narrativa ejecutiva</span></li>
+<li><strong>3 · Priorización</strong>Casos de mayor valor y menor riesgo relativo<span class="ph-state">Output: backlog priorizado</span></li>
+<li><strong>4 · Homologación</strong>Criterios de uso, aprobación y control<span class="ph-state">Output: matriz de herramientas</span></li>
+<li><strong>5 · Pilotos gobernados</strong>Probar el modelo en casos reales<span class="ph-state">Output: pilotos validados</span></li>
+<li><strong>6 · Escalamiento</strong>Ajustar e institucionalizar<span class="ph-state">Output: roadmap a 3, 6 y 12 meses</span></li>
+</ol>
+<div class="table-scroll" role="region" aria-label="De dónde a dónde" tabindex="0" style="margin-top:1rem">
+<table class="matrix"><caption>El cambio que busca la propuesta</caption><thead><tr><th scope="col">De</th><th scope="col">A</th></tr></thead><tbody>
+<tr><td>Ideas dispersas</td><td>Portfolio priorizado</td></tr><tr><td>Pilotos aislados</td><td>Casos con responsable, métricas y roadmap</td></tr><tr><td>Herramientas informales</td><td>Herramientas homologadas</td></tr><tr><td>Controles tardíos</td><td>Evaluación de riesgo desde el inicio</td></tr><tr><td>Métricas de uso</td><td>Métricas de valor</td></tr><tr><td>Gobernanza como freno</td><td>Gobernanza como habilitador</td></tr>
+</tbody></table></div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> estructurar una oferta modular que el cliente puede contratar por etapas según su madurez. Reconstrucción de la aplicación a un cliente tipo, anonimizada. Los pilotos son una etapa propuesta.</figcaption>
+</figure>
+</section>
+
+<section id="resultados" markdown="1">
+## Resultados y estado
+
+<ul class="outcomes">
+<li>{% include status.html type="delivered" %}<p>Desk research, benchmark, comparación de marcos, modelo de madurez, propuesta de modelo operativo y roadmap incremental de acompañamiento.</p></li>
+<li>{% include status.html type="recommendation" %}<p>Posicionar al laboratorio en el diseño de modelos de adopción gobernada de IA, adaptados a la madurez y la realidad operativa de cada cliente.</p></li>
+<li>{% include status.html type="pending" %}<p>No se acreditó la implementación, certificación, adopción ni venta de la propuesta.</p></li>
+</ul>
+</section>
+
+<section id="reflexion" markdown="1">
+## Limitaciones y reflexión
+
+El benchmark se apoyó en información pública de organizaciones grandes de América del Norte. En Argentina no se pueden imitar esos modelos por diferencias regulatorias, culturales y operativas, pero sí orientarse por los mismos principios. Por eso la propuesta empieza por un diagnóstico y no por una estructura.
+
+Este caso muestra cómo un hallazgo exploratorio de un workshop puede convertirse en una línea de investigación y en una propuesta de servicio, con cada paso documentado.
+</section>

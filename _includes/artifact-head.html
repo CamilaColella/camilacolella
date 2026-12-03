@@ -1,0 +1,13 @@
+{%- comment -%}
+  Encabezado estándar de artefacto.
+  Parámetros: id, kind (reconstruction|illustrative|concept|synthetic|anonymized), title, question.
+  Se coloca como primer hijo de figure.artifact, seguido de .artifact__body y figcaption.artifact__cap.
+{%- endcomment -%}
+{%- assign tt = site.data.i18n[page.lang] -%}
+<header class="artifact__head">
+  <p class="artifact__kind">{% include icon.html name=include.kind %}<span>{{ tt.kind[include.kind] }}</span></p>
+  <h3 class="artifact__title" id="{{ include.id }}-t">{{ include.title }}</h3>
+  {%- if include.question %}
+  <p class="artifact__q"><span>{{ tt.artifact.question }}:</span> {{ include.question }}</p>
+  {%- endif %}
+</header>

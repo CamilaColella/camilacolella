@@ -1,0 +1,21 @@
+# Fuentes internas: nunca se versionan en el repositorio público.
+private-research/*
+!private-research/README.md
+
+# Build y dependencias locales
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+node_modules/
+vendor/
+Gemfile.lock
+
+# Resultados de pruebas regenerables
+tests/output/
+test-results/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp

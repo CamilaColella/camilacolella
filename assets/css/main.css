@@ -1,0 +1,9 @@
+---
+# Hoja de estilos única generada a partir de módulos en _includes/css/
+---
+{% include css/tokens.css %}
+{% include css/base.css %}
+{% include css/layout.css %}
+{% include css/components.css %}
+{% include css/artifacts.css %}
+{% include css/print.css %}

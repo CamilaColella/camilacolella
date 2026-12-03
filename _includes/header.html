@@ -1,0 +1,30 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.lang == "en" -%}
+  {%- assign p_home = "/en/" -%}{%- assign p_cases = "/en/cases/" -%}{%- assign p_approach = "/en/how-i-work/" -%}{%- assign p_career = "/en/experience/" -%}
+  {%- assign fallback_alt = "/" -%}
+{%- else -%}
+  {%- assign p_home = "/" -%}{%- assign p_cases = "/casos/" -%}{%- assign p_approach = "/como-trabajo/" -%}{%- assign p_career = "/trayectoria/" -%}
+  {%- assign fallback_alt = "/en/" -%}
+{%- endif -%}
+<a class="skip-link" href="#main">{{ t.skip }}</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="{{ p_home }}"{% if page.url == p_home %} aria-current="page"{% endif %}>
+      <span class="brand__name">Camila Colella</span>
+      <span class="brand__role">{{ t.role_line }}</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="2"/></svg>
+      <span>{{ t.menu }}</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="{{ t.nav_label }}">
+      <ul>
+        <li><a href="{{ p_cases }}"{% if page.url == p_cases %} aria-current="page"{% elsif page.collection == "cases" %} data-section="true"{% endif %}>{{ t.nav.cases }}</a></li>
+        <li><a href="{{ p_approach }}"{% if page.url == p_approach %} aria-current="page"{% endif %}>{{ t.nav.approach }}</a></li>
+        <li><a href="{{ p_career }}"{% if page.url == p_career %} aria-current="page"{% endif %}>{{ t.nav.career }}</a></li>
+        <li><a href="{{ p_home }}#contacto">{{ t.nav.contact }}</a></li>
+        <li><a class="lang-switch" href="{{ alt_url | default: fallback_alt }}" hreflang="{% if page.lang == 'es' %}en{% else %}es{% endif %}" lang="{% if page.lang == 'es' %}en{% else %}es{% endif %}"><span aria-hidden="true">{{ t.switch_short }}</span><span class="visually-hidden">{{ t.switch_label }}</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

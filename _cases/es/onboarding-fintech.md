@@ -1,0 +1,202 @@
+---
+lang: es
+ref: onboarding-fintech
+order: 2
+featured: true
+featured_order: 3
+permalink: /casos/onboarding-fintech/
+short_title: Onboarding y activación en una fintech
+title: "Dónde y por qué se interrumpe el alta: investigar un onboarding financiero"
+description: Caso de UX Research y Product Analytics en una fintech. Triangulé funnel, entrevistas y tests de usabilidad para explicar abandonos en la validación de identidad y definir hipótesis y métricas de seguimiento.
+dek: Los datos del funnel mostraban en qué pasos se interrumpía el alta, pero no por qué. Combiné análisis de funnel, entrevistas con personas que completaron y abandonaron el proceso y tests moderados para explicar esas interrupciones y convertirlas en hipótesis de diseño medibles.
+card: Triangulé funnel, entrevistas y tests think-aloud para explicar abandonos en la validación de identidad. Las recomendaciones se vincularon a métricas y tableros de seguimiento.
+why: integra investigación cualitativa, análisis de funnel y criterios de diseño de interfaz en un flujo crítico y regulado.
+capabilities: [product-research, product-design]
+context: Fintech · alta y activación de nuevos usuarios
+role: UX Researcher · diseñé y lideré la investigación generativa y evaluativa
+status_type: pending
+status_label: Métrica de retención en verificación
+summary:
+  problem: El funnel de alta mostraba interrupciones en pasos clave, sobre todo en la validación de identidad, sin una explicación de sus causas.
+  decision: Qué cambios priorizar en el onboarding y cómo medir si funcionaban.
+  contribution: Diseñé y lideré la investigación, crucé datos cuantitativos y cualitativos, formulé hipótesis de mejora y definí métricas y tableros de seguimiento.
+  method: Análisis de funnel para localizar, entrevistas para comprender y tests moderados con think-aloud para observar. Ningún método por sí solo explicaba el abandono.
+  outcome: El equipo priorizó mejoras de claridad, confianza, recuperación de errores y progreso, con un marco de medición en Tableau y Looker Studio. El resultado de retención se publicará cuando esté verificado.
+toc:
+  - { id: contexto, label: Contexto y problema }
+  - { id: decision, label: La decisión en juego }
+  - { id: rol, label: Mi rol y alcance }
+  - { id: metodo, label: Diseño metodológico }
+  - { id: triangulacion, label: Triangulación }
+  - { id: hallazgos, label: Hallazgos }
+  - { id: diseno, label: De hallazgos a diseño }
+  - { id: medicion, label: Hipótesis y medición }
+  - { id: resultados, label: Resultados y estado }
+  - { id: reflexion, label: Limitaciones y reflexión }
+related: [back-office-validacion, research-ops, app-productores]
+og_image: /assets/og/es/onboarding-fintech.png
+---
+<section id="contexto" markdown="1">
+## Contexto y problema
+
+En una fintech, el alta es el primer producto que usa una persona: si no se completa, no hay cuenta, ni activación, ni relación. Además, el proceso incluye una **validación de identidad** con requisitos regulatorios que no se pueden simplificar a voluntad.
+
+El equipo de producto tenía métricas del funnel y sabía en qué pasos se perdían usuarios. Lo que faltaba era una explicación de esas interrupciones que permitiera decidir qué cambiar sin eliminar controles obligatorios.
+</section>
+
+<section id="decision" markdown="1">
+## La decisión en juego
+
+<p class="pull">¿Qué fricciones del alta dependen del diseño y cuáles del control regulatorio, y cuáles conviene atacar primero?</p>
+
+La incertidumbre no era solo dónde mejorar, sino **qué se podía cambiar**. Mostrar un paso como "difícil" no alcanzaba: había que distinguir entre un requisito, una mala explicación del requisito y un error de interfaz.
+</section>
+
+<section id="rol" markdown="1">
+## Mi rol y alcance
+
+<div class="role-split">
+<div><h3>Mi parte</h3><ul><li>Diseñé y lideré la investigación generativa y evaluativa.</li><li>Crucé el análisis del funnel con hallazgos cualitativos.</li><li>Formulé hipótesis de mejora y criterios para copy, feedback y estados del flujo.</li><li>Definí métricas de éxito y armé tableros de seguimiento en Tableau y Looker Studio.</li><li>Presenté los hallazgos a stakeholders y facilité la definición de hipótesis y métricas.</li></ul></div>
+<div><h3>Con quiénes</h3><ul><li>Producto priorizó los cambios.</li><li>Diseño e ingeniería implementaron las mejoras. Los wireframes de esta página son ilustraciones, no las pantallas finales.</li></ul></div>
+</div>
+</section>
+
+<section id="metodo" markdown="1">
+## Diseño metodológico
+
+Cada método respondía una parte distinta del problema. El orden importaba: primero localizar en los datos, después comprender con las personas y finalmente observar el comportamiento en el flujo.
+
+<figure class="artifact" aria-labelledby="o1-t">
+{% include artifact-head.html id="o1" kind="reconstruction" title="Plan de investigación: segmentos, métodos y preguntas" question="¿A quién había que escuchar y con qué método para explicar el abandono?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Plan de investigación" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Segmento o fuente</th><th scope="col">Método</th><th scope="col">Qué buscábamos entender</th><th scope="col">Por qué ese método</th></tr></thead>
+<tbody>
+<tr><th scope="row">Datos del funnel</th><td data-label="Método">Análisis de funnel por etapa</td><td data-label="Qué buscábamos">Dónde se concentraban las interrupciones.</td><td data-label="Por qué">Localiza el problema con datos de toda la población.</td></tr>
+<tr><th scope="row">Personas que completaron el alta</th><td data-label="Método">Entrevistas semiestructuradas</td><td data-label="Qué buscábamos">Qué dudas superaron y cómo las resolvieron.</td><td data-label="Por qué">Muestran estrategias de resolución, no solo dolores.</td></tr>
+<tr><th scope="row">Personas que abandonaron</th><td data-label="Método">Entrevistas semiestructuradas</td><td data-label="Qué buscábamos">Qué ocurrió en el momento de la interrupción.</td><td data-label="Por qué">Explican causas que el funnel no registra.</td></tr>
+<tr><th scope="row">Flujo completo</th><td data-label="Método">Tests moderados con think-aloud</td><td data-label="Qué buscábamos">Cómo se interpretaba cada pantalla y cada error.</td><td data-label="Por qué">Permite observar comprensión en el momento, no reconstruirla después.</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> comparar a quienes completaron con quienes abandonaron, y no solo describir los problemas de un grupo. Reconstrucción del plan; no se publican cantidades de participantes ni tasas del funnel.</figcaption>
+</figure>
+</section>
+
+<section id="triangulacion" markdown="1">
+## Triangulación
+
+El valor del estudio estuvo en **cruzar las fuentes**. Una señal del funnel se convertía en hallazgo cuando las entrevistas y los tests la explicaban de forma consistente.
+
+<figure class="artifact" aria-labelledby="o2-t">
+{% include artifact-head.html id="o2" kind="reconstruction" title="Matriz de triangulación: del dato a la hipótesis" question="¿Qué explicación sostenían a la vez los datos, las entrevistas y la observación?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Matriz de triangulación" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Etapa del alta</th><th scope="col">Señal del funnel</th><th scope="col">Entrevistas</th><th scope="col">Tests think-aloud</th><th scope="col">Hipótesis</th></tr></thead>
+<tbody>
+<tr><th scope="row">Validación de identidad</th><td data-label="Funnel">Interrupciones concentradas</td><td data-label="Entrevistas">No se entendía para qué se pedían ciertos datos ni qué pasaría con ellos</td><td data-label="Tests">Dudas antes de enviar documentación</td><td data-label="Hipótesis">Explicar el propósito y el uso de los datos aumenta la confianza para continuar</td></tr>
+<tr><th scope="row">Errores de carga</th><td data-label="Funnel">Reintentos y salidas</td><td data-label="Entrevistas">Mensajes que no decían cómo resolver el problema</td><td data-label="Tests">Repeticiones del mismo error</td><td data-label="Hipótesis">Errores accionables reducen los ciclos de frustración</td></tr>
+<tr><th scope="row">Recorrido completo</th><td data-label="Funnel">Abandono en pasos intermedios</td><td data-label="Entrevistas">Sensación de que el proceso no terminaba</td><td data-label="Tests">Preguntas sobre cuánto faltaba</td><td data-label="Hipótesis">Mostrar progreso y pendientes reduce el esfuerzo percibido</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> priorizar fricciones con evidencia convergente y descartar explicaciones que aparecían en una sola fuente. Los textos sintetizan patrones; no son citas de participantes.</figcaption>
+</figure>
+</section>
+
+<section id="hallazgos" markdown="1">
+## Hallazgos
+
+1. **La validación de identidad generaba desconfianza.** El problema no era solo la tarea, sino no saber para qué se pedían los datos ni qué pasaría con ellos.
+2. **Los errores no eran accionables.** Los mensajes informaban que algo había fallado, pero no cómo corregirlo, y eso producía reintentos y abandonos.
+3. **El progreso era invisible.** Sin una indicación de pasos y pendientes, el alta se percibía más larga de lo que era.
+
+Los tres hallazgos tienen algo en común: eran problemas de **comprensión y confianza** en un proceso con controles obligatorios. La respuesta no era quitar pasos, sino explicar mejor los que no se podían quitar.
+</section>
+
+<section id="diseno" markdown="1">
+## De hallazgos a diseño
+
+Traduje los hallazgos en criterios de diseño para copy, feedback y estados del flujo. La secuencia compara el patrón observado con la dirección de diseño propuesta.
+
+<figure class="artifact" aria-labelledby="o3-t">
+{% include artifact-head.html id="o3" kind="illustrative" title="Recorrido del alta: patrón observado y dirección de diseño" question="¿Cómo se traduce cada hallazgo en una decisión de interfaz?" %}
+<div class="artifact__body">
+<div class="seq" data-seq data-label="Recorrido del alta">
+<ol class="seq__steps">
+<li class="seq__step" data-title="Pedido de identidad">
+<h4 class="seq__title"><span class="n">1</span> Pedido de identidad</h4>
+<p class="seq__text">Criterio: explicar por qué se pide el dato antes de pedirlo.</p>
+<div class="wf-row">
+<div class="wf" aria-label="Antes: patrón observado"><div class="wf__bar"><span>Antes · patrón observado</span><span>Paso 2</span></div><h5>Subí una foto de tu documento</h5><div class="wf__block">Frente y dorso</div><div class="wf__btn">Continuar</div></div>
+<div class="wf" aria-label="Después: dirección de diseño"><div class="wf__bar"><span>Después · hipótesis</span><span>Paso 2 de 4</span></div><div class="wf__progress"><span class="on"></span><span class="on"></span><span></span><span></span></div><h5>Validá tu identidad</h5><p>Lo pide la regulación para proteger tu cuenta. Usamos los datos solo para verificar que seas vos.</p><div class="wf__block">Frente y dorso del documento</div><p class="wf__note">Propósito y uso de datos explícitos</p><div class="wf__btn">Continuar</div></div>
+</div>
+</li>
+<li class="seq__step" data-title="Error de carga">
+<h4 class="seq__title"><span class="n">2</span> Error de carga</h4>
+<p class="seq__text">Criterio: todo error dice qué pasó, cómo resolverlo y ofrece una acción.</p>
+<div class="wf-row">
+<div class="wf" aria-label="Antes: patrón observado"><div class="wf__bar"><span>Antes · patrón observado</span><span>Paso 2</span></div><div class="wf__alert">Ocurrió un error. Intentá nuevamente.</div><div class="wf__btn">Reintentar</div></div>
+<div class="wf" aria-label="Después: dirección de diseño"><div class="wf__bar"><span>Después · hipótesis</span><span>Paso 2 de 4</span></div><div class="wf__alert"><strong>No pudimos leer la foto.</strong> Suele pasar con reflejos o poca luz.</div><ul><li>Apoyá el documento sobre una superficie oscura</li><li>Evitá el flash</li></ul><p class="wf__note">Causa + solución + acción</p><div class="wf__btn">Tomar otra foto</div></div>
+</div>
+</li>
+<li class="seq__step" data-title="Revisión en curso">
+<h4 class="seq__title"><span class="n">3</span> Revisión en curso</h4>
+<p class="seq__text">Criterio: mostrar el estado y lo que falta, también cuando el proceso no depende de la persona.</p>
+<div class="wf-row">
+<div class="wf" aria-label="Antes: patrón observado"><div class="wf__bar"><span>Antes · patrón observado</span><span></span></div><h5>Estamos procesando tu solicitud</h5><p>Te avisaremos.</p></div>
+<div class="wf" aria-label="Después: dirección de diseño"><div class="wf__bar"><span>Después · hipótesis</span><span>Paso 3 de 4</span></div><div class="wf__progress"><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div><h5>Estamos verificando tus datos</h5><div class="wf__ok">Documento recibido</div><div class="wf__block">Siguiente: confirmación de identidad</div><p class="wf__note">Estado, pendiente y siguiente paso</p><div class="wf__btn wf__btn--2">Ver estado</div></div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada hallazgo tuviera una traducción concreta y testeable en la interfaz. Wireframes ilustrativos construidos para este portfolio: no reproducen pantallas del producto ni prueban la autoría de la interfaz final.</figcaption>
+</figure>
+</section>
+
+<section id="medicion" markdown="1">
+## Hipótesis y medición
+
+Para que las mejoras pudieran evaluarse, cada hipótesis se vinculó con una métrica principal y una métrica de control. Los tableros permitían seguir el funnel después de cada cambio.
+
+<figure class="artifact" aria-labelledby="o4-t">
+{% include artifact-head.html id="o4" kind="reconstruction" title="Matriz de hipótesis y métricas" question="¿Cómo sabríamos si cada cambio funcionó, sin mirar una sola métrica?" %}
+<div class="artifact__body">
+<div class="table-scroll" role="region" aria-label="Matriz de hipótesis y métricas" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Hipótesis</th><th scope="col">Cambio</th><th scope="col">Métrica principal</th><th scope="col">Métrica de control</th></tr></thead>
+<tbody>
+<tr><th scope="row">Explicar el propósito de los datos aumenta la continuidad</th><td data-label="Cambio">Copy de propósito y uso de datos</td><td data-label="Principal">Avance desde la validación de identidad</td><td data-label="Control">Contactos a soporte durante el alta</td></tr>
+<tr><th scope="row">Errores accionables reducen reintentos</th><td data-label="Cambio">Mensajes con causa, solución y acción</td><td data-label="Principal">Continuación después de un error</td><td data-label="Control">Reintentos por sesión</td></tr>
+<tr><th scope="row">Mostrar progreso reduce el abandono intermedio</th><td data-label="Cambio">Indicador de pasos y pendientes</td><td data-label="Principal">Finalización del alta (completadas / iniciadas)</td><td data-label="Control">Tiempo total del alta</td></tr>
+<tr><th scope="row">Un alta comprendida mejora la activación</th><td data-label="Cambio">Conjunto de mejoras</td><td data-label="Principal">Activación (primer uso definido por el equipo)</td><td data-label="Control">Retención por cohorte</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> evaluar cada mejora con un criterio acordado antes de implementarla. Estructura reconstruida; las métricas exactas, ventanas y valores del producto no se publican.</figcaption>
+</figure>
+</section>
+
+<section id="resultados" markdown="1">
+## Resultados y estado
+
+<ul class="outcomes">
+<li>{% include status.html type="decision" %}<p>El equipo priorizó mejoras de claridad, confianza, recuperación de errores y visibilidad del progreso en el alta.</p></li>
+<li>{% include status.html type="delivered" %}<p>Hallazgos triangulados, hipótesis de mejora, criterios de copy y estados, métricas de éxito y tableros de seguimiento en Tableau y Looker Studio.</p></li>
+<li>{% include status.html type="pending" %}<p>Hay un resultado de retención reportado tras las mejoras. Se publicará cuando estén verificadas su definición, cohorte, período, fuente y la parte atribuible a esta investigación.</p></li>
+</ul>
+</section>
+
+<section id="reflexion" markdown="1">
+## Limitaciones y reflexión
+
+Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total. Por eso el estudio terminó en hipótesis medibles y no en una lista de problemas.
+
+En un proceso regulado, el diseño no siempre puede quitar pasos. Puede, en cambio, **hacer comprensible el control**: explicar por qué existe, qué hacer cuando algo falla y cuánto falta. Ese cambio de foco fue la contribución más importante del estudio.
+</section>

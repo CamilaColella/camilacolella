@@ -1,0 +1,127 @@
+# Trayectoria. Fuentes: CV (2026) y perfil de LinkedIn (Profile.pdf).
+# Regla: "title" es el cargo formal; "scope" describe responsabilidades; "gained" las capacidades desarrolladas.
+# Fechas en conflicto entre fuentes se registran en docs/inventario-contenido.md.
+roles:
+  - org: Natural Tech House
+    org_note: { es: "Consultora tecnológica · Lab de Cocreación", en: "Technology consultancy · Co-creation Lab" }
+    period: { es: "2025 – actualidad", en: "2025 – present" }
+    title: { es: "UX Researcher Sr · Discovery & Experience Strategy", en: "Senior UX Researcher · Discovery & Experience Strategy" }
+    scope:
+      es:
+        - Diseño y lidero procesos de discovery e investigación estratégica para clientes de distintas industrias, desde la entrevista con perfiles ejecutivos hasta la definición de oportunidades.
+        - Diseño y facilito workshops de cocreación, alineación y priorización con equipos interdisciplinarios.
+        - Participo en preventa con propuestas metodológicas y escribí la oferta de servicios del Lab.
+        - Diseño sistemas de escucha y medición de experiencia de cliente y frameworks reutilizables para el Lab.
+        - Integro IA, skills y automatizaciones en investigación, análisis y gestión del conocimiento.
+      en:
+        - I design and lead discovery and strategic research for clients across industries, from interviews with executives to defining opportunities.
+        - I design and facilitate co-creation, alignment and prioritization workshops with cross-functional teams.
+        - I contribute to pre-sales with methodological proposals and wrote the Lab's service offering.
+        - I design customer listening and experience measurement systems, and reusable frameworks for the Lab.
+        - I integrate AI, skills and automations into research, analysis and knowledge management.
+    sub:
+      - period: { es: "2025", en: "2025" }
+        label: { es: "Asignación a un banco: discovery con células de producto en un entorno regulado", en: "Assignment at a bank: discovery with product squads in a regulated environment" }
+    gained: { es: "Consultoría, facilitación estratégica, Service Design, diseño de oferta", en: "Consulting, strategic facilitation, service design, offering design" }
+    cases: [sistema-escucha-b2b, workshop-ejecutivo-ia, gobernanza-ia, rediseno-workshop-tecnico, laboratorio-cocreacion, demanda-roles, portfolio-comercial, discovery-banca]
+  - org: Provincia ART
+    org_note: { es: "Seguros", en: "Insurance" }
+    period: { es: "sep 2024 – 2025", en: "Sep 2024 – 2025" }
+    title: { es: "UX Researcher Ssr", en: "UX Researcher (mid-level)" }
+    scope:
+      es:
+        - Integré Research a la planificación de equipos Scrum para reducir pedidos ad hoc y dar continuidad a la investigación.
+        - Combiné tests de usabilidad, entrevistas, encuestas y experimentos A/B con analítica de comportamiento (Microsoft Clarity, Qlik Sense).
+        - Contrasté percepción declarada y comportamiento observado para orientar decisiones de producto, incluida la evaluación de una app para productores.
+      en:
+        - I brought research into Scrum teams' planning to reduce ad hoc requests and give research continuity.
+        - I combined usability tests, interviews, surveys and A/B experiments with behavioral analytics (Microsoft Clarity, Qlik Sense).
+        - I contrasted stated perception with observed behavior to inform product decisions, including the evaluation of an app for insurance brokers.
+    gained: { es: "Analítica de comportamiento, experimentación, research integrado a Scrum", en: "Behavioral analytics, experimentation, research embedded in Scrum" }
+    cases: [app-productores, research-ops]
+  - org: Prex
+    org_note: { es: "Fintech · Argentina y Perú", en: "Fintech · Argentina and Peru" }
+    period: { es: "jul 2023 – sep 2024", en: "Jul 2023 – Sep 2024" }
+    title: { es: "UX Researcher Ssr", en: "UX Researcher (mid-level)" }
+    scope:
+      es:
+        - Diseñé y lideré investigación generativa y evaluativa del onboarding.
+        - Definí métricas de éxito y tableros de seguimiento (Tableau, Looker Studio) para funnels y mejoras.
+        - Desarrollé y documenté el manual de UX Research del equipo de Experiencia.
+        - Facilité workshops para definir hipótesis, métricas y tableros de validación.
+      en:
+        - I designed and led generative and evaluative research on onboarding.
+        - I defined success metrics and tracking dashboards (Tableau, Looker Studio) for funnels and improvements.
+        - I developed and documented the Experience team's UX Research handbook.
+        - I facilitated workshops to define hypotheses, metrics and validation dashboards.
+    gained: { es: "Product analytics, Research Ops, investigación de onboarding regulado", en: "Product analytics, Research Ops, regulated onboarding research" }
+    cases: [onboarding-fintech, research-ops]
+  - org: Coderhouse
+    org_note: { es: "Educación tecnológica", en: "Tech education" }
+    period: { es: "dic 2022 – dic 2023", en: "Dec 2022 – Dec 2023" }
+    title: { es: "Tutora de UX Research", en: "UX Research Tutor" }
+    scope:
+      es: [Acompañé y evalué proyectos de estudiantes de UX Research.]
+      en: [I supported and assessed UX Research students' projects.]
+    gained: { es: "Transferencia metodológica", en: "Teaching research methods" }
+    cases: []
+  - org: clicOH
+    org_note: { es: "Logística last-mile", en: "Last-mile logistics" }
+    period: { es: "nov 2022 – may 2023", en: "Nov 2022 – May 2023" }
+    title: { es: "UX Researcher Jr", en: "Junior UX Researcher" }
+    scope:
+      es:
+        - Observación contextual y pruebas de guerrilla con distintos perfiles de usuario.
+        - Entrevistas para construir user personas y jobs to be done de distintos productos.
+        - Workshops con Producto y Diseño para cocrear y validar perfiles.
+      en:
+        - Contextual observation and guerrilla testing with different user profiles.
+        - Interviews to build user personas and jobs to be done for several products.
+        - Workshops with Product and Design to co-create and validate profiles.
+    gained: { es: "Investigación en campo, JTBD, primeras facilitaciones", en: "Field research, JTBD, first facilitation work" }
+    cases: []
+  - org: Pency
+    org_note: { es: "Startup de comercio digital", en: "Digital commerce startup" }
+    period: { es: "abr – sep 2022", en: "Apr – Sep 2022" }
+    title: { es: "Junior UX Researcher", en: "Junior UX Researcher" }
+    scope:
+      es: [Entrevistas, análisis heurísticos y encuestas integrados en entregables semanales.]
+      en: [Interviews, heuristic reviews and surveys delivered in weekly cycles.]
+    gained: { es: "Ritmo de entrega en producto", en: "Product delivery cadence" }
+    cases: []
+  - org: Tap
+    org_note: { es: "Fintech", en: "Fintech" }
+    period: { es: "feb – abr 2022", en: "Feb – Apr 2022" }
+    title: { es: "Onboarding Analyst", en: "Onboarding Analyst" }
+    scope:
+      es:
+        - Desarrollo y diseño del back office para validadores, junto a IT y Producto.
+        - Diseño y planificación de flujos y procesos de validación manual de usuarios.
+      en:
+        - Development and design of the back office for validators, with IT and Product.
+        - Design and planning of manual user validation flows and processes.
+    gained: { es: "Diseño de procesos y herramientas internas", en: "Process and internal tool design" }
+    cases: [back-office-validacion]
+antecedents:
+  es: "Antes de 2022 trabajé como agente de onboarding en una fintech (Ualá, 2021–2022): validación de usuarios, pedidos de información complementaria y soporte. Esa experiencia operativa es la base de mi trabajo posterior en onboarding y back office."
+  en: "Before 2022 I worked as an onboarding agent at a fintech (Ualá, 2021–2022): user validation, requests for additional information and support. That operational experience grounds my later work on onboarding and back-office tools."
+education:
+  - name: { es: "Licenciatura en Psicología (en curso)", en: "BA in Psychology (in progress)" }
+    org: Universidad del Salvador
+    period: "2025 –"
+  - name: { es: "Diplomatura en UX Research", en: "UX Research diploma" }
+    org: Universidad de Belgrano
+    period: "2024"
+  - name: { es: "Diseño UX/UI", en: "UX/UI Design" }
+    org: Digital House
+    period: "2022"
+  - name: { es: "Medicina", en: "Medicine" }
+    org: Universidad Nacional de La Matanza
+    period: "2017 – 2021"
+certifications:
+  - { name: "Enterprise Design Thinking", org: IBM }
+  - { name: "Design Thinking", org: Interaction Design Foundation }
+  - { name: "Product Design", org: Sol Mesz }
+languages:
+  es: "Español nativo · Inglés profesional (C1) · Italiano básico"
+  en: "Spanish (native) · English (professional, C1) · Italian (elementary)"
