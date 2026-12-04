@@ -67,7 +67,7 @@ Sample sizes and specific internal results are not published for confidentiality
 <section id="capabilities" markdown="1">
 ## First decision: research capabilities as well as titles
 
-During the initial exploration, I noticed that job titles did not always reveal the type of work being requested. Research responsibilities could appear in Product Design, Customer Experience or Product roles, and the same title could cover substantially different functions.
+The initial exploration showed that job titles did not always reveal the type of work being requested. Research responsibilities could appear in Product Design, Customer Experience or Product roles, and the same title could cover substantially different functions.
 
 So I reframed the analysis to distinguish between the declared professional family and the responsibilities identified in the job descriptions.
 

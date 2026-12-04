@@ -67,7 +67,7 @@ Los volúmenes de la muestra y los resultados internos específicos no se public
 <section id="capacidades" markdown="1">
 ## Primera decisión: investigar capacidades, además de títulos
 
-Durante la exploración inicial, observé que las denominaciones de los puestos no siempre permitían comprender el tipo de trabajo solicitado. Las responsabilidades vinculadas con investigación podían aparecer en posiciones de Product Design, Customer Experience o Producto, y un mismo título podía reunir funciones sustantivamente diferentes.
+La exploración inicial mostró que las denominaciones de los puestos no siempre permitían comprender el tipo de trabajo solicitado. Las responsabilidades vinculadas con investigación podían aparecer en posiciones de Product Design, Customer Experience o Producto, y un mismo título podía reunir funciones sustantivamente diferentes.
 
 Por eso reformulé el análisis para distinguir entre la familia profesional declarada y las responsabilidades identificadas en las descripciones de los puestos.
 

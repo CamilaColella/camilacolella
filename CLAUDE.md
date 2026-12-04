@@ -8,7 +8,8 @@ Portfolio profesional de una UX Researcher. Jekyll 3.10 (gema `github-pages`), s
 2. **Confidencialidad:** los clientes se anonimizan (“consultora tecnológica B2B”, “entidad financiera”, etc.). Los empleadores pueden nombrarse solo en Trayectoria (página, bloque de la home y CV), sin vincularlos nunca con casos. Nunca combinar datos que identifiquen a una organización. La lista de clientes a anonimizar vive fuera del repo.
 3. **Cifras internas:** no se publican sin autorización explícita. El resultado de retención del onboarding queda en “Qué queda por validar” hasta verificar definición, cohorte, período, fuente y atribución. Estados de evidencia: `measured`, `decision`, `delivered`, `research`.
 4. **Documentos originales:** nunca se versionan. Van en `private-research/` (ignorado por git).
-5. **Artefactos:** cada uno declara su tipo (`reconstruction`, `illustrative`, `concept`, `synthetic`, `anonymized`) y cierra con “Qué permitió”.
+5. **Artefactos:** cada uno declara su tipo (`reconstruction`, `illustrative`, `concept`, `synthetic`, `anonymized`) como metadato y aclara su procedencia en el pie, que cierra con “Qué permitió”. No se muestra la etiqueta de tipo ni la “Pregunta que responde” en el encabezado.
+8. **Redacción de hallazgos:** los hallazgos y logros son resultado de la investigación y del trabajo en equipo (“la investigación mostró”), no de Camila en primera persona.
 6. **Producción:** no se modifica ni publica `main` sin autorización de Camila. Se trabaja en ramas y PR.
 7. **Idioma:** español rioplatense con voseo; la versión en inglés es una traducción fiel, no un resumen.
 

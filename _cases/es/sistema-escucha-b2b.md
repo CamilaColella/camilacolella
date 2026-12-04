@@ -7,8 +7,8 @@ featured_order: 1
 permalink: /casos/sistema-escucha-b2b/
 short_title: "Sistema de escucha y feedback B2B"
 title: "De medir la satisfacción a diseñar un sistema de escucha B2B"
-description: Caso de CX y Service Design en una consultora B2B. Reencuadré un pedido de CSAT como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, taxonomía, reglas de derivación, automatizaciones y un piloto por validar.
-dek: "Una consultora tecnológica necesitaba conocer la satisfacción de sus clientes y disponer de información para mejorar la calidad de sus servicios. El pedido inicial era una encuesta CSAT. Antes de definir preguntas, escalas o herramientas, investigué cómo se construía la experiencia de los clientes, qué información estaba disponible y cómo circulaba dentro de la organización."
+description: Caso de CX y Service Design en una consultora B2B. Un pedido de CSAT se reencuadró como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, criterios de clasificación, reglas de derivación, automatizaciones y un piloto por validar.
+dek: "Una consultora tecnológica necesitaba conocer la satisfacción de sus clientes para mejorar la calidad de sus servicios, y el pedido inicial fue una encuesta CSAT. Antes de definir preguntas, escalas o herramientas, la investigación se enfocó en cómo se construía la experiencia de los clientes, qué información estaba disponible y cómo circulaba dentro de la organización."
 card: "Diseño de un sistema de escucha de clientes que surgió de la reformulación de un pedido de medición de satisfacción. El proyecto integra investigación organizacional, service blueprinting, cocreación y diseño de procesos para convertir el feedback en información trazable y oportunidades de mejora."
 why: es el caso más completo de Service Design y CX, y muestra cómo paso de un diagnóstico a un modelo operativo con responsables.
 capabilities: [service-cx, research, facilitation, discovery]
@@ -26,7 +26,7 @@ status_label: "Sistema y MVP diseñados · próxima etapa: simulacro y piloto"
 summary:
   problem: La información sobre la satisfacción de los clientes existía, pero llegaba por conversaciones informales, en momentos distintos, sin criterio común ni responsable de cierre.
   decision: Si alcanzaba con una encuesta de CSAT o había que diseñar un circuito completo de escucha y gestión, y cómo implementarlo sin sobrecargar a los equipos.
-  contribution: Investigué el circuito actual con líderes y referentes operativos, facilité workshops, diseñé la arquitectura de escucha, instrumentos, taxonomía, reglas de derivación, automatizaciones y el plan de MVP, simulacro y piloto.
+  contribution: Investigué el circuito actual con líderes y referentes operativos, facilité workshops, diseñé la arquitectura de escucha, instrumentos, criterios de clasificación, reglas de derivación, automatizaciones y el plan de MVP, simulacro y piloto.
   method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables.
   outcome: "Sistema de escucha diseñado y MVP definido a partir del reencuadre del pedido inicial. Próxima etapa: validación mediante simulacro y piloto."
 toc:
@@ -40,7 +40,7 @@ toc:
   - { id: blueprint, label: "Blueprint AS-IS y TO-BE" }
   - { id: arquitectura, label: "Del hallazgo al diseño" }
   - { id: instrumentos, label: "Instrumentos" }
-  - { id: gestion, label: "Taxonomía y derivación" }
+  - { id: gestion, label: "Clasificación y derivación" }
   - { id: automatizacion, label: "Automatización y tableros" }
   - { id: implementacion, label: "MVP y modelo escalado" }
   - { id: resultados, label: "Resultados y estado" }
@@ -53,7 +53,7 @@ og_image: /assets/og/es/sistema-escucha-b2b.png
 
 Una consultora tecnológica necesitaba implementar un mecanismo para conocer la satisfacción de sus clientes y disponer de información que permitiera mejorar la calidad de sus servicios.
 
-La iniciativa comenzó con un pedido concreto: **desarrollar una encuesta CSAT**. Antes de definir preguntas, escalas o herramientas de medición, era necesario comprender cómo se construía la experiencia de los clientes, qué información estaba disponible y cómo circulaba dentro de la organización.
+La iniciativa comenzó con un pedido puntual: **desarrollar una encuesta CSAT**. Antes de definir preguntas, escalas o herramientas de medición, era necesario comprender cómo se construía la experiencia de los clientes, qué información estaba disponible y cómo circulaba dentro de la organización.
 
 En un modelo de servicios B2B, la satisfacción depende de algo más que un producto o una interacción puntual. Se construye a lo largo de relaciones que involucran diferentes modalidades de servicio, interlocutores, equipos y momentos de contacto.
 
@@ -68,7 +68,7 @@ La pregunta inicial estaba orientada a la medición:
 
 <p class="pull">¿Cómo podemos conocer el nivel de satisfacción de nuestros clientes?</p>
 
-Durante el diagnóstico, la reformulé hacia una perspectiva más amplia:
+Durante el diagnóstico, la pregunta se reformuló hacia una perspectiva más amplia:
 
 <p class="pull">¿Cómo podemos construir un sistema que permita comprender, registrar y gestionar la experiencia de los clientes de manera consistente, accionable y sostenible?</p>
 
@@ -108,10 +108,10 @@ Durante el proyecto trabajé sobre dos dimensiones complementarias: comprender l
 <table class="matrix matrix--stack">
 <thead><tr><th scope="col">Objetivo</th><th scope="col">Preguntas</th><th scope="col">Fuente</th><th scope="col">Técnica</th></tr></thead>
 <tbody>
-<tr><th scope="row">Entender cómo circula hoy el feedback</th><td data-label="Preguntas">¿Cuándo y por qué canal llega? ¿Quién lo registra?</td><td data-label="Fuente">Líderes de cuenta y referentes operativos</td><td data-label="Técnica">Entrevistas semiestructuradas</td></tr>
+<tr><th scope="row">Entender cómo circula el feedback</th><td data-label="Preguntas">¿Cuándo y por qué canal llega? ¿Quién lo registra?</td><td data-label="Fuente">Líderes de cuenta y referentes operativos</td><td data-label="Técnica">Entrevistas semiestructuradas</td></tr>
 <tr><th scope="row">Identificar actores y responsabilidades</th><td data-label="Preguntas">¿Quién decide qué hacer con una señal? ¿Quién avisa al cliente?</td><td data-label="Fuente">Operaciones, Comercial, equipos de servicio</td><td data-label="Técnica">Entrevistas y mapa de actores</td></tr>
 <tr><th scope="row">Detectar momentos críticos de la relación</th><td data-label="Preguntas">¿En qué momentos cambia la percepción del servicio?</td><td data-label="Fuente">Líderes y referentes</td><td data-label="Técnica">Entrevistas y blueprint AS-IS</td></tr>
-<tr><th scope="row">Definir qué es una señal accionable</th><td data-label="Preguntas">¿Qué diferencia un problema, una necesidad nueva y un reconocimiento?</td><td data-label="Fuente">Workshop con stakeholders</td><td data-label="Técnica">Cocreación de taxonomía</td></tr>
+<tr><th scope="row">Definir qué es una señal accionable</th><td data-label="Preguntas">¿Qué diferencia un problema, una necesidad nueva y un reconocimiento?</td><td data-label="Fuente">Workshop con stakeholders</td><td data-label="Técnica">Cocreación de criterios de clasificación</td></tr>
 </tbody>
 </table>
 </div>
@@ -147,7 +147,7 @@ Durante el proyecto trabajé sobre dos dimensiones complementarias: comprender l
 </div>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> mostrar que el problema estaba en la gestión del feedback y justificar el reencuadre ante Operaciones. Datos sintéticos: las notas son ejemplos representativos redactados para el portfolio, no verbatims.</figcaption>
+<figcaption class="artifact__cap">Para el análisis construí con IA una herramienta en HTML que permitía filtrar cada insight de las entrevistas por cluster y por tipo de insight. <strong>Qué permitió:</strong> mostrar que el problema estaba en la gestión del feedback y justificar el reencuadre ante Operaciones. Datos sintéticos: las notas son ejemplos representativos redactados para el portfolio, no verbatims.</figcaption>
 </figure>
 </section>
 
@@ -204,7 +204,7 @@ El blueprint hizo visible lo que pasaba detrás de la relación con el cliente. 
 <tbody>
 <tr><th scope="row">Cliente</th><td data-label="Inicio">Comparte expectativas</td><td data-label="Seguimiento">Responde medición periódica</td><td data-label="Entregas">Responde escucha operativa</td><td data-label="Renovación">Recibe devolución de acciones<span class="gain">Close-the-loop</span></td></tr>
 <tr class="line-of-visibility"><th scope="row">Equipo (frontstage)</th><td data-label="Inicio">Registra expectativas<span class="gain">Línea de base</span></td><td data-label="Seguimiento">Conversa con datos comparables</td><td data-label="Entregas">Revisa respuesta con el cliente</td><td data-label="Renovación">Revisión con historial</td></tr>
-<tr><th scope="row">Backstage</th><td data-label="Inicio">Alta en registro común</td><td data-label="Seguimiento">Clasificación por taxonomía<span class="gain">Criterio común</span></td><td data-label="Entregas">Derivación por reglas<span class="gain">Responsable asignado</span></td><td data-label="Renovación">Salud de cartera</td></tr>
+<tr><th scope="row">Backstage</th><td data-label="Inicio">Alta en registro común</td><td data-label="Seguimiento">Clasificación con criterios comunes<span class="gain">Criterio común</span></td><td data-label="Entregas">Derivación por reglas<span class="gain">Responsable asignado</span></td><td data-label="Renovación">Salud de cartera</td></tr>
 <tr><th scope="row">Soporte (sistemas)</th><td data-label="Inicio">Disparo de invitación</td><td data-label="Seguimiento">Recordatorios</td><td data-label="Entregas">Tarea en gestor de proyectos</td><td data-label="Renovación">Registro en CRM</td></tr>
 </tbody>
 </table>
@@ -221,7 +221,7 @@ El blueprint hizo visible lo que pasaba detrás de la relación con el cliente. 
 <section id="arquitectura" markdown="1">
 ## De los hallazgos al diseño del servicio
 
-A partir del diagnóstico, diseñé un modelo que conectara los momentos de escucha con los procesos de gestión interna. La propuesta contempló:
+A partir del diagnóstico, trabajé en el diseño de un modelo que conectara los momentos de escucha con los procesos de gestión interna. La propuesta contempló:
 
 - una encuesta breve, con indicadores comparables y preguntas adaptadas al tipo de interlocutor;
 - criterios para definir cuándo y a quién consultar;
@@ -312,9 +312,9 @@ La encuesta tenía que servir a dos públicos del cliente que evalúan cosas dis
 </section>
 
 <section id="gestion" markdown="1">
-## Taxonomía, derivación y cierre del ciclo
+## Clasificación, derivación y cierre del feedback
 
-La taxonomía permite que todas las señales se lean con el mismo criterio. Las reglas de derivación definen quién actúa y cuándo se considera cerrada cada una. Podés elegir un tipo de señal para ver su recorrido.
+Los criterios de clasificación permiten que todo el feedback se lea de la misma manera: si es un problema, una necesidad nueva, un reconocimiento o un tema recurrente. Las reglas de derivación definen quién actúa y cuándo se considera cerrada cada una. Podés elegir un tipo de señal para ver su recorrido.
 
 <figure class="artifact" aria-labelledby="e6-t">
 {% include artifact-head.html id="e6" kind="reconstruction" title="Simulador de derivación del feedback" question="¿Qué pasa con cada tipo de señal desde que llega hasta que se cierra?" %}
@@ -333,7 +333,7 @@ La taxonomía permite que todas las señales se lean con el mismo criterio. Las 
 <template data-for="critico"><strong>Problema crítico</strong><ol><li>Se registra con urgencia alta y se notifica a Operaciones y al referente de la cuenta.</li><li>El responsable contacta al cliente y define un plan.</li><li>Se cierra cuando el cliente confirma la solución y recibe la devolución.</li></ol></template>
 <template data-for="necesidad"><strong>Necesidad nueva</strong><ol><li>Se registra como oportunidad y se deriva a Comercial.</li><li>Comercial evalúa con el líder de cuenta.</li><li>Se cierra cuando hay una respuesta registrada: propuesta, descarte o postergación.</li></ol></template>
 <template data-for="reconocimiento"><strong>Reconocimiento</strong><ol><li>Se registra y se comparte con el equipo del servicio.</li><li>Se identifica qué práctica lo generó.</li><li>Se cierra cuando la práctica queda documentada.</li></ol></template>
-<template data-for="recurrente"><strong>Tema recurrente</strong><ol><li>La taxonomía detecta el mismo tema en varias cuentas.</li><li>Se deriva al equipo de mejora en la revisión periódica.</li><li>Se cierra cuando hay una decisión registrada sobre el proceso.</li></ol></template>
+<template data-for="recurrente"><strong>Tema recurrente</strong><ol><li>La clasificación detecta el mismo tema en varias cuentas.</li><li>Se deriva al equipo de mejora en la revisión periódica.</li><li>Se cierra cuando hay una decisión registrada sobre el proceso.</li></ol></template>
 <div class="table-scroll" role="region" aria-label="Reglas de derivación" tabindex="0">
 <table class="matrix matrix--stack">
 <thead><tr><th scope="col">Señal</th><th scope="col">Ruta</th><th scope="col">Responsable</th><th scope="col">Criterio de cierre</th></tr></thead>
@@ -354,7 +354,7 @@ La taxonomía permite que todas las señales se lean con el mismo criterio. Las 
 <section id="automatizacion" markdown="1">
 ## Automatización y tableros
 
-Para que el sistema no dependiera de la memoria de las personas, especifiqué un workflow automatizado sobre las herramientas que la organización ya usaba: formularios, planillas, el gestor de proyectos y el CRM, conectados por un único script. Cinco criterios ordenaron el diseño:
+Para que el sistema no dependiera de la memoria de las personas, diseñé un workflow automatizado sobre las herramientas que la organización ya usaba: formularios, planillas, el gestor de proyectos y el CRM, conectados por un único script. Cinco criterios ordenaron el diseño:
 
 1. **Un dato se carga una sola vez, en un solo lugar.** Cada dato tiene una fuente de verdad y un responsable.
 2. **Las fechas disparan las tareas.** Mediciones, seguimientos y cierres se calculan desde las fechas del servicio.
@@ -368,7 +368,7 @@ Para que el sistema no dependiera de la memoria de las personas, especifiqué un
 <ol class="pipeline" aria-label="Workflow">
 <li><strong>Disparo</strong>Hito o calendario genera la invitación</li>
 <li><strong>Respuesta</strong>Se registra en la base común</li>
-<li><strong>Clasificación</strong>Por autoclasificación y taxonomía</li>
+<li><strong>Clasificación</strong>Autoclasificación con criterios comunes</li>
 <li><strong>Derivación</strong>Se crea una tarea con responsable</li>
 <li><strong>Seguimiento</strong>Recordatorio si no hay avance</li>
 <li><strong>Cierre</strong>Persona confirma y devuelve al cliente</li>
@@ -405,7 +405,7 @@ Para que el sistema no dependiera de la memoria de las personas, especifiqué un
 
 Uno de los principales criterios del proyecto fue evitar que el sistema dependiera, desde su implementación inicial, de un registro manual permanente por parte de los equipos operativos.
 
-Un modelo más exhaustivo permitiría obtener información en distintos momentos de la relación con los clientes, pero su viabilidad dependía de la disponibilidad de los equipos, la actualización de los datos y la incorporación de nuevas responsabilidades. Por eso propuse una implementación progresiva, que diferencia el alcance del MVP de las funcionalidades y procesos que podrían incorporarse después.
+Un modelo más exhaustivo permitiría obtener información en distintos momentos de la relación con los clientes, pero su viabilidad dependía de la disponibilidad de los equipos, la actualización de los datos y la incorporación de nuevas responsabilidades. Por eso se propuso una implementación progresiva, que diferencia el alcance del MVP de las funcionalidades y procesos que podrían incorporarse después.
 
 <div class="role-split">
 <div><h3>MVP · validar el funcionamiento básico</h3><p>Encuesta CSAT, identificación de interlocutores, gestión del feedback negativo y neutro, responsables definidos y seguimiento.</p></div>
@@ -417,7 +417,7 @@ Un modelo más exhaustivo permitiría obtener información en distintos momentos
 <div class="artifact__body">
 <ol class="phases" style="--n:6">
 <li class="done"><strong>Diagnóstico</strong>Entrevistas, affinity, blueprint AS-IS<span class="ph-state">Realizado</span></li>
-<li class="done"><strong>Diseño del sistema</strong>TO-BE, arquitectura, instrumentos, taxonomía y reglas<span class="ph-state">Realizado</span></li>
+<li class="done"><strong>Diseño del sistema</strong>TO-BE, arquitectura, instrumentos, criterios de clasificación y reglas<span class="ph-state">Realizado</span></li>
 <li class="done"><strong>MVP definido</strong>Alcance mínimo, automatización y vistas<span class="ph-state">Especificado</span></li>
 <li class="next"><strong>Simulacro interno</strong>Personas internas y una base acotada de clientes responden; se prueban alertas y capacitación<span class="ph-state">Planificado</span></li>
 <li class="next"><strong>Piloto</strong>Medición base en 8 a 12 cuentas, al menos 2 por modalidad de servicio<span class="ph-state">Pendiente</span></li>
@@ -439,7 +439,7 @@ Se avanzó en el diseño del MVP, los instrumentos de medición, la distribució
 <ul class="outcomes">
 <li>{% include status.html type="research" %}<p>Diagnóstico: el feedback existía, pero no tenía registro común, criterio de clasificación ni responsable de cierre.</p></li>
 <li>{% include status.html type="decision" %}<p>Reencuadre aceptado: el proyecto pasó de "implementar una encuesta" a diseñar un sistema de escucha con escucha periódica y operativa.</p></li>
-<li>{% include status.html type="delivered" %}<p>Blueprints AS-IS y TO-BE, instrumentos, taxonomía, matriz de derivación y responsables, especificación de automatización y vistas, y plan de simulacro y piloto.</p></li>
+<li>{% include status.html type="delivered" %}<p>Blueprints AS-IS y TO-BE, instrumentos, criterios de clasificación, matriz de derivación y responsables, diseño de la automatización y las vistas, y plan de simulacro y piloto.</p></li>
 </ul>
 <h3 class="next-steps">Qué queda por validar</h3>
 <ul>

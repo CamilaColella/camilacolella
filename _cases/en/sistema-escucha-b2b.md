@@ -7,8 +7,8 @@ featured_order: 1
 permalink: /en/cases/b2b-listening-system/
 short_title: "B2B listening and feedback system"
 title: "From measuring satisfaction to designing a B2B listening system"
-description: "CX and service design case at a B2B consultancy. I reframed a CSAT request as a listening system with AS-IS and TO-BE blueprints, instruments, taxonomy, routing rules, automations and a pilot still to be validated."
-dek: "A technology consultancy needed to understand its clients’ satisfaction and have information to improve the quality of its services. The initial request was a CSAT survey. Before defining questions, scales or tools, I researched how the client experience was built, what information was available and how it circulated within the organization."
+description: "CX and service design case at a B2B consultancy. A CSAT request was reframed as a listening system with AS-IS and TO-BE blueprints, instruments, classification criteria, routing rules, automations and a pilot still to be validated."
+dek: "A technology consultancy needed to understand its clients’ satisfaction to improve the quality of its services, and the initial request was a CSAT survey. Before defining questions, scales or tools, the research focused on how the client experience was built, what information was available and how it circulated within the organization."
 card: "Design of a customer listening system that grew out of reframing a request to measure satisfaction. The project combines organizational research, service blueprinting, co-creation and process design to turn feedback into traceable information and improvement opportunities."
 why: it's the most complete service design and CX case, and shows how I move from diagnosis to an operating model with clear owners.
 capabilities: [service-cx, research, facilitation, discovery]
@@ -26,7 +26,7 @@ status_label: "System and MVP designed · next stage: dry run and pilot"
 summary:
   problem: Information about client satisfaction existed, but it arrived through informal conversations, at different times, with no shared criteria and no one responsible for closing the loop.
   decision: Whether a CSAT survey was enough or a full listening and management process was needed, and how to implement it without overloading teams.
-  contribution: I researched the current process with leads and operational contacts, facilitated workshops, and designed the listening architecture, instruments, taxonomy, routing rules, automations and the MVP, dry run and pilot plan.
+  contribution: I researched the current process with leads and operational contacts, facilitated workshops, and designed the listening architecture, instruments, classification criteria, routing rules, automations and the MVP, dry run and pilot plan.
   method: Semi-structured interviews and affinity mapping to understand the process; AS-IS and TO-BE service blueprints to make it visible; workshops to agree on owners.
   outcome: "Listening system designed and MVP defined after reframing the initial request. Next stage: validation through a dry run and a pilot."
 toc:
@@ -40,7 +40,7 @@ toc:
   - { id: blueprint, label: "AS-IS and TO-BE blueprint" }
   - { id: architecture, label: "From findings to design" }
   - { id: instruments, label: "Instruments" }
-  - { id: management, label: "Taxonomy and routing" }
+  - { id: management, label: "Classification and routing" }
   - { id: automation, label: "Automation and dashboards" }
   - { id: implementation, label: "MVP and scaled model" }
   - { id: results, label: "Results and status" }
@@ -53,7 +53,7 @@ og_image: /assets/og/en/sistema-escucha-b2b.png
 
 A technology consultancy needed to put in place a way to understand its clients’ satisfaction and to have information that would help improve the quality of its services.
 
-The initiative started with a specific request: **build a CSAT survey**. Before defining questions, scales or measurement tools, it was necessary to understand how the client experience was built, what information was available and how it circulated within the organization.
+The initiative started with a single request: **build a CSAT survey**. Before defining questions, scales or measurement tools, it was necessary to understand how the client experience was built, what information was available and how it circulated within the organization.
 
 In a B2B service model, satisfaction depends on more than a product or a single interaction. It is built over relationships that involve different service models, counterparts, teams and touchpoints.
 
@@ -68,7 +68,7 @@ The initial question was focused on measurement:
 
 <p class="pull">How can we know how satisfied our clients are?</p>
 
-During the diagnosis, I reframed it into a broader one:
+During the diagnosis, the question was reframed into a broader one:
 
 <p class="pull">How can we build a system to understand, record and manage the client experience in a consistent, actionable and sustainable way?</p>
 
@@ -108,10 +108,10 @@ Throughout the project I worked on two complementary dimensions: understanding t
 <table class="matrix matrix--stack">
 <thead><tr><th scope="col">Goal</th><th scope="col">Questions</th><th scope="col">Source</th><th scope="col">Technique</th></tr></thead>
 <tbody>
-<tr><th scope="row">Understand how feedback flows today</th><td data-label="Questions">When and through which channel does it arrive? Who records it?</td><td data-label="Source">Account leads and operational contacts</td><td data-label="Technique">Semi-structured interviews</td></tr>
+<tr><th scope="row">Understand how feedback flows</th><td data-label="Questions">When and through which channel does it arrive? Who records it?</td><td data-label="Source">Account leads and operational contacts</td><td data-label="Technique">Semi-structured interviews</td></tr>
 <tr><th scope="row">Identify actors and responsibilities</th><td data-label="Questions">Who decides what to do with a signal? Who tells the client?</td><td data-label="Source">Operations, Sales, service teams</td><td data-label="Technique">Interviews and actor map</td></tr>
 <tr><th scope="row">Spot critical moments in the relationship</th><td data-label="Questions">When does perception of the service change?</td><td data-label="Source">Leads and operational contacts</td><td data-label="Technique">Interviews and AS-IS blueprint</td></tr>
-<tr><th scope="row">Define what an actionable signal is</th><td data-label="Questions">What separates a problem, a new need and recognition?</td><td data-label="Source">Workshop with stakeholders</td><td data-label="Technique">Co-creating the taxonomy</td></tr>
+<tr><th scope="row">Define what an actionable signal is</th><td data-label="Questions">What separates a problem, a new need and recognition?</td><td data-label="Source">Workshop with stakeholders</td><td data-label="Technique">Co-creating classification criteria</td></tr>
 </tbody>
 </table>
 </div>
@@ -147,7 +147,7 @@ Throughout the project I worked on two complementary dimensions: understanding t
 </div>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>What it enabled:</strong> showing that the problem was in how feedback was managed, and justifying the reframe to Operations. Synthetic data: the notes are representative examples written for this portfolio, not verbatims.</figcaption>
+<figcaption class="artifact__cap">For the analysis I built an HTML tool with AI that filtered each interview insight by cluster and insight type. <strong>What it enabled:</strong> showing that the problem was in how feedback was managed, and justifying the reframe to Operations. Synthetic data: the notes are representative examples written for this portfolio, not verbatims.</figcaption>
 </figure>
 </section>
 
@@ -204,7 +204,7 @@ The blueprint made visible what happened behind the client relationship. The seq
 <tbody>
 <tr><th scope="row">Client</th><td data-label="Kickoff">Shares expectations</td><td data-label="Follow-up">Answers periodic measurement</td><td data-label="Deliveries">Answers operational listening</td><td data-label="Renewal">Hears back about actions<span class="gain">Close-the-loop</span></td></tr>
 <tr class="line-of-visibility"><th scope="row">Team (frontstage)</th><td data-label="Kickoff">Records expectations<span class="gain">Baseline</span></td><td data-label="Follow-up">Talks with comparable data</td><td data-label="Deliveries">Reviews responses with the client</td><td data-label="Renewal">Review with history</td></tr>
-<tr><th scope="row">Backstage</th><td data-label="Kickoff">Entry in shared record</td><td data-label="Follow-up">Classification by taxonomy<span class="gain">Shared criteria</span></td><td data-label="Deliveries">Rule-based routing<span class="gain">Owner assigned</span></td><td data-label="Renewal">Portfolio health</td></tr>
+<tr><th scope="row">Backstage</th><td data-label="Kickoff">Entry in shared record</td><td data-label="Follow-up">Classification with shared criteria<span class="gain">Shared criteria</span></td><td data-label="Deliveries">Rule-based routing<span class="gain">Owner assigned</span></td><td data-label="Renewal">Portfolio health</td></tr>
 <tr><th scope="row">Support (systems)</th><td data-label="Kickoff">Invitation trigger</td><td data-label="Follow-up">Reminders</td><td data-label="Deliveries">Task in project tool</td><td data-label="Renewal">Record in CRM</td></tr>
 </tbody>
 </table>
@@ -221,7 +221,7 @@ The blueprint made visible what happened behind the client relationship. The seq
 <section id="architecture" markdown="1">
 ## From findings to service design
 
-Based on the diagnosis, I designed a model that connected listening moments with internal management processes. The proposal included:
+Based on the diagnosis, I worked on designing a model that connected listening moments with internal management processes. The proposal included:
 
 - a short survey, with comparable indicators and questions adapted to the type of counterpart;
 - criteria to decide when and whom to ask;
@@ -312,9 +312,9 @@ The survey had to serve two client audiences who judge different things: the per
 </section>
 
 <section id="management" markdown="1">
-## Taxonomy, routing and closing the loop
+## Classifying, routing and closing feedback
 
-The taxonomy lets every signal be read with the same criteria. Routing rules define who acts and when each one counts as closed. Pick a signal type to see its path.
+Classification criteria let all feedback be read the same way: as a problem, a new need, recognition or a recurring issue. Routing rules define who acts and when each one counts as closed. Pick a signal type to see its path.
 
 <figure class="artifact" aria-labelledby="e6-t">
 {% include artifact-head.html id="e6" kind="reconstruction" title="Feedback routing simulator" question="What happens to each type of signal from arrival to close?" %}
@@ -333,7 +333,7 @@ The taxonomy lets every signal be read with the same criteria. Routing rules def
 <template data-for="critico"><strong>Critical problem</strong><ol><li>Logged as high urgency; Operations and the account lead are notified.</li><li>The owner contacts the client and defines a plan.</li><li>Closed when the client confirms the fix and hears back.</li></ol></template>
 <template data-for="necesidad"><strong>New need</strong><ol><li>Logged as an opportunity and routed to Sales.</li><li>Sales assesses it with the account lead.</li><li>Closed when a response is recorded: proposal, discard or postpone.</li></ol></template>
 <template data-for="reconocimiento"><strong>Recognition</strong><ol><li>Logged and shared with the service team.</li><li>The practice behind it is identified.</li><li>Closed when the practice is documented.</li></ol></template>
-<template data-for="recurrente"><strong>Recurring issue</strong><ol><li>The taxonomy detects the same issue across several accounts.</li><li>It's routed to the improvement team at the periodic review.</li><li>Closed when a process decision is recorded.</li></ol></template>
+<template data-for="recurrente"><strong>Recurring issue</strong><ol><li>Classification detects the same issue across several accounts.</li><li>It's routed to the improvement team at the periodic review.</li><li>Closed when a process decision is recorded.</li></ol></template>
 <div class="table-scroll" role="region" aria-label="Routing rules" tabindex="0">
 <table class="matrix matrix--stack">
 <thead><tr><th scope="col">Signal</th><th scope="col">Route</th><th scope="col">Owner</th><th scope="col">Close criterion</th></tr></thead>
@@ -354,7 +354,7 @@ The taxonomy lets every signal be read with the same criteria. Routing rules def
 <section id="automation" markdown="1">
 ## Automation and dashboards
 
-So the system wouldn't depend on people's memory, I specified an automated workflow on the tools the organization already used: forms, spreadsheets, the project management tool and the CRM, connected by a single script. Five criteria shaped the design:
+So the system wouldn't depend on people's memory, I designed an automated workflow on the tools the organization already used: forms, spreadsheets, the project management tool and the CRM, connected by a single script. Five criteria shaped the design:
 
 1. **Data is entered once, in one place.** Each piece of data has one source of truth and one owner.
 2. **Dates trigger tasks.** Measurements, follow-ups and closes are calculated from the service dates.
@@ -368,7 +368,7 @@ So the system wouldn't depend on people's memory, I specified an automated workf
 <ol class="pipeline" aria-label="Workflow">
 <li><strong>Trigger</strong>A milestone or the calendar creates the invitation</li>
 <li><strong>Response</strong>Logged in the shared record</li>
-<li><strong>Classification</strong>Self-classification and taxonomy</li>
+<li><strong>Classification</strong>Self-classification with shared criteria</li>
 <li><strong>Routing</strong>A task with an owner is created</li>
 <li><strong>Follow-up</strong>Reminder if nothing moves</li>
 <li><strong>Close</strong>A person confirms and tells the client</li>
@@ -405,7 +405,7 @@ So the system wouldn't depend on people's memory, I specified an automated workf
 
 One of the project’s main criteria was to keep the system, from its first implementation, from depending on ongoing manual logging by operational teams.
 
-A more exhaustive model would capture information at different moments of the client relationship, but its feasibility depended on team availability, keeping data up to date and taking on new responsibilities. That is why I proposed a phased implementation that separates the MVP scope from the features and processes that could be added later.
+A more exhaustive model would capture information at different moments of the client relationship, but its feasibility depended on team availability, keeping data up to date and taking on new responsibilities. That is why a phased implementation was proposed that separates the MVP scope from the features and processes that could be added later.
 
 <div class="role-split">
 <div><h3>MVP · validate the basics</h3><p>CSAT survey, identification of counterparts, management of negative and neutral feedback, defined owners and follow-up.</p></div>
@@ -417,8 +417,8 @@ A more exhaustive model would capture information at different moments of the cl
 <div class="artifact__body">
 <ol class="phases" style="--n:6">
 <li class="done"><strong>Diagnosis</strong>Interviews, affinity mapping, AS-IS blueprint<span class="ph-state">Done</span></li>
-<li class="done"><strong>System design</strong>TO-BE, architecture, instruments, taxonomy and rules<span class="ph-state">Done</span></li>
-<li class="done"><strong>MVP defined</strong>Minimum scope, automation and views<span class="ph-state">Specified</span></li>
+<li class="done"><strong>System design</strong>TO-BE, architecture, instruments, classification criteria and rules<span class="ph-state">Done</span></li>
+<li class="done"><strong>MVP defined</strong>Minimum scope, automation and views<span class="ph-state">Defined</span></li>
 <li class="next"><strong>Internal dry run</strong>Internal staff and a small set of clients respond; alerts and training are tested<span class="ph-state">Planned</span></li>
 <li class="next"><strong>Pilot</strong>Baseline measurement in 8 to 12 accounts, at least 2 per service type<span class="ph-state">Pending</span></li>
 <li><strong>Scaled phase</strong>Feedback forms at kickoff, follow-up and close, milestone measurements and rollout to the portfolio<span class="ph-state">Pending</span></li>
@@ -439,7 +439,7 @@ The MVP, measurement instruments, allocation of responsibilities and operating p
 <ul class="outcomes">
 <li>{% include status.html type="research" %}<p>Diagnosis: feedback existed, but had no shared record, classification criteria or owner for closing it.</p></li>
 <li>{% include status.html type="decision" %}<p>Reframe accepted: the project moved from "implementing a survey" to designing a listening system with periodic and operational listening.</p></li>
-<li>{% include status.html type="delivered" %}<p>AS-IS and TO-BE blueprints, instruments, taxonomy, routing and ownership matrix, automation and views specification, and dry run and pilot plan.</p></li>
+<li>{% include status.html type="delivered" %}<p>AS-IS and TO-BE blueprints, instruments, classification criteria, routing and ownership matrix, automation and views design, and dry run and pilot plan.</p></li>
 </ul>
 <h3 class="next-steps">What remains to be validated</h3>
 <ul>
