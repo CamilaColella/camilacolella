@@ -26,12 +26,36 @@ summary:
   contribution: Relevé contexto, restricciones y perspectivas de stakeholders y usuarios, y ayudé a traducir hallazgos en criterios de priorización, ajustes de flujos y redefinición de iniciativas.
   method: Entrevistas con stakeholders y usuarios, análisis de flujos y clasificación de problemas por tipo de restricción.
   outcome: "Criterios para distinguir problemas de experiencia, dependencias y supuestos, usados para definir el alcance de las iniciativas."
+arc:
+  start: "Preguntas abiertas de las células de producto sobre flujos e iniciativas, en un entorno regulado."
+  question: "¿Qué parte de cada fricción es de experiencia, cuál es regulatoria y cuál depende de otros sistemas o áreas?"
+  deliverable: "Mapa de actores, clasificación de fricciones por tipo de restricción y criterios de priorización y alcance."
+  recommendation: "Orientar cada hallazgo hacia quien puede resolverlo y comparar solo alternativas que respeten las restricciones."
+contribution:
+  mine:
+    - "Colaboré con las células en la definición de preguntas de investigación y necesidades de información."
+    - "Hice entrevistas con stakeholders y usuarios y análisis de flujos."
+    - "Clasifiqué las fricciones por tipo de restricción: experiencia, regulación, dependencia técnica o política interna."
+    - "Diseñé instancias colaborativas para construir criterios compartidos de priorización."
+  team:
+    - "Trabajé desde una consultora, asignada al banco, con células de Producto, Diseño y Tecnología y con referentes de negocio."
+  decided: "Las células de producto."
+deliverables:
+  - "Mapa de actores y de lo que cada área necesita para avanzar"
+  - "Clasificación de fricciones por tipo de restricción"
+  - "Criterios de priorización, ajustes de flujos y redefinición de iniciativas"
+recommendations:
+  - "Clasificar cada fricción antes de proponer una solución: experiencia, regulación, dependencia técnica o política interna."
+  - "Mantener los controles obligatorios y explicarlos mejor cuando generan fricción."
+  - "Anticipar qué evidencia necesita cada área antes de presentar una propuesta."
+  - "Definir el alcance de cada iniciativa: qué entra, qué queda afuera y qué requiere validación de otra área."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
   - { id: actores, label: "Las capas del problema" }
   - { id: clasificar, label: "Abordaje" }
   - { id: decidir, label: "Contribución a las decisiones" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultados y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [app-productores, rediseno-workshop-tecnico, gobernanza-ia]
@@ -53,9 +77,7 @@ El desafío de la investigación consiste en comprender las relaciones entre est
 
 Acompañé a células de producto en iniciativas de investigación y discovery, colaborando en la definición de preguntas, el análisis de flujos y la identificación de necesidades de información.
 
-Mi trabajo estuvo orientado a distinguir entre las dificultades experimentadas por las personas, las restricciones que condicionaban el funcionamiento del producto y las oportunidades sobre las que los equipos podían intervenir. También participé en el diseño de instancias colaborativas para facilitar la comprensión de los problemas y la definición de criterios compartidos.
-
-Trabajé desde una consultora, asignada al banco; las decisiones las tomaron las células de producto.
+{% include contribution.html %}
 
 </section>
 
@@ -88,9 +110,9 @@ Un problema de experiencia en un producto regulado involucra a actores con persp
 <section id="clasificar" markdown="1">
 ## Abordaje
 
-Mi intervención se orientó a organizar el conocimiento existente, identificar incertidumbres y facilitar la delimitación de problemas abordables.
+El trabajo se orientó a organizar el conocimiento existente, identificar incertidumbres y facilitar la delimitación de problemas abordables.
 
-Trabajé las necesidades de usuario en relación con las condiciones del producto y las posibilidades de intervención de los equipos. Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o es dependencia?** Esto permitió construir preguntas de investigación más contextualizadas y aportar criterios para discutir prioridades y alternativas de solución.
+Las necesidades de usuario se analizaron en relación con las condiciones del producto y las posibilidades de intervención de los equipos. Cada fricción se clasificó según su origen: experiencia, regulación, dependencia técnica o política interna. Esto permitió construir preguntas de investigación más contextualizadas y aportar criterios para discutir prioridades y alternativas de solución.
 
 <figure class="artifact" aria-labelledby="d2-t">
 {% include artifact-head.html id="d2" kind="illustrative" title="Clasificación de fricciones por tipo de restricción" question="¿Qué se puede cambiar desde el producto y qué requiere otra área?" %}
@@ -115,7 +137,7 @@ Trabajé las necesidades de usuario en relación con las condiciones del product
 <section id="decidir" markdown="1">
 ## Contribución a las decisiones de producto
 
-El trabajo de discovery permitió abordar las oportunidades de mejora considerando diferentes dimensiones de factibilidad. Mi aporte consistió en ayudar a los equipos a distinguir entre problemas de experiencia, dependencias que requerían coordinación y supuestos que todavía debían contrastarse.
+El trabajo de discovery permitió abordar las oportunidades de mejora considerando diferentes dimensiones de factibilidad. La investigación ayudó a los equipos a distinguir entre problemas de experiencia, dependencias que requerían coordinación y supuestos que todavía debían contrastarse.
 
 Desde esta perspectiva, la investigación funcionó como un insumo para la definición del alcance y la planificación del trabajo interdisciplinario.
 
@@ -152,6 +174,12 @@ Desde esta perspectiva, la investigación funcionó como un insumo para la defin
 
 </section>
 
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
+</section>
+
 <section id="resultados" markdown="1">
 ## Resultados y estado
 
@@ -167,8 +195,8 @@ Desde esta perspectiva, la investigación funcionó como un insumo para la defin
 <section id="reflexion" markdown="1">
 ## Reflexión profesional
 
-Trabajar en entornos regulados fortaleció mi comprensión de que una experiencia digital forma parte de un sistema más amplio. Además de identificar necesidades, Research ayuda a los equipos a comprenderlas dentro del contexto en el que deberán tomar decisiones.
+En entornos regulados, una experiencia digital forma parte de un sistema más amplio. Además de identificar necesidades, Research ayuda a los equipos a comprenderlas dentro del contexto en el que deberán tomar decisiones.
 
-Esta perspectiva es una de las bases de mi interés por el pensamiento sistémico y el diseño de servicios. Por confidencialidad, este caso muestra el método y no los resultados de una iniciativa particular.
+Por confidencialidad, este caso muestra el método y no los resultados de una iniciativa particular.
 
 </section>

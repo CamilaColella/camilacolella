@@ -27,6 +27,34 @@ summary:
   contribution: Diseñé el estudio, definí mercados, búsquedas y criterios, construí la taxonomía y la codificación de responsabilidades, analicé los datos y documenté los límites de inferencia.
   method: Muestreo intencional de avisos públicos, deduplicación, normalización de títulos y codificación de responsabilidades. Codificar el contenido del aviso, y no solo el título, permite ver superposiciones entre roles.
   outcome: "Lectura funcional de las capacidades demandadas y recomendaciones para validar oportunidades antes de hacer cambios estructurales."
+arc:
+  start: "Identificar roles emergentes en UX, CX y Producto y evaluar posibles necesidades de reconversión."
+  question: "¿Qué responsabilidades y capacidades se piden detrás de cada título, y cuáles justifican decisiones organizacionales?"
+  deliverable: "Plan de investigación, base de avisos con clasificación funcional, matrices de títulos y responsabilidades e informe con hallazgos y límites de inferencia."
+  recommendation: "Preservar las especialidades existentes y validar oportunidades antes de hacer cambios estructurales."
+contribution:
+  mine:
+    - "Diseñé el research plan y las cuatro líneas de investigación, con sus unidades de análisis."
+    - "Definí mercados, búsquedas y criterios de inclusión, y armé el proceso de normalización, deduplicación y selección de avisos."
+    - "Propuse codificar responsabilidades además de títulos y construí la clasificación de funciones."
+    - "Analicé los datos, revisé los criterios de codificación cuando generaban inferencias demasiado amplias y documenté los límites de cada fuente."
+    - "Redacté los hallazgos y las recomendaciones."
+  team:
+    - "Los hallazgos se sintetizaron en un deck ejecutivo para la dirección."
+  decided: "La dirección de la consultora, sobre posicionamiento y capacidades."
+deliverables:
+  - "Research plan con preguntas, unidades de análisis y límites"
+  - "Pipeline de selección de avisos y criterios de inclusión"
+  - "Base de avisos con clasificación por familia y función predominante"
+  - "Matrices de títulos y responsabilidades"
+  - "Informe con tres niveles de evidencia: dato observado, interpretación e hipótesis"
+  - "Deck ejecutivo"
+recommendations:
+  - "Leer la demanda por responsabilidades y no solo por títulos, porque research y CX aparecen distribuidos en otros perfiles."
+  - "Preservar las especialidades existentes y evaluar su correspondencia con las necesidades del mercado."
+  - "No traducir tendencias laborales en inversiones comerciales: una vacante no demuestra intención de contratar un servicio."
+  - "Validar oportunidades antes de cualquier reconversión o cambio estructural."
+  - "Sumar datos internos sobre capacidades, asignaciones, demanda comercial y resultados de proyectos para responder las preguntas abiertas."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
@@ -37,6 +65,7 @@ toc:
   - { id: analisis, label: "Plan de análisis" }
   - { id: hallazgos, label: "Hallazgos" }
   - { id: inferencia, label: "Revisar las inferencias" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultado y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [portfolio-comercial, gobernanza-ia, research-ops]
@@ -58,7 +87,7 @@ El desafío consistía en construir evidencia que permitiera distinguir entre ca
 
 Diseñé y desarrollé un abordaje de investigación que combinó diferentes fuentes de información, unidades de análisis y criterios de clasificación.
 
-El trabajo incluyó la formulación del research plan, la definición de criterios de relevamiento, el análisis de job descriptions, la revisión de resultados, la construcción de matrices y la elaboración de recomendaciones estratégicas. Una parte importante de mi contribución fue revisar los límites de las inferencias a medida que avanzaba la investigación.
+{% include contribution.html %}
 
 Los volúmenes de la muestra y los resultados internos específicos no se publican por confidencialidad. Los ejemplos de esta página son sintéticos y no representan frecuencias reales.
 
@@ -69,7 +98,7 @@ Los volúmenes de la muestra y los resultados internos específicos no se public
 
 La exploración inicial mostró que las denominaciones de los puestos no siempre permitían comprender el tipo de trabajo solicitado. Las responsabilidades vinculadas con investigación podían aparecer en posiciones de Product Design, Customer Experience o Producto, y un mismo título podía reunir funciones sustantivamente diferentes.
 
-Por eso reformulé el análisis para distinguir entre la familia profesional declarada y las responsabilidades identificadas en las descripciones de los puestos.
+Por eso el análisis se reformuló para distinguir entre la familia profesional declarada y las responsabilidades identificadas en las descripciones de los puestos.
 
 <div class="table-scroll" role="region" aria-label="Ejemplo de codificación funcional" tabindex="0">
 <table class="matrix matrix--stack">
@@ -157,7 +186,7 @@ Los avisos pasaron por un pipeline de recuperación, normalización, deduplicaci
 <section id="codificacion" markdown="1">
 ## Codificación de responsabilidades
 
-Para eso separé **la familia del título de la función predominante**. La secuencia muestra cómo se codifica un aviso sintético.
+Para eso se separó **la familia del título de la función predominante**. La secuencia muestra cómo se codifica un aviso sintético.
 
 <figure class="artifact" aria-labelledby="m3-t">
 {% include artifact-head.html id="m3" kind="synthetic" title="Codificación de un aviso, paso a paso" question="¿Cómo se pasa del texto de un aviso a una función codificada?" %}
@@ -237,7 +266,7 @@ Para eso separé **la familia del título de la función predominante**. La secu
 <section id="inferencia" markdown="1">
 ## Revisar las propias inferencias
 
-Durante la investigación identifiqué situaciones en las que las categorías iniciales podían generar interpretaciones demasiado amplias. Por ejemplo, una mención a usabilidad dentro de una descripción de puesto no indicaba necesariamente que la posición incluyera investigación directa con participantes.
+Durante la investigación aparecieron situaciones en las que las categorías iniciales podían generar interpretaciones demasiado amplias. Por ejemplo, una mención a usabilidad dentro de una descripción de puesto no indicaba necesariamente que la posición incluyera investigación directa con participantes.
 
 La revisión de los criterios de codificación permitió distinguir indicadores textuales amplios de responsabilidades de investigación más específicas. También se revisaron las limitaciones de las muestras, los casos ambiguos y las diferencias entre las estrategias de relevamiento. La síntesis separa tres niveles de evidencia: dato observado, interpretación e hipótesis por validar.
 
@@ -258,6 +287,12 @@ La revisión de los criterios de codificación permitió distinguir indicadores 
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> evitar convertir frecuencias de una muestra intencional en tamaño o tendencia del mercado, y derivar la pregunta comercial a un <a href="/casos/portfolio-comercial/">estudio específico</a>.</figcaption>
 </figure>
 
+</section>
+
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
 </section>
 
 <section id="resultados" markdown="1">
@@ -283,7 +318,7 @@ La segunda etapa de esta iniciativa se presenta en [Traducir investigación de m
 <section id="reflexion" markdown="1">
 ## Reflexión profesional
 
-Este proyecto me permitió profundizar en el valor de la investigación como herramienta para orientar decisiones organizacionales. Considero especialmente importante distinguir entre una señal de mercado, una interpretación y una decisión que requiere evidencia adicional.
+El proyecto mostró la importancia de distinguir entre una señal de mercado, una interpretación y una decisión que requiere evidencia adicional.
 
 La calidad de una investigación depende menos de la cantidad de información relevada que de construir categorías pertinentes, revisar sus limitaciones y evitar conclusiones que excedan lo que los datos permiten sostener. Los avisos expresan lo que una organización dice buscar, no el trabajo que finalmente se hace, y la muestra intencional no permite estimar prevalencias.
 

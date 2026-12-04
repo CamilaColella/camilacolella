@@ -27,6 +27,31 @@ summary:
   contribution: Hice la investigación que adaptó los hallazgos sobre necesidades, preocupaciones, tipo de comunicación y tendencias de IA al público, y la traduje en el contenido del workshop, la presentación y las dinámicas. Participé en la facilitación y en la síntesis para el informe final.
   method: Desk research para anticipar tensiones, dinámicas de baja exposición para producir evidencia en vivo y análisis temático comparando acciones grupales e individuales.
   outcome: "Cinco desafíos de adopción de IA identificados con 20 líderes. Dieron origen a una investigación sobre gobernanza de IA."
+arc:
+  start: "Organizar un encuentro con líderes de distintas industrias que les resultara útil y, a la vez, produjera conocimiento sobre sus necesidades."
+  question: "¿Qué desafíos enfrentan los líderes al adoptar IA y dónde podría aportar un acompañamiento?"
+  deliverable: "Desk research y preguntas disparadoras, dinámicas del workshop, síntesis del pulso en vivo y análisis de las acciones grupales e individuales."
+  recommendation: "Estructurar las conversaciones y los servicios alrededor de los problemas de adopción detectados, sin una propuesta genérica de implementación de IA."
+contribution:
+  mine:
+    - "Hice el desk research sobre las tensiones de líderes de tecnología y negocio en Argentina y Latinoamérica."
+    - "Adapté esos hallazgos al público: necesidades, preocupaciones, tipo de comunicación y tendencias de IA."
+    - "Traduje la investigación en el contenido del workshop, la presentación, las preguntas disparadoras y las dinámicas."
+    - "Participé en la facilitación y en la síntesis para el informe final."
+  team:
+    - "La facilitación y la producción del encuentro fueron trabajo compartido con el equipo del laboratorio."
+    - "La relación con la compañía tecnológica y el seguimiento comercial estuvieron a cargo de otras áreas."
+deliverables:
+  - "Desk research con tensiones y preguntas disparadoras"
+  - "Protocolo y dinámicas: pulso en vivo, Iceberg, Primer paso y Palanca"
+  - "Síntesis del pulso en vivo"
+  - "Análisis de las acciones grupales e individuales"
+  - "Informe con patrones y oportunidades"
+recommendations:
+  - "Evitar una propuesta genérica de implementación de IA."
+  - "Organizar el acompañamiento alrededor de los cinco desafíos detectados: definición de valor, gobernanza, adopción, seguridad y medición del retorno."
+  - "Incluir las necesidades de los usuarios finales en la definición de iniciativas de IA, que casi no aparecieron en las conversaciones."
+  - "Profundizar en gobernanza de IA con una investigación específica, que se hizo como segunda etapa."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
@@ -36,6 +61,7 @@ toc:
   - { id: analisis, label: "Análisis de los resultados" }
   - { id: hallazgos, label: "Problemas priorizados" }
   - { id: oportunidades, label: "Nuevas oportunidades" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultados y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [gobernanza-ia, rediseno-workshop-tecnico, laboratorio-cocreacion]
@@ -57,19 +83,16 @@ Trabajar con perfiles ejecutivos planteaba un desafío particular. La dinámica 
 
 Participé en la investigación previa de la audiencia, el diseño metodológico del encuentro, su facilitación y el análisis posterior de los resultados.
 
-Mi trabajo estuvo orientado a construir una experiencia que permitiera explorar problemas reales sin dirigir la conversación hacia una solución tecnológica o comercial predefinida.
-
-<h3>Trabajo colectivo</h3>
-<ul><li>La facilitación y la producción del encuentro fueron trabajo compartido con el equipo del laboratorio.</li><li>La relación con la compañía tecnológica y el seguimiento comercial estuvieron a cargo de otras áreas.</li></ul>
+{% include contribution.html %}
 
 </section>
 
 <section id="desk" markdown="1">
 ## Investigación previa
 
-Desarrollé un desk research sobre las principales tensiones que atravesaban los líderes de tecnología y negocio en Argentina y Latinoamérica. El análisis integró estudios sectoriales, tendencias de transformación digital y referencias sobre modernización tecnológica, seguridad, talento, eficiencia y adopción de nuevas tecnologías.
+El desk research relevó las principales tensiones que atravesaban los líderes de tecnología y negocio en Argentina y Latinoamérica. El análisis integró estudios sectoriales, tendencias de transformación digital y referencias sobre modernización tecnológica, seguridad, talento, eficiencia y adopción de nuevas tecnologías.
 
-A partir de estos insumos, identifiqué los temas relevantes y construí preguntas disparadoras para orientar la conversación.
+A partir de estos insumos se identificaron los temas relevantes y se construyeron preguntas disparadoras para orientar la conversación.
 
 La investigación previa cumplió dos funciones: contextualizar las posibles necesidades de los participantes y darle al equipo facilitador criterios para profundizar en los temas que surgieran durante el encuentro.
 
@@ -301,6 +324,12 @@ También dieron origen a una [segunda investigación estratégica](/casos/gobern
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> proponer que el laboratorio se posicione en la instancia previa a la implementación: ordenar problemas, alinear actores, priorizar casos de uso y construir un roadmap entre áreas.</figcaption>
 </figure>
 
+</section>
+
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
 </section>
 
 <section id="resultados" markdown="1">

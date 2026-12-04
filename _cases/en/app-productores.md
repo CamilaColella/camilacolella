@@ -28,6 +28,28 @@ summary:
   contribution: I planned and ran the research, analyzed the evidence and presented a prioritization recommendation comparing alternatives.
   method: In-depth interviews, concept testing and a review of the tools brokers already used. I combined the three because concept testing on its own tends to overestimate intent to use.
   outcome: "The organization decided not to build the app at that time and to focus its efforts on the existing web platform."
+arc:
+  start: "Assess building a mobile app for insurance brokers."
+  question: "What tasks, tools and mobility needs do brokers have, and is there a need an app would meet better than the website?"
+  deliverable: "Research plan, synthesis of findings, comparison of alternatives and a prioritization recommendation."
+  recommendation: "Do not build the app at that stage and focus on improving the existing web platform."
+contribution:
+  mine:
+    - "I designed an approach to contrast stated interest with actual work practices, with one method assigned to each question."
+    - "I planned and ran the research: in-depth interviews, concept testing and a review of the tool ecosystem."
+    - "I analyzed the evidence and built the comparison of alternatives with explicit criteria."
+    - "I presented the prioritization recommendation, including the web friction points to address."
+  team: []
+  decided: "The organization, which decided not to move ahead with the app at that time."
+deliverables:
+  - "Research plan with a matrix of questions, methods and limits"
+  - "Synthesis of findings"
+  - "Comparison of alternatives: new app or web optimization"
+  - "Prioritization recommendation with the web friction points to address"
+recommendations:
+  - "Do not build a native app at that stage, because stated interest did not match a widespread need in work practices."
+  - "Focus on the web platform, which brokers saw as more complete and reliable."
+  - "Address the web friction points identified in the research."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: decision, label: "From interest to need" }
@@ -36,6 +58,7 @@ toc:
   - { id: process, label: "From interest to decision" }
   - { id: findings, label: "Findings" }
   - { id: alternatives, label: "The product decision" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Outcome and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [onboarding-fintech, discovery-banca, portfolio-comercial]
@@ -57,7 +80,7 @@ It was still necessary to understand whether a new app would solve needs relevan
 
 One of the most important methodological decisions was to keep the research from being limited to asking brokers whether they would use an app. A positive attitude toward a concept does not, on its own, predict that it will become part of a work routine.
 
-So I focused the study on understanding:
+So the study focused on understanding:
 
 - the tasks brokers carry out throughout their day;
 - the tools and channels they currently use;
@@ -74,14 +97,14 @@ The research combined in-depth interviews, analysis of current practices, concep
 
 I led exploratory research aimed at understanding brokers’ work practices, their relationship with existing digital tools and the situations in which a mobile app could add value.
 
-My responsibility was to design the methodological approach, lead the analysis and translate the findings into criteria for evaluating different product alternatives. The final decision was made by the organization based on this evidence.
+{% include contribution.html %}
 
 </section>
 
 <section id="method" markdown="1">
 ## Research design
 
-I chose methods that allowed us to **contrast what people say with what they do**. Each question had an assigned method and an explicit limit on what that method could show.
+The methods were chosen to **contrast what people say with what they do**. Each question had an assigned method and an explicit limit on what that method could show.
 
 <figure class="artifact" aria-labelledby="a1-t">
 {% include artifact-head.html id="a1" kind="reconstruction" title="Questions, methods and limits" question="What evidence was needed to decide, and what could each method contribute?" %}
@@ -175,6 +198,12 @@ The results made it possible to question whether building a native app made sens
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> discussing the recommendation by criteria rather than preferences. The assessment is qualitative; it is not a financial calculation or scores from the original study.</figcaption>
 </figure>
 
+</section>
+
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
 </section>
 
 <section id="results" markdown="1">

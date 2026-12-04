@@ -26,12 +26,36 @@ summary:
   contribution: I gathered context, constraints and stakeholder and user perspectives, and helped translate findings into prioritization criteria, flow adjustments and redefined initiatives.
   method: Stakeholder and user interviews, flow analysis and classification of problems by type of constraint.
   outcome: "Criteria to tell apart experience problems, dependencies and assumptions, used to define the scope of initiatives."
+arc:
+  start: "Product squads’ open questions about flows and initiatives in a regulated environment."
+  question: "Which part of each friction point is about experience, which is regulatory and which depends on other systems or areas?"
+  deliverable: "Stakeholder map, classification of friction points by type of constraint, and prioritization and scope criteria."
+  recommendation: "Route each finding to whoever can solve it, and compare only alternatives that respect the constraints."
+contribution:
+  mine:
+    - "I worked with the squads to define research questions and information needs."
+    - "I ran interviews with stakeholders and users and analyzed flows."
+    - "I classified friction points by type of constraint: experience, regulation, technical dependency or internal policy."
+    - "I designed collaborative sessions to build shared prioritization criteria."
+  team:
+    - "I worked from a consultancy, assigned to the bank, with Product, Design and Technology squads and with business stakeholders."
+  decided: "The product squads."
+deliverables:
+  - "Stakeholder map showing what each area needs to move forward"
+  - "Classification of friction points by type of constraint"
+  - "Criteria for prioritization, flow adjustments and redefining initiatives"
+recommendations:
+  - "Classify each friction point before proposing a solution: experience, regulation, technical dependency or internal policy."
+  - "Keep mandatory controls and explain them better when they cause friction."
+  - "Anticipate what evidence each area needs before presenting a proposal."
+  - "Define each initiative’s scope: what is in, what is out and what needs validation from another area."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
   - { id: actors, label: "The layers of the problem" }
   - { id: classify, label: "Approach" }
   - { id: decide, label: "Contribution to decisions" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Results and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [app-productores, rediseno-workshop-tecnico, gobernanza-ia]
@@ -53,9 +77,7 @@ The challenge for research is to understand how these dimensions relate and prov
 
 I supported product squads in research and discovery initiatives, helping define questions, analyze flows and identify information needs.
 
-My work focused on distinguishing between the difficulties people experienced, the constraints that shaped how the product worked and the opportunities the teams could act on. I also helped design collaborative sessions to build understanding of the problems and shared criteria.
-
-I worked from a consultancy, assigned to the bank; decisions were made by the product squads.
+{% include contribution.html %}
 
 </section>
 
@@ -90,7 +112,7 @@ An experience problem in a regulated product involves actors with different pers
 
 My work focused on organizing existing knowledge, identifying uncertainties and helping define problems that could be addressed.
 
-I looked at user needs in relation to the product’s conditions and what the teams could actually change. For each friction point we asked the same question: **is this design, regulation or a dependency?** This led to more contextualized research questions and gave criteria to discuss priorities and solution alternatives.
+User needs were analyzed in relation to the product’s conditions and what the teams could actually change. Each friction point was classified by origin: experience, regulation, technical dependency or internal policy. This led to more contextualized research questions and gave criteria to discuss priorities and solution alternatives.
 
 <figure class="artifact" aria-labelledby="d2-t">
 {% include artifact-head.html id="d2" kind="illustrative" title="Friction points classified by type of constraint" question="What can product change, and what needs another area?" %}
@@ -152,6 +174,12 @@ From this perspective, research served as an input for defining scope and planni
 
 </section>
 
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
+</section>
+
 <section id="results" markdown="1">
 ## Results and status
 
@@ -167,8 +195,8 @@ From this perspective, research served as an input for defining scope and planni
 <section id="reflection" markdown="1">
 ## Professional reflection
 
-Working in regulated environments strengthened my understanding that a digital experience is part of a broader system. Besides identifying needs, research helps teams understand them within the context in which they will have to make decisions.
+In regulated environments, a digital experience is part of a broader system. Besides identifying needs, research helps teams understand them within the context in which they will have to make decisions.
 
-This perspective is one of the foundations of my interest in systems thinking and service design. For confidentiality reasons, this case shows the method and not the results of a specific initiative.
+For confidentiality reasons, this case shows the method and not the results of a specific initiative.
 
 </section>

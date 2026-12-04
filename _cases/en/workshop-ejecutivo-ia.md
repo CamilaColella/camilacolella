@@ -27,6 +27,31 @@ summary:
   contribution: I did the research that adapted findings on needs, concerns, communication style and AI trends to this audience, and turned it into the workshop content, presentation and activities. I took part in facilitation and in the synthesis for the final report.
   method: Desk research to anticipate tensions, low-exposure activities to produce evidence live, and thematic analysis comparing group and individual actions.
   outcome: "Five AI adoption challenges identified with 20 leaders. They led to a research project on AI governance."
+arc:
+  start: "Run a session with leaders from different industries that was useful to them and also produced knowledge about their needs."
+  question: "What challenges do leaders face when adopting AI, and where could support add value?"
+  deliverable: "Desk research and prompt questions, workshop activities, live poll synthesis and analysis of group and individual actions."
+  recommendation: "Organize conversations and services around the adoption problems identified, without a generic AI implementation pitch."
+contribution:
+  mine:
+    - "I carried out desk research on the tensions facing technology and business leaders in Argentina and Latin America."
+    - "I adapted those findings to the audience: needs, concerns, communication style and AI trends."
+    - "I turned the research into the workshop content, the presentation, the prompt questions and the activities."
+    - "I took part in facilitation and in the synthesis for the final report."
+  team:
+    - "Facilitation and event production were shared with the lab team."
+    - "The relationship with the technology company and commercial follow-up were handled by other areas."
+deliverables:
+  - "Desk research with tensions and prompt questions"
+  - "Protocol and activities: live poll, Iceberg, First step and Lever"
+  - "Live poll synthesis"
+  - "Analysis of group and individual actions"
+  - "Report with patterns and opportunities"
+recommendations:
+  - "Avoid a generic AI implementation pitch."
+  - "Organize support around the five challenges identified: defining value, governance, adoption, security and measuring return."
+  - "Include end users’ needs when defining AI initiatives, since they barely came up in the conversations."
+  - "Look deeper into AI governance with a dedicated study, which was carried out as a second stage."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
@@ -36,6 +61,7 @@ toc:
   - { id: analysis, label: "Analysis of the results" }
   - { id: findings, label: "Problems prioritized" }
   - { id: opportunities, label: "New opportunities" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Results and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [gobernanza-ia, rediseno-workshop-tecnico, laboratorio-cocreacion]
@@ -57,19 +83,16 @@ Working with executives posed a particular challenge. The dynamic had to account
 
 I took part in the audience research, the methodological design of the session, its facilitation and the subsequent analysis of the results.
 
-My work aimed to build an experience that let people explore real problems without steering the conversation toward a predefined technology or commercial solution.
-
-<h3>Team work</h3>
-<ul><li>Facilitation and event production were shared with the lab team.</li><li>The relationship with the technology company and commercial follow-up were handled by other areas.</li></ul>
+{% include contribution.html %}
 
 </section>
 
 <section id="desk" markdown="1">
 ## Prior research
 
-I carried out desk research on the main tensions facing technology and business leaders in Argentina and Latin America. The analysis drew on industry studies, digital transformation trends and references on technology modernization, security, talent, efficiency and the adoption of new technologies.
+The desk research covered the main tensions facing technology and business leaders in Argentina and Latin America. The analysis drew on industry studies, digital transformation trends and references on technology modernization, security, talent, efficiency and the adoption of new technologies.
 
-From these inputs, I identified the relevant topics and wrote prompt questions to guide the conversation.
+From these inputs, the relevant topics were identified and prompt questions were written to guide the conversation.
 
 The prior research served two purposes: putting participants’ likely needs in context and giving the facilitation team criteria to dig deeper into topics that came up during the session.
 
@@ -301,6 +324,12 @@ They also gave rise to a [second strategic research project](/en/cases/ai-govern
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> proposing that the lab position itself at the stage before implementation: sorting out problems, aligning actors, prioritizing use cases and building a cross-area roadmap.</figcaption>
 </figure>
 
+</section>
+
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
 </section>
 
 <section id="results" markdown="1">

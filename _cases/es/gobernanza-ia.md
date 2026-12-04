@@ -27,6 +27,32 @@ summary:
   contribution: Hice el desk research y el benchmark, comparé marcos internacionales, sinteticé patrones y diseñé la oferta de adopción gobernada y su aplicación a un cliente tipo del sector financiero.
   method: Desk research exploratorio sobre casos públicos y marcos de referencia, comparación por mecanismos y no por estructuras, y traducción a herramientas utilizables.
   outcome: "Marco conceptual para diseñar servicios de adopción gobernada de IA, con instancias de diagnóstico, modelos de decisión y acompañamiento progresivo."
+arc:
+  start: "Los desafíos de adopción de IA que surgieron en el workshop con líderes: valor, priorización, coordinación, seguridad y responsabilidades."
+  question: "¿Cómo distribuyen responsabilidades, evalúan iniciativas y gestionan riesgos las organizaciones con adopción avanzada de IA?"
+  deliverable: "Desk research, benchmark, comparación de marcos, modelo de madurez, propuesta de modelo operativo y roadmap de acompañamiento."
+  recommendation: "Ofrecer una gobernanza mínima viable, adaptada a la madurez de cada organización, en lugar de trasladar modelos de otras empresas."
+contribution:
+  mine:
+    - "Definí las cinco preguntas de investigación y los criterios de selección de casos."
+    - "Hice el desk research y el benchmark de organizaciones con adopción avanzada."
+    - "Comparé marcos de referencia internacionales y los traduje en herramientas utilizables."
+    - "Sinteticé los patrones en un modelo de madurez."
+    - "Diseñé la propuesta de adopción gobernada y su aplicación a un cliente tipo del sector financiero."
+  team: []
+deliverables:
+  - "Desk research y benchmark de casos públicos"
+  - "Comparación de marcos de referencia"
+  - "Modelo de madurez de gobernanza de IA"
+  - "Propuesta de gobernanza mínima viable y modelo operativo"
+  - "Mapa de necesidades y oportunidades de servicio"
+  - "Roadmap incremental de acompañamiento"
+recommendations:
+  - "Empezar por un diagnóstico de madurez y capacidades."
+  - "Definir el menor conjunto de criterios, roles y rutas de aprobación que permita adoptar IA con control."
+  - "Evaluar cada caso de uso por valor y riesgo antes de aprobar un piloto."
+  - "Implementar los criterios de manera progresiva, con pilotos y seguimiento."
+  - "Adaptar los marcos internacionales al contexto de cada organización en lugar de aplicarlos de forma directa."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
@@ -36,6 +62,7 @@ toc:
   - { id: marcos, label: "Marcos de referencia" }
   - { id: modelo, label: "Gobernanza mínima viable" }
   - { id: oferta, label: "Síntesis y oportunidades" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultado y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [workshop-ejecutivo-ia, portfolio-comercial, discovery-banca]
@@ -57,7 +84,7 @@ A partir de estos resultados surgió una nueva pregunta de investigación: cómo
 
 Diseñé un abordaje de investigación secundaria orientado a identificar patrones organizacionales, marcos de referencia y prácticas relevantes para la adopción de inteligencia artificial.
 
-El trabajo incluyó la definición de preguntas de investigación, criterios de selección de casos, análisis comparativo y una síntesis orientada a oportunidades de servicio.
+{% include contribution.html %}
 
 <h3>Límites</h3>
 <ul><li>La propuesta no constituye asesoramiento legal ni prepara para una certificación.</li><li>Las cifras de mercado que circulan sobre gobernanza de IA no se incluyen porque no pude verificar sus fuentes primarias.</li></ul>
@@ -247,6 +274,12 @@ La investigación permitió estructurar la gobernanza de IA como un problema que
 
 </section>
 
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
+</section>
+
 <section id="resultados" markdown="1">
 ## Resultado
 
@@ -270,6 +303,6 @@ El trabajo fue una investigación sobre las condiciones organizacionales necesar
 
 La incorporación de una tecnología no garantiza que una organización cuente con las capacidades necesarias para aprovecharla.
 
-Desde mi perspectiva, la investigación y el diseño de servicios pueden contribuir a identificar qué problemas vale la pena abordar, cómo deberían estructurarse las decisiones y qué condiciones hacen falta para sostener el cambio. Este proyecto extendió mi práctica de discovery hacia problemas de transformación organizacional.
+La investigación y el diseño de servicios pueden contribuir a identificar qué problemas vale la pena abordar, cómo deberían estructurarse las decisiones y qué condiciones hacen falta para sostener el cambio. El proyecto llevó el discovery a problemas de transformación organizacional.
 
 </section>

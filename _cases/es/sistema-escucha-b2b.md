@@ -29,6 +29,35 @@ summary:
   contribution: Investigué el circuito actual con líderes y referentes operativos, facilité workshops, diseñé la arquitectura de escucha, instrumentos, criterios de clasificación, reglas de derivación, automatizaciones y el plan de MVP, simulacro y piloto.
   method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables.
   outcome: "Sistema de escucha diseñado y MVP definido a partir del reencuadre del pedido inicial. Próxima etapa: validación mediante simulacro y piloto."
+arc:
+  start: "Diseñar una encuesta CSAT para conocer la satisfacción de los clientes."
+  question: "¿Cómo construir un sistema que permita comprender, registrar y gestionar la experiencia de los clientes de manera consistente y sostenible?"
+  deliverable: "Blueprints AS-IS y TO-BE, instrumentos, criterios de clasificación y derivación, diseño de la automatización y plan de MVP, simulacro y piloto."
+  recommendation: "Implementar de forma progresiva: un MVP con encuesta CSAT y gestión del feedback negativo y neutro antes de escalar el modelo."
+contribution:
+  mine:
+    - "Propuse reformular el pedido de encuesta como el diseño de un sistema de escucha."
+    - "Diseñé el plan de investigación y la guía, conduje entrevistas con líderes de Operaciones y responsables de servicio y analicé los resultados."
+    - "Construí los blueprints AS-IS y TO-BE y diseñé el laboratorio de cocreación de dos horas."
+    - "Diseñé los instrumentos, los criterios de clasificación, la matriz de derivación y el workflow de automatización."
+    - "Definí el alcance del MVP y planifiqué el simulacro y el piloto."
+  team:
+    - "Líderes de Operaciones, responsables de servicio y referentes de áreas transversales participaron de las entrevistas y de los workshops donde se acordaron responsables."
+  decided: "La organización aceptó el reencuadre. La implementación del MVP queda a cargo de sus equipos."
+deliverables:
+  - "Plan de investigación y guía de entrevistas"
+  - "Síntesis y mapa de afinidad de las entrevistas"
+  - "Service blueprints AS-IS y TO-BE"
+  - "Encuesta con estructura común y una pregunta según el rol del interlocutor"
+  - "Criterios de clasificación y matriz de derivación con responsables"
+  - "Diseño del workflow de automatización y de las vistas de seguimiento"
+  - "Plan de MVP, simulacro interno y piloto con clientes"
+recommendations:
+  - "Empezar por un MVP: encuesta CSAT, identificación de interlocutores y gestión del feedback negativo y neutro, con responsables definidos."
+  - "Registrar todo el feedback con los mismos criterios de clasificación y asignar un responsable de cierre a cada señal."
+  - "Adaptar las preguntas al tipo de interlocutor, porque quien decide la contratación y quien trabaja con el equipo evalúan aspectos distintos."
+  - "Automatizar avisos y seguimientos sobre las herramientas que la organización ya usa, sin sumar herramientas con costo."
+  - "Validar el circuito con un simulacro interno y un piloto antes de sumar mediciones por hitos y el registro en reuniones existentes."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: decision, label: "Reformular el problema" }
@@ -43,6 +72,7 @@ toc:
   - { id: gestion, label: "Clasificación y derivación" }
   - { id: automatizacion, label: "Automatización y tableros" }
   - { id: implementacion, label: "MVP y modelo escalado" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultados y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [research-ops, laboratorio-cocreacion, back-office-validacion]
@@ -81,9 +111,7 @@ Este cambio sumó al instrumento de medición los procesos, responsabilidades y 
 
 Conduje el abordaje de investigación y diseño metodológico junto con el equipo de cocreación, trabajando con líderes de Operaciones, responsables de servicio y referentes de distintas áreas.
 
-Mi intervención abarcó la reformulación del problema, el diseño y análisis de entrevistas, el mapeo de los procesos existentes, el diseño de instancias colaborativas y la definición progresiva del modelo de escucha.
-
-Durante el proyecto trabajé sobre dos dimensiones complementarias: comprender la experiencia del cliente y diseñar las condiciones organizacionales necesarias para que esa información pudiera convertirse en acciones.
+{% include contribution.html %}
 
 </section>
 
@@ -221,7 +249,7 @@ El blueprint hizo visible lo que pasaba detrás de la relación con el cliente. 
 <section id="arquitectura" markdown="1">
 ## De los hallazgos al diseño del servicio
 
-A partir del diagnóstico, trabajé en el diseño de un modelo que conectara los momentos de escucha con los procesos de gestión interna. La propuesta contempló:
+A partir del diagnóstico se diseñó un modelo que conectara los momentos de escucha con los procesos de gestión interna. La propuesta contempló:
 
 - una encuesta breve, con indicadores comparables y preguntas adaptadas al tipo de interlocutor;
 - criterios para definir cuándo y a quién consultar;
@@ -256,7 +284,7 @@ El sistema separa **dos tipos de escucha**, que responden preguntas distintas, y
 <section id="instrumentos" markdown="1">
 ## Instrumentos
 
-La encuesta tenía que servir a dos públicos del cliente que evalúan cosas distintas: quien decide la contratación y quien trabaja día a día con el equipo. Por eso armé **una estructura común con una pregunta que cambia según el rol**.
+La encuesta tenía que servir a dos públicos del cliente que evalúan cosas distintas: quien decide la contratación y quien trabaja día a día con el equipo. Por eso se armó **una estructura común con una pregunta que cambia según el rol**.
 
 <figure class="artifact" aria-labelledby="e5-t">
 {% include artifact-head.html id="e5" kind="reconstruction" title="Encuesta CSAT por rol" question="¿Cómo comparar entre cuentas y, a la vez, escuchar a perfiles que valoran cosas distintas?" %}
@@ -354,7 +382,7 @@ Los criterios de clasificación permiten que todo el feedback se lea de la misma
 <section id="automatizacion" markdown="1">
 ## Automatización y tableros
 
-Para que el sistema no dependiera de la memoria de las personas, diseñé un workflow automatizado sobre las herramientas que la organización ya usaba: formularios, planillas, el gestor de proyectos y el CRM, conectados por un único script. Cinco criterios ordenaron el diseño:
+Para que el sistema no dependiera de la memoria de las personas, se diseñó un workflow automatizado sobre las herramientas que la organización ya usaba: formularios, planillas, el gestor de proyectos y el CRM, conectados por un único script. Cinco criterios ordenaron el diseño:
 
 1. **Un dato se carga una sola vez, en un solo lugar.** Cada dato tiene una fuente de verdad y un responsable.
 2. **Las fechas disparan las tareas.** Mediciones, seguimientos y cierres se calculan desde las fechas del servicio.
@@ -429,6 +457,12 @@ Un modelo más exhaustivo permitiría obtener información en distintos momentos
 
 </section>
 
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
+</section>
+
 <section id="resultados" markdown="1">
 ## Resultados y estado del proyecto
 
@@ -451,8 +485,6 @@ Se avanzó en el diseño del MVP, los instrumentos de medición, la distribució
 
 <section id="reflexion" markdown="1">
 ## Reflexión profesional
-
-Este proyecto muestra por qué considero que investigar una experiencia implica comprender también el sistema que la sostiene.
 
 Una encuesta puede generar información valiosa, pero no garantiza que una organización pueda interpretarla y actuar sobre ella. Diseñar las condiciones para que eso suceda fue tan importante como definir qué medir.
 

@@ -1,0 +1,11 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<div class="delivery">
+  <div>
+    <h3>{{ t.delivery.deliverables }}</h3>
+    <ul class="delivery__list">{%- for i in page.deliverables %}<li>{{ i }}</li>{%- endfor %}</ul>
+  </div>
+  <div>
+    <h3>{{ page.recs_title | default: t.delivery.recommendations }}</h3>
+    <ol class="delivery__recs">{%- for i in page.recommendations %}<li>{{ i }}</li>{%- endfor %}</ol>
+  </div>
+</div>

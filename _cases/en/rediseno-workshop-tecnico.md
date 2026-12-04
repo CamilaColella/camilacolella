@@ -27,6 +27,31 @@ summary:
   contribution: I diagnosed the interpretation gap, did short desk research on change management, dependency mapping and facilitation, and redesigned the framing, language, activities and outputs.
   method: Analysis of the audience and the previous session, desk research in practitioner sources (change management, agile IT teams, facilitation) and a redesign with matrices and structured rounds.
   outcome: "Methodological and communication proposal adapted to a technical audience. Its effect on the session requires validation."
+arc:
+  start: "An alignment session that the technical audience saw as abstract and unrelated to their work."
+  question: "What has to change in the framing, language and activities for technical teams to see the session as useful?"
+  deliverable: "Language translation matrix, reframing, activities by area, cross-impact matrix and a proposal for readiness, owners and follow-up."
+  recommendation: "Present the session through the problems it helps solve, with tangible outputs and activities that limit the weight of hierarchy."
+contribution:
+  mine:
+    - "I analyzed the proposal from the technical audience’s point of view and identified the interpretation gap."
+    - "I ran a short desk research on change management, dependency mapping and facilitation."
+    - "I reworked the framing, objectives and language of the proposal."
+    - "I redesigned the activities by area and defined the session outputs."
+    - "I proposed that the internal sponsor open and close the session."
+  team: []
+deliverables:
+  - "Language translation matrix"
+  - "Reframed objectives"
+  - "Agenda and activities by area"
+  - "Cross-impact matrix"
+  - "Readiness traffic light, owners and follow-up cadence"
+recommendations:
+  - "Explain what the session is for in operational terms: predictability, risks and dependencies."
+  - "Use practices IT teams already know, such as dependency mapping."
+  - "Start with brief individual work and rounds by area to limit the weight of hierarchy."
+  - "Park long technical debates and move them to dedicated sessions."
+  - "Validate the new framing with two or three technical leads before the session."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
@@ -35,6 +60,7 @@ toc:
   - { id: before-after, label: "Before and after" }
   - { id: activities, label: "Redesigned activities" }
   - { id: outputs, label: "Outputs and agreements" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Outcome and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [workshop-ejecutivo-ia, laboratorio-cocreacion, discovery-banca]
@@ -56,7 +82,7 @@ The initial proposal struggled to convey its usefulness to a mainly technical au
 
 I analyzed the proposal from the audience’s point of view, identifying possible differences between the facilitation team’s intent and how technical profiles would interpret it. Based on that analysis, I reworked the framing, the objectives and how the activities were communicated, supported by a short desk research on change management, IT teams and facilitation.
 
-My goal was to keep the methodological purpose of the session while adapting how it was presented and connected to the teams’ needs.
+{% include contribution.html %}
 
 </section>
 
@@ -223,8 +249,14 @@ The expected result was a shared record of dependencies, implementation conditio
 - technical topics routed to specific forums;
 - follow-up cadence.
 
-I also proposed that the **internal sponsor** open and close the session, without monopolizing it, so that the space was backed by the organization as well as the consultancy.
+The proposal also had the **internal sponsor** open and close the session, without monopolizing it, so that the space was backed by the organization as well as the consultancy.
 
+</section>
+
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
 </section>
 
 <section id="results" markdown="1">
@@ -249,7 +281,7 @@ The available documentation supports the diagnosis and the redesign of the propo
 <section id="reflection" markdown="1">
 ## Professional reflection
 
-For me, a methodology is worth as much as its ability to respond to a problem and be understood by the people who need to take part. Adapting language, formats and expected outcomes is a central part of designing a collaborative experience.
+A methodology is worth as much as its ability to respond to a problem and be understood by the people who need to take part. Adapting language, formats and expected outcomes is a central part of designing a collaborative experience.
 
 In this case, the contribution was to read a communication problem as an opportunity to revisit the design of the session. The diagnosis relied on one previous session and on practice sources; with more time, I would have validated the new framing with two or three technical leads beforehand.
 

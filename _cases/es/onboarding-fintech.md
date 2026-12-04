@@ -21,14 +21,42 @@ methods:
   - { icon: interview, label: "Entrevistas" }
   - { icon: test, label: "Tests moderados con think-aloud" }
   - { icon: benchmark, label: "Benchmark" }
-status_type: decision
-status_label: "Mejoras priorizadas · métricas de seguimiento definidas"
+status_type: measured
+status_label: "+59% de retención post-onboarding tras las mejoras"
 summary:
   problem: El funnel de alta mostraba interrupciones en pasos clave, sobre todo en la validación de identidad, sin una explicación de sus causas.
   decision: Qué cambios priorizar en el onboarding y cómo medir si funcionaban.
   contribution: Diseñé y lideré la investigación, crucé datos cuantitativos y cualitativos, formulé hipótesis de mejora y definí métricas y tableros de seguimiento.
   method: Análisis de funnel para ubicar dónde se cortaba el alta, entrevistas para entender por qué y tests moderados con think-aloud para observar el comportamiento, y un benchmark para separar regulación de decisiones de producto. Por separado, ninguno explicaba el abandono.
-  outcome: "Mejoras priorizadas en la comunicación de requisitos, el tratamiento de errores y el progreso del flujo, con métricas de seguimiento definidas. El resultado de retención se publicará cuando esté verificado."
+  outcome: "Mejoras priorizadas en la comunicación de requisitos, el tratamiento de errores y el progreso del flujo, con métricas de seguimiento definidas. Después de implementarlas, la retención post-onboarding aumentó un 59%."
+arc:
+  start: "Entender por qué una parte de las personas abandonaba el alta, a partir de interrupciones visibles en el funnel."
+  question: "¿Qué condiciones del flujo inciden en la continuidad del proceso y qué cambios conviene priorizar?"
+  deliverable: "Hallazgos triangulados, hipótesis de mejora, criterios de copy y estados, métricas de éxito y tableros de seguimiento."
+  recommendation: "Priorizar mejoras en la comunicación de requisitos, el tratamiento de errores y la visibilidad del progreso, y medir cada cambio."
+contribution:
+  mine:
+    - "Diseñé y conduje la investigación: análisis de funnel, entrevistas y pruebas moderadas de usabilidad."
+    - "Crucé las señales del funnel con la evidencia cualitativa y armé el benchmark y el mapa de experiencia."
+    - "Formulé hipótesis de mejora y vinculé cada una con una métrica principal y una de control."
+    - "Armé tableros de seguimiento en Tableau y Looker Studio."
+  team:
+    - "Con Producto y Diseño se tradujeron las fricciones en criterios de priorización."
+    - "Diseño e Ingeniería implementaron las mejoras. Los wireframes de esta página son ilustraciones, no las pantallas finales."
+  decided: "Producto, que priorizó los cambios."
+deliverables:
+  - "Análisis del funnel de alta"
+  - "Benchmark y mapa de experiencia"
+  - "Hallazgos triangulados en tres dimensiones: confianza, recuperación y progreso"
+  - "Hipótesis de mejora con métricas principales y de control"
+  - "Criterios de copy y estados para errores y progreso"
+  - "Tableros de seguimiento en Tableau y Looker Studio"
+recommendations:
+  - "Explicar el propósito y el contexto de cada solicitud de datos personales."
+  - "Incorporar mensajes de error específicos, con alternativas de recuperación."
+  - "Hacer visible el progreso y anticipar el esfuerzo que falta."
+  - "Priorizar las intervenciones según su relación con el abandono observado."
+  - "Medir cada cambio con una métrica principal y una de control."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
@@ -38,6 +66,7 @@ toc:
   - { id: hallazgos, label: "Hallazgos" }
   - { id: diseno, label: "De hallazgos a diseño" }
   - { id: medicion, label: "Hipótesis y medición" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultados y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [back-office-validacion, research-ops, app-productores]
@@ -61,9 +90,7 @@ Los datos del funnel permitían reconocer momentos críticos del recorrido, pero
 
 Diseñé y conduje una investigación que integró métodos cualitativos y cuantitativos para comprender el comportamiento durante el onboarding.
 
-Trabajé con los equipos de Producto y Diseño para conectar las fricciones identificadas con hipótesis de mejora, criterios de priorización y métricas de seguimiento, y armé tableros de seguimiento en Tableau y Looker Studio.
-
-Además de detectar problemas de usabilidad, buscaba comprender de qué manera las condiciones del flujo podían incidir en la continuidad del proceso. Producto priorizó los cambios y Diseño e Ingeniería implementaron las mejoras; los wireframes de esta página son ilustraciones, no las pantallas finales.
+{% include contribution.html %}
 
 </section>
 
@@ -102,7 +129,7 @@ Además de detectar problemas de usabilidad, buscaba comprender de qué manera l
 <section id="triangulacion" markdown="1">
 ## Triangulación
 
-Tomé una señal del funnel como hallazgo solo cuando las entrevistas y los tests la explicaban de la misma manera.
+Una señal del funnel se tomó como hallazgo solo cuando las entrevistas y los tests la explicaban de la misma manera.
 
 <figure class="artifact" aria-labelledby="o2-t">
 {% include artifact-head.html id="o2" kind="reconstruction" title="Matriz de triangulación: del dato a la hipótesis" question="¿Qué explicación sostenían a la vez los datos, las entrevistas y la observación?" %}
@@ -286,6 +313,12 @@ Para que las mejoras pudieran evaluarse, cada hipótesis se vinculó con una mé
 </figure>
 </section>
 
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
+</section>
+
 <section id="resultados" markdown="1">
 ## Resultados
 
@@ -294,12 +327,13 @@ La investigación orientó la priorización de mejoras relacionadas con la comun
 También contribuyó a establecer criterios para monitorear el comportamiento de los usuarios y evaluar la evolución de las intervenciones mediante métricas de producto.
 
 <ul class="outcomes">
+<li>{% include status.html type="measured" %}<p>La retención post-onboarding aumentó un 59% después de implementar las mejoras priorizadas. Es un resultado del producto en el que intervinieron Producto, Diseño e Ingeniería; la investigación orientó qué mejorar y cómo medirlo.</p></li>
 <li>{% include status.html type="decision" %}<p>El equipo priorizó mejoras de claridad, confianza, recuperación de errores y visibilidad del progreso en el alta.</p></li>
 <li>{% include status.html type="delivered" %}<p>Hallazgos triangulados, hipótesis de mejora, criterios de copy y estados, métricas de éxito y tableros de seguimiento en Tableau y Looker Studio.</p></li>
 </ul>
 <h3 class="next-steps">Qué queda por validar</h3>
 <ul>
-<li>Hay un resultado de retención reportado tras las mejoras. Se publicará cuando estén verificadas su definición, cohorte, período, fuente y la parte atribuible a esta investigación.</li>
+<li>El aumento corresponde al conjunto de mejoras: no se aisló cuánto aporta cada cambio por separado.</li>
 </ul>
 
 </section>
@@ -309,6 +343,6 @@ También contribuyó a establecer criterios para monitorear el comportamiento de
 
 En productos regulados, mejorar la experiencia no siempre significa eliminar pasos. En ocasiones, la oportunidad está en reducir la incertidumbre asociada a requisitos que no pueden suprimirse.
 
-Este proyecto fortaleció mi interés por integrar investigación cualitativa y analítica de comportamiento para comprender cómo se construye una experiencia de producto. Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total; por eso el estudio cerró con hipótesis para medir después de cada cambio.
+Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total; por eso el estudio cerró con hipótesis para medir después de cada cambio.
 
 </section>

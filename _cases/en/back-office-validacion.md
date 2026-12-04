@@ -26,6 +26,30 @@ summary:
   contribution: I took part in designing and building the back office for reviewers and in designing and planning manual review flows, with IT, Product and Support.
   method: Operational process mapping, user flows, definition of states and transitions, and exception cases. My earlier experience as an onboarding agent gave me first-hand knowledge of the task.
   outcome: "Internal tool and manual review flows designed together with Technology and Product."
+arc:
+  start: "Sign-up applications that needed manual review, without a clear process or tool."
+  question: "How should an application’s path, states and exceptions be organized so it can be reviewed without losing traceability?"
+  deliverable: "Contribution to the design of the reviewers’ back office and the manual review flows."
+  recommendation: "Define explicit states, with a trigger and an owner for each transition, and handle exceptions within the main flow."
+  rec_label: "Design principle"
+contribution:
+  mine:
+    - "I brought knowledge of the task from my experience as an onboarding agent."
+    - "I took part in designing and building the back office for reviewers."
+    - "I took part in designing and planning the manual review flows, their states and their exceptions."
+  team:
+    - "The tool was designed and built together with IT, Product and Support."
+deliverables:
+  - "Manual review flow"
+  - "Application states and transitions"
+  - "Exception handling"
+  - "Back office for reviewers, built with IT and Product"
+recommendations:
+  - "Define explicit states so no application is left unresolved."
+  - "Give each transition a trigger and an owner."
+  - "Handle exceptions within the main flow."
+  - "Show in the tool the information needed to decide, and record the decision without extra steps."
+recs_title: "Design principles"
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
@@ -33,7 +57,8 @@ toc:
   - { id: states, label: "States and transitions" }
   - { id: exceptions, label: "Alternative cases" }
   - { id: interface, label: "Architecture and interface" }
-  - { id: perspective, label: "A perspective of my own" }
+  - { id: perspective, label: "What operational experience brought" }
+  - { id: delivery, label: "Deliverables and design principles" }
   - { id: results, label: "Outcome and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [onboarding-fintech, sistema-escucha-b2b, research-ops]
@@ -52,6 +77,8 @@ When certain applications require manual review, people’s experience depends a
 ## My contribution
 
 Drawing on my onboarding experience, I worked with the Technology and Product teams on building a back office to manage verification requests. My knowledge of the operation let me contribute information about the reviewers’ needs, the situations they had to resolve and the specifics of manual review. I also helped define the workflows for those tasks.
+
+{% include contribution.html %}
 
 <h3>Scope</h3>
 <ul><li>It was a three-month role, in 2022, at the start of my career. It is not a formal UX research project or one led from a senior position.</li><li>The flows and wireframes on this page are illustrative reconstructions with fictitious data: they do not reproduce internal validation rules, controls or original screens.</li></ul>
@@ -184,17 +211,23 @@ The tool had to fit the task: find the next case, have the information needed to
 </section>
 
 <section id="perspective" markdown="1">
-## A perspective I brought into my practice
+## What operational experience brought
 
-Working in operations helped me understand that the needs of the people working inside an organization are also part of a product’s experience. Internal tools, the allocation of responsibilities and how processes are organized can affect the quality of service end users receive.
+Operational experience showed that the needs of the people working inside an organization are also part of a product’s experience. Internal tools, the allocation of responsibilities and how processes are organized can affect the quality of service end users receive.
 
-This experience sparked my interest in product design and in understanding the processes that keep products running.
+It was the starting point of an interest in product design and in the processes that keep products running.
+</section>
+
+<section id="delivery" markdown="1">
+## Deliverables and design principles
+
+{% include delivery.html %}
 </section>
 
 <section id="results" markdown="1">
 ## Outcome and scope
 
-I took part in developing an internal tool and designing manual review flows together with the teams responsible for implementing them. The experience was a first approach to process design based on direct knowledge of operational needs.
+An internal tool was developed and manual review flows were designed together with the teams responsible for implementing them. The experience was a first approach to process design based on direct knowledge of operational needs.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Contribution to designing and building the back office and to planning manual verification flows, with IT, Product and Support.</p></li>
@@ -209,7 +242,7 @@ I took part in developing an internal tool and designing manual review flows tog
 <section id="reflection" markdown="1">
 ## Professional reflection
 
-My time in operations still shapes how I approach research. When I analyze an experience, I want to understand what happens in front of the interface and also the processes, decisions and tools that make that interaction possible. This perspective later evolved into my UX Research and Service Design practice.
+Operational experience still shapes the approach to research: beyond what happens in front of the interface, it matters to understand the processes, decisions and tools that make that interaction possible.
 
 Today I would add validation with reviewers using prototypes and a log of time per status to measure where applications pile up.
 

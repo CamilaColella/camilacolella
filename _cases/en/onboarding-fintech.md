@@ -21,14 +21,42 @@ methods:
   - { icon: interview, label: "Interviews" }
   - { icon: test, label: "Moderated think-aloud tests" }
   - { icon: benchmark, label: "Benchmark" }
-status_type: decision
-status_label: "Improvements prioritized · tracking metrics defined"
+status_type: measured
+status_label: "+59% post-onboarding retention after the improvements"
 summary:
   problem: The sign-up funnel showed drop-offs at key steps, especially identity verification, with no explanation of their causes.
   decision: Which onboarding changes to prioritize and how to measure whether they worked.
   contribution: I designed and led the research, combined quantitative and qualitative data, formulated improvement hypotheses and defined metrics and tracking dashboards.
   method: Funnel analysis to find where sign-up broke down, interviews to understand why, moderated think-aloud tests to observe behavior, and a benchmark to separate regulation from product choices. None of them explained drop-off on its own.
-  outcome: "Improvements prioritized in how requirements are communicated, how errors are handled and how progress is shown, with tracking metrics defined. The retention result will be published once verified."
+  outcome: "Improvements prioritized in how requirements are communicated, how errors are handled and how progress is shown, with tracking metrics defined. After they were implemented, post-onboarding retention increased by 59%."
+arc:
+  start: "Understand why some people dropped out of sign-up, based on visible breaks in the funnel."
+  question: "Which conditions of the flow affect whether people complete it, and which changes should be prioritized?"
+  deliverable: "Triangulated findings, improvement hypotheses, copy and state criteria, success metrics and tracking dashboards."
+  recommendation: "Prioritize improvements to how requirements are explained, how errors are handled and how progress is shown, and measure each change."
+contribution:
+  mine:
+    - "I designed and ran the research: funnel analysis, interviews and moderated usability tests."
+    - "I cross-checked funnel signals against qualitative evidence and built the benchmark and the experience map."
+    - "I wrote improvement hypotheses and tied each one to a primary metric and a guardrail metric."
+    - "I built tracking dashboards in Tableau and Looker Studio."
+  team:
+    - "With Product and Design, the friction points were turned into prioritization criteria."
+    - "Design and Engineering implemented the improvements. The wireframes on this page are illustrations, not the final screens."
+  decided: "Product, which prioritized the changes."
+deliverables:
+  - "Sign-up funnel analysis"
+  - "Benchmark and experience map"
+  - "Findings triangulated in three dimensions: trust, recovery and progress"
+  - "Improvement hypotheses with primary and guardrail metrics"
+  - "Copy and state criteria for errors and progress"
+  - "Tracking dashboards in Tableau and Looker Studio"
+recommendations:
+  - "Explain the purpose and context of every request for personal data."
+  - "Add specific error messages with recovery options."
+  - "Make progress visible and set expectations about the remaining effort."
+  - "Prioritize interventions by their relationship with observed drop-off."
+  - "Measure each change with a primary metric and a guardrail metric."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
@@ -38,6 +66,7 @@ toc:
   - { id: findings, label: "Findings" }
   - { id: design, label: "From findings to design" }
   - { id: measurement, label: "Hypotheses and measurement" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Results and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [back-office-validacion, research-ops, app-productores]
@@ -61,9 +90,7 @@ Funnel data showed the critical moments of the journey, but it needed to be comp
 
 I designed and led research that combined qualitative and quantitative methods to understand behavior during onboarding.
 
-I worked with the Product and Design teams to connect the friction points identified with improvement hypotheses, prioritization criteria and tracking metrics, and I built tracking dashboards in Tableau and Looker Studio.
-
-Besides detecting usability issues, I wanted to understand how the conditions of the flow could affect whether people continued the process. Product prioritized the changes and Design and Engineering implemented them; the wireframes on this page are illustrations, not the final screens.
+{% include contribution.html %}
 
 </section>
 
@@ -286,6 +313,12 @@ So the improvements could be evaluated, each hypothesis was tied to a primary me
 </figure>
 </section>
 
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
+</section>
+
 <section id="results" markdown="1">
 ## Results
 
@@ -294,12 +327,13 @@ The research guided the prioritization of improvements related to how requiremen
 It also helped set criteria to monitor user behavior and evaluate how the changes performed through product metrics.
 
 <ul class="outcomes">
+<li>{% include status.html type="measured" %}<p>Post-onboarding retention increased by 59% after the prioritized improvements were implemented. It is a product result involving Product, Design and Engineering; the research guided what to improve and how to measure it.</p></li>
 <li>{% include status.html type="decision" %}<p>The team prioritized improvements in clarity, trust, error recovery and progress visibility during sign-up.</p></li>
 <li>{% include status.html type="delivered" %}<p>Triangulated findings, benchmark and experience map, improvement hypotheses, copy and state criteria, success metrics and tracking dashboards in Tableau and Looker Studio.</p></li>
 </ul>
 <h3 class="next-steps">What remains to be validated</h3>
 <ul>
-<li>A retention result was reported after the improvements. It will be published once its definition, cohort, period, source and the share attributable to this research are verified.</li>
+<li>The increase reflects the set of improvements as a whole: the contribution of each individual change was not isolated.</li>
 </ul>
 
 </section>
@@ -309,6 +343,6 @@ It also helped set criteria to monitor user behavior and evaluate how the change
 
 In regulated products, improving the experience doesn’t always mean removing steps. Sometimes the opportunity lies in reducing the uncertainty around requirements that cannot be removed.
 
-This project strengthened my interest in combining qualitative research and behavioral analytics to understand how a product experience is built. Qualitative findings explain mechanisms but cannot estimate how much each friction point contributes to total drop-off, which is why the study closed with hypotheses to measure after each change.
+Qualitative findings explain mechanisms but cannot estimate how much each friction point contributes to total drop-off, which is why the study closed with hypotheses to measure after each change.
 
 </section>

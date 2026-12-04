@@ -43,6 +43,19 @@ es:
     contribution: Mi contribución
     method: Método y por qué
     outcome: Resultado
+  arc:
+    title: Recorrido del caso
+    start: Punto de partida
+    question: Pregunta de investigación
+    deliverable: Entregable final
+    recommendation: Recomendación
+  contrib:
+    mine: Mi aporte específico
+    team: Trabajo con el equipo
+    decided: "Quién decidió:"
+  delivery:
+    deliverables: Entregables
+    recommendations: Recomendaciones
   provenance_title: Procedencia del material
   filter:
     legend: Filtrar por capacidad
@@ -127,6 +140,19 @@ en:
     contribution: My contribution
     method: Method and rationale
     outcome: Outcome
+  arc:
+    title: Case at a glance
+    start: Starting point
+    question: Research question
+    deliverable: Final deliverable
+    recommendation: Recommendation
+  contrib:
+    mine: My specific contribution
+    team: Work with the team
+    decided: "Who decided:"
+  delivery:
+    deliverables: Deliverables
+    recommendations: Recommendations
   provenance_title: Provenance of the material
   filter:
     legend: Filter by capability

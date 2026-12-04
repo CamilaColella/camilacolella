@@ -26,6 +26,30 @@ summary:
   contribution: Participé en el diseño y desarrollo del back office para validadores y en el diseño y planificación de los flujos de validación manual, en colaboración con IT, Producto y Soporte.
   method: Mapeo del proceso operativo, user flows, definición de estados y transiciones, y casos de excepción. Mi experiencia previa como agente de onboarding aportó conocimiento directo de la tarea.
   outcome: "Herramienta interna y flujos de validación manual diseñados junto con Tecnología y Producto."
+arc:
+  start: "Solicitudes de alta que requerían revisión manual, sin un circuito ni una herramienta claros."
+  question: "¿Cómo organizar el recorrido de una solicitud, sus estados y sus excepciones para revisarla sin perder trazabilidad?"
+  deliverable: "Contribución al diseño del back office para validadores y a los flujos de validación manual."
+  recommendation: "Definir estados explícitos, con un disparador y un responsable para cada transición, y tratar las excepciones dentro del flujo principal."
+  rec_label: "Criterio de diseño"
+contribution:
+  mine:
+    - "Aporté el conocimiento de la tarea desde mi experiencia como agente de onboarding."
+    - "Participé en el diseño y desarrollo del back office para validadores."
+    - "Participé en el diseño y la planificación de los flujos de validación manual, sus estados y sus excepciones."
+  team:
+    - "La herramienta se diseñó y desarrolló junto con IT, Producto y Soporte."
+deliverables:
+  - "Flujo de revisión manual"
+  - "Estados y transiciones de una solicitud"
+  - "Tratamiento de excepciones"
+  - "Back office para validadores, desarrollado con IT y Producto"
+recommendations:
+  - "Definir estados explícitos para que ninguna solicitud quede sin resolver."
+  - "Asignar a cada transición un disparador y un responsable."
+  - "Tratar las excepciones dentro del flujo principal."
+  - "Mostrar en la herramienta la información necesaria para decidir y registrar la decisión sin pasos extra."
+recs_title: "Criterios de diseño"
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
@@ -33,7 +57,8 @@ toc:
   - { id: estados, label: "Estados y transiciones" }
   - { id: excepciones, label: "Casos alternativos" }
   - { id: interfaz, label: "Arquitectura e interfaz" }
-  - { id: perspectiva, label: "Una perspectiva propia" }
+  - { id: perspectiva, label: "Qué aportó la experiencia operativa" }
+  - { id: entrega, label: "Entregables y criterios de diseño" }
   - { id: resultados, label: "Resultado y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [onboarding-fintech, sistema-escucha-b2b, research-ops]
@@ -52,6 +77,8 @@ Cuando determinadas solicitudes requieren una evaluación manual, la experiencia
 ## Mi contribución
 
 Desde mi experiencia en onboarding, colaboré con los equipos de Tecnología y Producto en el desarrollo de un back office para la gestión de solicitudes de validación. Mi conocimiento de la operación me permitió aportar información sobre las necesidades de los colaboradores, las situaciones que debían resolver y las particularidades de los procesos de revisión manual. También participé en la definición de los flujos de trabajo asociados a esas tareas.
+
+{% include contribution.html %}
 
 <h3>Alcance</h3>
 <ul><li>Fue un rol de tres meses, en 2022, en el inicio de mi carrera. No es una investigación formal de UX ni un proyecto liderado desde una posición senior.</li><li>Los flujos y wireframes de esta página son reconstrucciones ilustrativas con datos ficticios: no reproducen reglas internas de validación, controles ni pantallas originales.</li></ul>
@@ -184,17 +211,23 @@ La herramienta debía responder a la tarea: encontrar el próximo caso, tener a 
 </section>
 
 <section id="perspectiva" markdown="1">
-## Una perspectiva que incorporé a mi práctica
+## Qué aportó la experiencia operativa
 
-El contacto con las operaciones me permitió comprender que las necesidades de las personas que trabajan dentro de una organización también forman parte de la experiencia de un producto. Las herramientas internas, la distribución de responsabilidades y la organización de los procesos pueden incidir en la calidad del servicio que reciben los usuarios finales.
+La experiencia operativa mostró que las necesidades de las personas que trabajan dentro de una organización también forman parte de la experiencia de un producto. Las herramientas internas, la distribución de responsabilidades y la organización de los procesos pueden incidir en la calidad del servicio que reciben los usuarios finales.
 
-Esta experiencia despertó mi interés por el diseño de productos y por la comprensión de los procesos que sostienen su funcionamiento.
+Fue el punto de partida del interés por el diseño de productos y por los procesos que sostienen su funcionamiento.
+</section>
+
+<section id="entrega" markdown="1">
+## Entregables y criterios de diseño
+
+{% include delivery.html %}
 </section>
 
 <section id="resultados" markdown="1">
 ## Resultado y alcance
 
-Participé en el desarrollo de una herramienta interna y en el diseño de flujos de validación manual junto con los equipos responsables de su implementación. La experiencia fue una primera aproximación al diseño de procesos desde el conocimiento directo de las necesidades operativas.
+Se desarrolló una herramienta interna y se diseñaron flujos de validación manual junto con los equipos responsables de su implementación. La experiencia fue una primera aproximación al diseño de procesos desde el conocimiento directo de las necesidades operativas.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Contribución al diseño y desarrollo del back office y a la planificación de los flujos de validación manual, junto a IT, Producto y Soporte.</p></li>
@@ -209,7 +242,7 @@ Participé en el desarrollo de una herramienta interna y en el diseño de flujos
 <section id="reflexion" markdown="1">
 ## Reflexión profesional
 
-Mi recorrido por la operación sigue influyendo en mi manera de abordar la investigación. Cuando analizo una experiencia, me interesa comprender lo que ocurre frente a la interfaz y también los procesos, decisiones y herramientas que hacen posible esa interacción. Esta perspectiva evolucionó después hacia mi práctica de UX Research y Service Design.
+La experiencia en la operación sigue presente en la forma de abordar la investigación: además de lo que ocurre frente a la interfaz, importa entender los procesos, decisiones y herramientas que hacen posible esa interacción.
 
 Hoy sumaría una validación con validadores sobre prototipos y un registro de tiempos por estado para medir dónde se acumulan las solicitudes.
 

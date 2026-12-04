@@ -27,6 +27,31 @@ summary:
   contribution: Diagnostiqué la brecha de interpretación, hice un mini desk research sobre gestión del cambio, dependency mapping y facilitación, y rediseñé encuadre, lenguaje, dinámicas y outputs.
   method: Análisis de la audiencia y de la sesión previa, desk research en fuentes de práctica (gestión del cambio, equipos IT ágiles, facilitación) y rediseño con matrices y rondas estructuradas.
   outcome: "Propuesta metodológica y comunicacional adaptada a una audiencia técnica. Su efecto en la sesión requiere validación."
+arc:
+  start: "Una sesión de alineamiento que la audiencia técnica percibía como abstracta y ajena a su trabajo."
+  question: "¿Qué tiene que cambiar en el encuadre, el lenguaje y las dinámicas para que los equipos técnicos reconozcan la utilidad de la sesión?"
+  deliverable: "Matriz de traducción del lenguaje, reencuadre, dinámicas por área, matriz de impacto cruzado y propuesta de readiness, responsables y seguimiento."
+  recommendation: "Presentar la sesión por los problemas que ayuda a resolver, con outputs tangibles y dinámicas que limiten el peso de las jerarquías."
+contribution:
+  mine:
+    - "Analicé la propuesta desde la perspectiva de la audiencia técnica e identifiqué la brecha de interpretación."
+    - "Hice un mini desk research sobre gestión del cambio, dependency mapping y facilitación."
+    - "Reformulé el encuadre, los objetivos y el lenguaje de la propuesta."
+    - "Rediseñé las dinámicas por área y definí los outputs de la sesión."
+    - "Propuse que el sponsor interno abriera y cerrara la sesión."
+  team: []
+deliverables:
+  - "Matriz de traducción del lenguaje"
+  - "Reencuadre de objetivos"
+  - "Agenda y dinámicas por área"
+  - "Matriz de impacto cruzado"
+  - "Semáforo de readiness, responsables y cadencia de seguimiento"
+recommendations:
+  - "Explicar el para qué de la sesión en términos operativos: previsibilidad, riesgos y dependencias."
+  - "Usar prácticas conocidas por los equipos IT, como el dependency mapping."
+  - "Empezar con trabajo individual breve y rondas por área para limitar el peso de las jerarquías."
+  - "Estacionar los debates técnicos extensos y derivarlos a instancias específicas."
+  - "Validar el nuevo encuadre con dos o tres referentes técnicos antes de la sesión."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
@@ -35,6 +60,7 @@ toc:
   - { id: antes-despues, label: "Antes y después" }
   - { id: dinamicas, label: "Dinámicas rediseñadas" }
   - { id: outputs, label: "Outputs y acuerdos" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultado y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [workshop-ejecutivo-ia, laboratorio-cocreacion, discovery-banca]
@@ -56,7 +82,7 @@ La propuesta inicial encontró dificultades para transmitir su utilidad a una au
 
 Analicé la propuesta desde la perspectiva de sus destinatarios, identificando posibles diferencias entre la intención del equipo facilitador y la interpretación de los perfiles técnicos. A partir de ese análisis, trabajé en la reformulación del encuadre, los objetivos y la comunicación de las dinámicas, con un mini desk research sobre gestión del cambio, equipos IT y facilitación.
 
-Mi objetivo fue conservar el propósito metodológico de la intervención, adaptando la forma en que se presentaba y se vinculaba con las necesidades de los equipos.
+{% include contribution.html %}
 
 </section>
 
@@ -223,8 +249,14 @@ El resultado esperado era un registro compartido de dependencias, condiciones de
 - temas técnicos derivados a instancias específicas;
 - cadencia de seguimiento.
 
-También propuse que el **sponsor interno** abriera y cerrara la sesión, sin monopolizarla, para que el espacio tuviera el respaldo de la organización además del de la consultora.
+También se propuso que el **sponsor interno** abriera y cerrara la sesión, sin monopolizarla, para que el espacio tuviera el respaldo de la organización además del de la consultora.
 
+</section>
+
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
 </section>
 
 <section id="resultados" markdown="1">
@@ -249,7 +281,7 @@ La documentación disponible permite acreditar el diagnóstico y el rediseño de
 <section id="reflexion" markdown="1">
 ## Reflexión profesional
 
-Para mí, una metodología vale en la medida en que responde a un problema y resulta comprensible para quienes deben participar. La adaptación del lenguaje, los formatos y los resultados esperados es una parte central del diseño de una experiencia colaborativa.
+Una metodología vale en la medida en que responde a un problema y resulta comprensible para quienes deben participar. La adaptación del lenguaje, los formatos y los resultados esperados es una parte central del diseño de una experiencia colaborativa.
 
 En este caso, el aporte estuvo en interpretar una dificultad de comunicación como una oportunidad para revisar el diseño de la intervención. El diagnóstico se apoyó en la experiencia de una sesión y en fuentes de práctica; con más tiempo, habría validado el nuevo encuadre con dos o tres referentes técnicos antes de la sesión.
 

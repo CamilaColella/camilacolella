@@ -26,12 +26,37 @@ summary:
   contribution: I benchmarked offerings, contrasted sources with different evidential value, mapped buyer problems against existing capabilities and proposed a service architecture and a prioritization framework.
   method: A benchmark of published offerings and public cases, triangulation with the demand study and a problem–capability–deliverable map. Each source supports different inferences, and none alone proves profitable demand.
   outcome: "Criteria to assess service opportunities and positioning recommendations. Commercial validation is the next stage."
+arc:
+  start: "Turn the findings on roles and capabilities into value propositions for clients."
+  question: "Which needs can existing services address, which call for adjusting the positioning, and which need more evidence?"
+  deliverable: "Positioning benchmark, evidence matrix by source, map of problems, capabilities and deliverables, and prioritized recommendations."
+  recommendation: "Present the offering by problem and expected result, move forward with reversible adjustments and validate before investing in new capabilities."
+contribution:
+  mine:
+    - "I benchmarked value propositions, delivery models and public cases."
+    - "I built the evidence matrix: what each source helps understand and what it does not prove."
+    - "I mapped buyer problems against existing capabilities and proposed a service architecture."
+    - "I built the prioritization framework based on evidence and reversibility."
+  team: []
+  decided: "Leadership, which decides on the offering."
+deliverables:
+  - "Positioning and delivery model benchmark"
+  - "Evidence matrix by source"
+  - "Map of problems, capabilities and deliverables"
+  - "Decision framework based on evidence and reversibility"
+  - "Prioritized recommendations, with criteria for whether to move forward"
+recommendations:
+  - "Communicate services by problem, deliverable and expected result, keeping the identity of each discipline."
+  - "Run and measure reversible communication adjustments first."
+  - "Validate positioning and engagement-model hypotheses with buyers, including whether CX works as an entry point."
+  - "Hold off on structural investments or reskilling until there is data on demand, delivery capacity, costs and commercial terms."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
   - { id: sources, label: "Approach" }
   - { id: process, label: "Organizing by problem" }
   - { id: decision, label: "Assessing before investing" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Outcome and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [demanda-roles, laboratorio-cocreacion, gobernanza-ia]
@@ -53,7 +78,7 @@ The question moved beyond professional profiles alone to include a commercial an
 
 I carried out a comparative analysis of value propositions, delivery models and public cases of services related to research, design and experience. I also built criteria to contrast external signals with the capabilities and conditions needed to offer a service.
 
-My goal was to keep the visibility of a trend or a job title from being automatically read as a validated commercial opportunity.
+{% include contribution.html %}
 
 <h3>Out of scope</h3>
 <ul><li>Internal commercial data: contracts, pipeline, costs and margins.</li><li>The final decision on the offering, which belongs to leadership.</li><li>The names of the firms reviewed, which are omitted.</li></ul>
@@ -174,6 +199,12 @@ The prioritization criteria considered the client’s documented need, access to
 
 </section>
 
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
+</section>
+
 <section id="results" markdown="1">
 ## Outcome
 
@@ -196,7 +227,7 @@ It also established what additional information was needed to move toward broade
 <section id="reflection" markdown="1">
 ## Professional reflection
 
-Market research can help identify opportunities, but it doesn’t replace validating a value proposition. In consulting, I think it is important to connect observed needs with an organization’s real ability to respond to them.
+Market research can help identify opportunities, but it doesn’t replace validating a value proposition. In consulting, observed needs have to be connected with an organization’s real ability to respond to them.
 
 The value of the study lay in building a decision framework to move forward on lower-risk opportunities and keep open the questions that still required evidence.
 

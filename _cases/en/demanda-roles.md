@@ -27,6 +27,34 @@ summary:
   contribution: I designed the study, defined markets, searches and criteria, built the taxonomy and the coding of responsibilities, analyzed the data and documented the limits of inference.
   method: Purposive sampling of public job ads, deduplication, title normalization and coding of responsibilities. Coding the ad's content, not just its title, reveals overlaps between roles.
   outcome: "A functional reading of the capabilities in demand and recommendations to validate opportunities before making structural changes."
+arc:
+  start: "Identify emerging roles in UX, CX and Product and assess possible reskilling needs."
+  question: "Which responsibilities and capabilities sit behind each job title, and which of them justify organizational decisions?"
+  deliverable: "Research plan, job ad dataset with functional coding, title and responsibility matrices, and a report with findings and inference limits."
+  recommendation: "Keep the existing specialties and validate opportunities before making structural changes."
+contribution:
+  mine:
+    - "I designed the research plan and the four research strands, with their units of analysis."
+    - "I defined markets, searches and inclusion criteria, and set up the process to normalize, deduplicate and select job ads."
+    - "I proposed coding responsibilities as well as titles and built the function classification."
+    - "I analyzed the data, revised the coding criteria when they led to overly broad inferences and documented the limits of each source."
+    - "I wrote the findings and recommendations."
+  team:
+    - "The findings were summarized in an executive deck for leadership."
+  decided: "The consultancy’s leadership, on positioning and capabilities."
+deliverables:
+  - "Research plan with questions, units of analysis and limits"
+  - "Job ad selection pipeline and inclusion criteria"
+  - "Job ad dataset coded by title family and predominant function"
+  - "Title and responsibility matrices"
+  - "Report with three levels of evidence: observed data, interpretation and hypothesis"
+  - "Executive deck"
+recommendations:
+  - "Read demand through responsibilities and not only titles, because research and CX appear spread across other profiles."
+  - "Keep the existing specialties and assess how well they match market needs."
+  - "Do not turn hiring trends into commercial investments: a job opening does not show an intent to buy a service."
+  - "Validate opportunities before any reskilling or structural change."
+  - "Add internal data on capabilities, staffing, commercial demand and project results to answer the open questions."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
@@ -37,6 +65,7 @@ toc:
   - { id: analysis, label: "Analysis plan" }
   - { id: key-findings, label: "Findings" }
   - { id: inference, label: "Revisiting inferences" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Outcome and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [portfolio-comercial, gobernanza-ia, research-ops]
@@ -58,7 +87,7 @@ The challenge was to build evidence to distinguish between naming changes, shift
 
 I designed and carried out a research approach that combined different information sources, units of analysis and classification criteria.
 
-The work included writing the research plan, defining collection criteria, analyzing job descriptions, reviewing results, building matrices and drafting strategic recommendations. An important part of my contribution was revisiting the limits of the inferences as the research progressed.
+{% include contribution.html %}
 
 Sample sizes and specific internal results are not published for confidentiality reasons. The examples on this page are synthetic and do not represent real frequencies.
 
@@ -69,7 +98,7 @@ Sample sizes and specific internal results are not published for confidentiality
 
 The initial exploration showed that job titles did not always reveal the type of work being requested. Research responsibilities could appear in Product Design, Customer Experience or Product roles, and the same title could cover substantially different functions.
 
-So I reframed the analysis to distinguish between the declared professional family and the responsibilities identified in the job descriptions.
+So the analysis was reframed to distinguish between the declared professional family and the responsibilities identified in the job descriptions.
 
 <div class="table-scroll" role="region" aria-label="Example of functional coding" tabindex="0">
 <table class="matrix matrix--stack">
@@ -157,7 +186,7 @@ Postings went through a pipeline of retrieval, normalization, deduplication, sel
 <section id="coding" markdown="1">
 ## Coding responsibilities
 
-To do that, I separated **the title family from the predominant function**. The sequence shows how a synthetic ad is coded.
+To do that, the coding separates **the title family from the predominant function**. The sequence shows how a synthetic ad is coded.
 
 <figure class="artifact" aria-labelledby="m3-t">
 {% include artifact-head.html id="m3" kind="synthetic" title="Coding an ad, step by step" question="How do you go from an ad's text to a coded function?" %}
@@ -235,9 +264,9 @@ To do that, I separated **the title family from the predominant function**. The 
 </section>
 
 <section id="inference" markdown="1">
-## Revisiting my own inferences
+## Revisiting the inferences
 
-During the research I found situations where the initial categories could lead to overly broad interpretations. For example, a mention of usability in a job description did not necessarily mean the role included direct research with participants.
+During the research, situations came up where the initial categories could lead to overly broad interpretations. For example, a mention of usability in a job description did not necessarily mean the role included direct research with participants.
 
 Revising the coding criteria made it possible to separate broad textual indicators from more specific research responsibilities. Sample limitations, ambiguous cases and differences between collection strategies were also reviewed. The synthesis separates three levels of evidence: observed data, interpretation and hypothesis to validate.
 
@@ -258,6 +287,12 @@ Revising the coding criteria made it possible to separate broad textual indicato
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> avoiding turning frequencies from a purposive sample into market size or trend, and moving the commercial question into a <a href="/en/cases/service-portfolio-strategy/">dedicated study</a>.</figcaption>
 </figure>
 
+</section>
+
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
 </section>
 
 <section id="results" markdown="1">
@@ -283,7 +318,7 @@ The second stage of this initiative is presented in [Turning market research int
 <section id="reflection" markdown="1">
 ## Professional reflection
 
-This project let me go deeper into the value of research as a tool to guide organizational decisions. I think it is especially important to distinguish between a market signal, an interpretation and a decision that requires additional evidence.
+The project showed how important it is to distinguish between a market signal, an interpretation and a decision that requires additional evidence.
 
 The quality of a study depends less on the amount of information gathered than on building relevant categories, reviewing their limitations and avoiding conclusions that go beyond what the data can support. Job postings express what an organization says it is looking for, not the work actually done, and a purposive sample cannot estimate prevalence.
 

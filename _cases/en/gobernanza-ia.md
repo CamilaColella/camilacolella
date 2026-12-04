@@ -27,6 +27,32 @@ summary:
   contribution: I did the desk research and benchmark, compared international frameworks, synthesized patterns and designed the governed adoption offering and how it applies to a typical financial sector client.
   method: Exploratory desk research on public cases and reference frameworks, comparing mechanisms rather than structures, and translating them into usable tools.
   outcome: "Conceptual framework to design governed AI adoption services, with assessment, decision models and progressive support."
+arc:
+  start: "The AI adoption challenges raised in the leaders’ workshop: value, prioritization, coordination, security and accountability."
+  question: "How do organizations with advanced AI adoption assign responsibilities, assess initiatives and manage risk?"
+  deliverable: "Desk research, benchmark, framework comparison, maturity model, proposed operating model and support roadmap."
+  recommendation: "Offer a minimum viable governance adapted to each organization’s maturity, rather than copying other companies’ models."
+contribution:
+  mine:
+    - "I defined the five research questions and the case selection criteria."
+    - "I carried out the desk research and the benchmark of organizations with advanced adoption."
+    - "I compared international reference frameworks and turned them into usable tools."
+    - "I synthesized the patterns into a maturity model."
+    - "I designed the governed-adoption proposal and its application to a typical financial services client."
+  team: []
+deliverables:
+  - "Desk research and benchmark of public cases"
+  - "Comparison of reference frameworks"
+  - "AI governance maturity model"
+  - "Minimum viable governance proposal and operating model"
+  - "Map of needs and service opportunities"
+  - "Incremental support roadmap"
+recommendations:
+  - "Start with a diagnosis of maturity and capabilities."
+  - "Define the smallest set of criteria, roles and approval paths that allows AI to be adopted with control."
+  - "Assess every use case for value and risk before approving a pilot."
+  - "Implement the criteria step by step, with pilots and follow-up."
+  - "Adapt international frameworks to each organization instead of applying them directly."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: role, label: "My contribution" }
@@ -36,6 +62,7 @@ toc:
   - { id: frameworks, label: "Reference frameworks" }
   - { id: model, label: "Minimum viable governance" }
   - { id: offering, label: "Synthesis and opportunities" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Outcome and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [workshop-ejecutivo-ia, portfolio-comercial, discovery-banca]
@@ -57,7 +84,7 @@ These results led to a new research question: how were organizations with advanc
 
 I designed a secondary research approach to identify organizational patterns, reference frameworks and practices relevant to adopting artificial intelligence.
 
-The work included defining research questions, case selection criteria, comparative analysis and a synthesis focused on service opportunities.
+{% include contribution.html %}
 
 <h3>Limits</h3>
 <ul><li>The proposal is not legal advice and does not prepare for a certification.</li><li>Market figures circulating about AI governance are not included because I could not verify their primary sources.</li></ul>
@@ -247,6 +274,12 @@ The research framed AI governance as a problem that connects strategic, technica
 
 </section>
 
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
+</section>
+
 <section id="results" markdown="1">
 ## Outcome
 
@@ -270,6 +303,6 @@ The work was research into the organizational conditions needed for technology a
 
 Adopting a technology doesn’t guarantee that an organization has the capabilities needed to make the most of it.
 
-In my view, research and service design can help identify which problems are worth addressing, how decisions should be structured and what conditions are needed to sustain change. This project extended my discovery practice into organizational transformation problems.
+Research and service design can help identify which problems are worth addressing, how decisions should be structured and what conditions are needed to sustain change. The project took discovery into organizational transformation problems.
 
 </section>

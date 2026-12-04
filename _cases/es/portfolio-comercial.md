@@ -26,12 +26,37 @@ summary:
   contribution: Hice el benchmark de oferta, contrasté fuentes con distinto valor como evidencia, mapeé problemas del comprador contra capacidades existentes y propuse una arquitectura de servicios y un marco de priorización.
   method: Benchmark de oferta publicada y casos públicos, triangulación con el estudio de demanda y mapa problema–capacidad–entregable. Cada fuente permite inferencias distintas y ninguna por sí sola demuestra demanda rentable.
   outcome: "Criterios para evaluar oportunidades de servicio y recomendaciones de posicionamiento. La validación comercial es la próxima etapa."
+arc:
+  start: "Traducir los hallazgos sobre roles y capacidades en propuestas de valor para clientes."
+  question: "¿Qué necesidades pueden abordarse con los servicios existentes, cuáles piden ajustar el posicionamiento y cuáles requieren más evidencia?"
+  deliverable: "Benchmark de posicionamiento, matriz de evidencia por fuente, mapa de problemas, capacidades y entregables, y recomendaciones priorizadas."
+  recommendation: "Presentar la oferta por problema y resultado esperado, avanzar con ajustes reversibles y validar antes de invertir en capacidades nuevas."
+contribution:
+  mine:
+    - "Hice el benchmark de propuestas de valor, modalidades de prestación y casos públicos."
+    - "Armé la matriz de evidencia: qué permite comprender y qué no demuestra cada fuente."
+    - "Mapeé problemas del comprador contra capacidades existentes y propuse una arquitectura de servicios."
+    - "Construí el marco de priorización por evidencia y reversibilidad."
+  team: []
+  decided: "La dirección, que decide sobre la oferta."
+deliverables:
+  - "Benchmark de posicionamiento y modalidades"
+  - "Matriz de evidencia por fuente"
+  - "Mapa de problemas, capacidades y entregables"
+  - "Marco de decisión por evidencia y reversibilidad"
+  - "Recomendaciones priorizadas, con criterios para avanzar o no"
+recommendations:
+  - "Comunicar los servicios por problema, entregable y resultado esperado, conservando la identidad de cada disciplina."
+  - "Ejecutar y medir primero los ajustes reversibles de comunicación."
+  - "Validar con compradores las hipótesis de posicionamiento y de modalidades de acompañamiento, entre ellas que CX funcione como puerta de entrada."
+  - "No decidir todavía inversiones estructurales ni reconversiones sin datos de demanda, capacidad de ejecución, costos y condiciones comerciales."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: rol, label: "Mi contribución" }
   - { id: fuentes, label: "Abordaje" }
   - { id: proceso, label: "Organizar por problemas" }
   - { id: decision, label: "Evaluar antes de invertir" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultado y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [demanda-roles, laboratorio-cocreacion, gobernanza-ia]
@@ -53,7 +78,7 @@ La pregunta dejó de estar centrada exclusivamente en los perfiles profesionales
 
 Desarrollé un análisis comparativo de propuestas de valor, modalidades de prestación y casos públicos de servicios relacionados con investigación, diseño y experiencia. También construí criterios para contrastar las señales externas con las capacidades y condiciones necesarias para ofrecer un servicio.
 
-Mi objetivo fue evitar que la visibilidad de una tendencia o una denominación profesional se interpretara automáticamente como una oportunidad comercial validada.
+{% include contribution.html %}
 
 <h3>Fuera de alcance</h3>
 <ul><li>Datos comerciales internos: contratos, pipeline, costos y márgenes.</li><li>La decisión final sobre la oferta, que corresponde a la dirección.</li><li>Los nombres de las firmas relevadas, que se omiten.</li></ul>
@@ -174,6 +199,12 @@ El criterio de priorización consideró la necesidad acreditada del cliente, el 
 
 </section>
 
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
+</section>
+
 <section id="resultados" markdown="1">
 ## Resultado
 
@@ -196,7 +227,7 @@ También estableció qué información adicional hacía falta para avanzar hacia
 <section id="reflexion" markdown="1">
 ## Reflexión profesional
 
-La investigación de mercado puede ayudar a identificar oportunidades, pero no reemplaza la validación de una propuesta de valor. En consultoría, considero importante conectar las necesidades observadas con la capacidad real de una organización para responder a ellas.
+La investigación de mercado puede ayudar a identificar oportunidades, pero no reemplaza la validación de una propuesta de valor. En consultoría, hace falta conectar las necesidades observadas con la capacidad real de una organización para responder a ellas.
 
 El valor del estudio estuvo en construir un marco de decisión que permitiera avanzar sobre oportunidades de menor riesgo y mantener abiertas las preguntas que todavía requerían evidencia.
 

@@ -28,6 +28,28 @@ summary:
   contribution: Planifiqué y conduje la investigación, analicé la evidencia y presenté una recomendación de priorización con alternativas comparadas.
   method: Entrevistas en profundidad, testeo de concepto y revisión de las herramientas que ya usaban. Combiné los tres porque un testeo de concepto aislado tiende a sobrestimar la intención de uso.
   outcome: "La organización decidió no desarrollar la app en ese momento y concentrar el esfuerzo en la plataforma web existente."
+arc:
+  start: "Evaluar el desarrollo de una aplicación móvil para productores de seguros."
+  question: "¿Qué tareas, herramientas y necesidades de movilidad tienen los productores, y hay una necesidad que una app resuelva mejor que la web?"
+  deliverable: "Plan de investigación, síntesis de hallazgos, comparación de alternativas y recomendación de priorización."
+  recommendation: "No desarrollar la app en esa etapa y concentrar el esfuerzo en mejorar la plataforma web existente."
+contribution:
+  mine:
+    - "Diseñé un abordaje para contrastar el interés declarado con las prácticas de trabajo, con un método asignado a cada pregunta."
+    - "Planifiqué y conduje la investigación: entrevistas en profundidad, testeo de concepto y revisión del ecosistema de herramientas."
+    - "Analicé la evidencia y armé la comparación de alternativas con criterios explícitos."
+    - "Presenté la recomendación de priorización, con las fricciones de la web a abordar."
+  team: []
+  decided: "La organización, que decidió no avanzar con la app en ese momento."
+deliverables:
+  - "Plan de investigación con matriz de preguntas, métodos y límites"
+  - "Síntesis de hallazgos"
+  - "Comparación de alternativas: nueva app u optimización de la web"
+  - "Recomendación de priorización con las fricciones de la web a abordar"
+recommendations:
+  - "No desarrollar una app nativa en esa etapa, porque el interés declarado no se correspondía con una necesidad generalizada en las prácticas de trabajo."
+  - "Concentrar el esfuerzo en la plataforma web, que los productores consideraban más completa y confiable."
+  - "Abordar las fricciones de la web identificadas en la investigación."
 toc:
   - { id: contexto, label: "Contexto y desafío" }
   - { id: decision, label: "Del interés a la necesidad" }
@@ -36,6 +58,7 @@ toc:
   - { id: proceso, label: "Del interés a la decisión" }
   - { id: hallazgos, label: "Hallazgos" }
   - { id: alternativas, label: "La decisión de producto" }
+  - { id: entrega, label: "Entregables y recomendaciones" }
   - { id: resultados, label: "Resultado y estado" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [onboarding-fintech, discovery-banca, portfolio-comercial]
@@ -57,7 +80,7 @@ Todavía era necesario comprender si una nueva aplicación resolvería necesidad
 
 Una de las decisiones metodológicas más importantes fue evitar que la investigación se limitara a preguntarles a los productores si utilizarían una aplicación. La predisposición positiva frente a un concepto no permite anticipar, por sí sola, su incorporación a una rutina de trabajo.
 
-Por eso orienté el estudio hacia la comprensión de:
+Por eso el estudio se orientó a comprender:
 
 - las tareas que realizan los productores a lo largo de su jornada;
 - las herramientas y canales que utilizan actualmente;
@@ -74,14 +97,14 @@ La investigación combinó entrevistas en profundidad, análisis de prácticas a
 
 Lideré una investigación exploratoria orientada a comprender las prácticas de trabajo de los productores, su relación con las herramientas digitales existentes y las situaciones en las que una aplicación móvil podría aportar valor.
 
-Mi responsabilidad fue diseñar el abordaje metodológico, conducir el análisis y traducir los hallazgos en criterios que permitieran evaluar distintas alternativas de producto. La decisión final la tomó la organización con esta evidencia.
+{% include contribution.html %}
 
 </section>
 
 <section id="metodo" markdown="1">
 ## Diseño metodológico
 
-Elegí métodos que permitieran **contrastar lo que las personas dicen con lo que hacen**. Cada pregunta tenía un método asignado y un límite explícito de lo que ese método podía demostrar.
+Se eligieron métodos que permitieran **contrastar lo que las personas dicen con lo que hacen**. Cada pregunta tenía un método asignado y un límite explícito de lo que ese método podía demostrar.
 
 <figure class="artifact" aria-labelledby="a1-t">
 {% include artifact-head.html id="a1" kind="reconstruction" title="Matriz de preguntas, métodos y límites" question="¿Qué evidencia hacía falta para decidir y qué podía aportar cada método?" %}
@@ -175,6 +198,12 @@ Los resultados permitieron cuestionar la conveniencia de desarrollar una aplicac
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que la recomendación se discutiera por criterios y no por preferencias. La valoración es cualitativa; no representa un cálculo financiero ni puntajes del estudio original.</figcaption>
 </figure>
 
+</section>
+
+<section id="entrega" markdown="1">
+## Entregables y recomendaciones
+
+{% include delivery.html %}
 </section>
 
 <section id="resultados" markdown="1">

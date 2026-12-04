@@ -29,6 +29,35 @@ summary:
   contribution: I researched the current process with leads and operational contacts, facilitated workshops, and designed the listening architecture, instruments, classification criteria, routing rules, automations and the MVP, dry run and pilot plan.
   method: Semi-structured interviews and affinity mapping to understand the process; AS-IS and TO-BE service blueprints to make it visible; workshops to agree on owners.
   outcome: "Listening system designed and MVP defined after reframing the initial request. Next stage: validation through a dry run and a pilot."
+arc:
+  start: "Design a CSAT survey to find out how satisfied clients were."
+  question: "How can we build a system to understand, record and manage the client experience consistently and sustainably?"
+  deliverable: "AS-IS and TO-BE blueprints, instruments, classification and routing criteria, automation design and an MVP, dry-run and pilot plan."
+  recommendation: "Roll out in stages: an MVP with a CSAT survey and management of negative and neutral feedback before scaling the model."
+contribution:
+  mine:
+    - "I proposed reframing the survey request as the design of a listening system."
+    - "I designed the research plan and guide, interviewed Operations leads and service owners, and analyzed the results."
+    - "I built the AS-IS and TO-BE blueprints and designed the two-hour co-creation lab."
+    - "I designed the instruments, classification criteria, routing matrix and automation workflow."
+    - "I defined the MVP scope and planned the dry run and the pilot."
+  team:
+    - "Operations leads, service owners and representatives from cross-functional areas took part in the interviews and in the workshops where owners were agreed."
+  decided: "The organization accepted the reframing. Implementing the MVP is up to its teams."
+deliverables:
+  - "Research plan and interview guide"
+  - "Interview synthesis and affinity map"
+  - "AS-IS and TO-BE service blueprints"
+  - "Survey with a shared structure and one question that depends on the respondent’s role"
+  - "Classification criteria and routing matrix with owners"
+  - "Design of the automation workflow and tracking views"
+  - "MVP, internal dry-run and client pilot plan"
+recommendations:
+  - "Start with an MVP: CSAT survey, identification of client contacts and management of negative and neutral feedback, with defined owners."
+  - "Log all feedback with the same classification criteria and assign a closing owner to every signal."
+  - "Adapt the questions to the type of contact, because the person who signs the contract and the person who works with the team judge different things."
+  - "Automate alerts and follow-ups on the tools the organization already uses, without adding paid tools."
+  - "Validate the circuit with an internal dry run and a pilot before adding milestone-based measurement and logging in existing meetings."
 toc:
   - { id: context, label: "Context and challenge" }
   - { id: decision, label: "Reframing the problem" }
@@ -43,6 +72,7 @@ toc:
   - { id: management, label: "Classification and routing" }
   - { id: automation, label: "Automation and dashboards" }
   - { id: implementation, label: "MVP and scaled model" }
+  - { id: delivery, label: "Deliverables and recommendations" }
   - { id: results, label: "Results and status" }
   - { id: reflection, label: "Professional reflection" }
 related: [research-ops, laboratorio-cocreacion, back-office-validacion]
@@ -81,9 +111,7 @@ This shift added to the measurement instrument the processes, responsibilities a
 
 I led the research and methodological design together with the co-creation team, working with Operations leads, service owners and representatives from different areas.
 
-My work covered reframing the problem, designing and analyzing interviews, mapping existing processes, designing collaborative sessions and progressively defining the listening model.
-
-Throughout the project I worked on two complementary dimensions: understanding the client experience and designing the organizational conditions needed for that information to turn into action.
+{% include contribution.html %}
 
 </section>
 
@@ -221,7 +249,7 @@ The blueprint made visible what happened behind the client relationship. The seq
 <section id="architecture" markdown="1">
 ## From findings to service design
 
-Based on the diagnosis, I worked on designing a model that connected listening moments with internal management processes. The proposal included:
+Based on the diagnosis, a model was designed that connected listening moments with internal management processes. The proposal included:
 
 - a short survey, with comparable indicators and questions adapted to the type of counterpart;
 - criteria to decide when and whom to ask;
@@ -256,7 +284,7 @@ The system separates **two types of listening**, which answer different question
 <section id="instruments" markdown="1">
 ## Instruments
 
-The survey had to serve two client audiences who judge different things: the person who decides on the contract, and the person who works with the team day to day. So I built **a shared structure with one question that changes by role**.
+The survey had to serve two client audiences who judge different things: the person who decides on the contract, and the person who works with the team day to day. So the survey uses **a shared structure with one question that changes by role**.
 
 <figure class="artifact" aria-labelledby="e5-t">
 {% include artifact-head.html id="e5" kind="reconstruction" title="CSAT survey by role" question="How do we compare across accounts and still hear profiles who value different things?" %}
@@ -354,7 +382,7 @@ Classification criteria let all feedback be read the same way: as a problem, a n
 <section id="automation" markdown="1">
 ## Automation and dashboards
 
-So the system wouldn't depend on people's memory, I designed an automated workflow on the tools the organization already used: forms, spreadsheets, the project management tool and the CRM, connected by a single script. Five criteria shaped the design:
+So the system wouldn't depend on people's memory, an automated workflow was designed on the tools the organization already used: forms, spreadsheets, the project management tool and the CRM, connected by a single script. Five criteria shaped the design:
 
 1. **Data is entered once, in one place.** Each piece of data has one source of truth and one owner.
 2. **Dates trigger tasks.** Measurements, follow-ups and closes are calculated from the service dates.
@@ -429,6 +457,12 @@ A more exhaustive model would capture information at different moments of the cl
 
 </section>
 
+<section id="delivery" markdown="1">
+## Deliverables and recommendations
+
+{% include delivery.html %}
+</section>
+
 <section id="results" markdown="1">
 ## Results and project status
 
@@ -451,8 +485,6 @@ The MVP, measurement instruments, allocation of responsibilities and operating p
 
 <section id="reflection" markdown="1">
 ## Professional reflection
-
-This project shows why I believe that researching an experience also means understanding the system that sustains it.
 
 A survey can produce valuable information, but it doesn’t guarantee that an organization can interpret it and act on it. Designing the conditions for that to happen was as important as defining what to measure.
 

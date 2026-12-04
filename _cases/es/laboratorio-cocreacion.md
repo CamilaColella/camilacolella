@@ -28,14 +28,44 @@ summary:
   contribution: Entrevisto stakeholders y perfiles ejecutivos, diseño propuestas metodológicas de preventa, diseño y facilito workshops, documento decisiones y desarrollo frameworks y recursos para el Lab.
   method: Brief metodológico antes de elegir técnicas; selección por tipo de decisión, audiencia y riesgo; agendas que alternan divergencia y convergencia; registro de decisiones al cierre.
   outcome: "Propuestas de preventa, research plans, agendas, registros de decisiones y recursos reutilizables para el laboratorio."
+arc:
+  start: "Demandas que llegan como formatos («un workshop», «medir la experiencia») y no como problemas."
+  question: "¿Qué decisión tiene que habilitar cada intervención y qué formato de investigación o cocreación la sostiene?"
+  deliverable: "Propuestas de preventa, research plans, guías, agendas, síntesis, registros de decisiones y recursos para el laboratorio."
+  recommendation: "Definir antes de cada sesión qué debe quedar resuelto y cerrar con un registro de lo aprendido, lo acordado y lo que falta validar."
+  rec_label: "Criterio de trabajo"
+contribution:
+  mine:
+    - "Participo en el entendimiento de la demanda y en la preventa, y redacto propuestas metodológicas y comerciales de investigación."
+    - "Entrevisto stakeholders y perfiles ejecutivos para encuadrar cada demanda."
+    - "Diseño research plans, guías de entrevista y agendas de sesión."
+    - "Diseño y facilito workshops, analizo sus resultados y documento las decisiones."
+    - "Redacté la oferta de servicios del laboratorio y desarrollo frameworks y recursos reutilizables."
+  team:
+    - "En los proyectos, la facilitación y la producción de los encuentros se comparten con el equipo del laboratorio."
+deliverables:
+  - "Propuestas metodológicas de preventa"
+  - "Research plans y guías de entrevista"
+  - "Agendas de sesión y tableros colaborativos"
+  - "Síntesis y registros de decisiones"
+  - "Oferta de servicios del laboratorio"
+  - "Frameworks y recursos reutilizables"
+recommendations:
+  - "Completar un brief con el cliente antes de elegir dinámicas. Si falta información, el primer paso es investigar."
+  - "Elegir las técnicas según el tipo de decisión, la audiencia y el riesgo."
+  - "Alternar divergencia y convergencia en la agenda."
+  - "Distinguir los acuerdos posibles en la sesión, las preguntas que requieren más investigación y las decisiones de otros responsables."
+  - "Cerrar cada intervención con un registro de decisiones."
+recs_title: "Criterios de trabajo"
 toc:
   - { id: contexto, label: "Contexto" }
   - { id: rol, label: "Mi contribución" }
-  - { id: estructura, label: "Cómo estructuro una intervención" }
+  - { id: estructura, label: "Estructura de una intervención" }
   - { id: brief, label: "Encuadrar la demanda" }
   - { id: seleccion, label: "Elegir el abordaje" }
   - { id: sesion, label: "Orientar la sesión a decisiones" }
   - { id: transferencia, label: "Documentar y transferir" }
+  - { id: entrega, label: "Entregables y criterios de trabajo" }
   - { id: resultados, label: "Resultados" }
   - { id: reflexion, label: "Reflexión profesional" }
 related: [workshop-ejecutivo-ia, rediseno-workshop-tecnico, sistema-escucha-b2b]
@@ -48,23 +78,23 @@ En consultoría, los proyectos no siempre comienzan con un problema delimitado n
 
 Las organizaciones pueden acercarse con una necesidad de transformación tecnológica, una hipótesis de solución, dificultades operativas o la intención de explorar nuevas oportunidades. Antes de seleccionar una metodología, es necesario comprender qué necesita resolver la organización, quiénes intervienen en esa decisión y qué información todavía falta.
 
-Dentro de un laboratorio de cocreación, trabajo en la construcción de abordajes que permitan transformar esas demandas iniciales en procesos de discovery y definición estratégica.
+El trabajo en un laboratorio de cocreación consiste en construir abordajes que transformen esas demandas iniciales en procesos de discovery y definición estratégica.
 
 </section>
 
 <section id="rol" markdown="1">
 ## Mi contribución
 
-Mi intervención abarca distintas etapas del trabajo consultivo. Participo en instancias de entendimiento y preventa, diseño propuestas de investigación, elaboro guías y agendas de trabajo, facilito sesiones colaborativas y analizo sus resultados.
+Mi trabajo abarca distintas etapas de un proyecto consultivo, desde la preventa hasta la transferencia de resultados. El alcance de cada intervención varía según la complejidad del problema y la información disponible.
 
-También desarrollo recursos metodológicos que permiten sistematizar los aprendizajes y adaptar experiencias previas a nuevos proyectos. El alcance de cada intervención varía según la complejidad del problema, la disponibilidad de información y las necesidades de la organización.
+{% include contribution.html %}
 
 Lo presento como una práctica de trabajo: los artefactos son plantillas reconstruidas con ejemplos genéricos, y los proyectos que surgieron del laboratorio tienen sus propios casos.
 
 </section>
 
 <section id="estructura" markdown="1">
-## Cómo estructuro una intervención
+## Estructura de una intervención
 
 1. **Entendimiento de la demanda.** Identificar el problema planteado, las necesidades del cliente, los actores involucrados y las decisiones que la iniciativa debe habilitar.
 2. **Investigación contextual.** Relevar información sobre la organización, su industria, su situación y los antecedentes relevantes del problema.
@@ -77,7 +107,7 @@ Lo presento como una práctica de trabajo: los artefactos son plantillas reconst
 <section id="brief" markdown="1">
 ## Encuadrar la demanda
 
-Antes de elegir una dinámica, completo un brief con el cliente. Si alguna de estas preguntas no tiene respuesta, el primer paso es investigar, no facilitar.
+Antes de elegir una dinámica se completa un brief con el cliente. Si alguna de estas preguntas no tiene respuesta, el primer paso es investigar, no facilitar.
 
 <figure class="artifact" aria-labelledby="l1-t">
 {% include artifact-head.html id="l1" kind="reconstruction" title="Brief de diseño metodológico" question="¿Qué tiene que estar claro antes de proponer un workshop?" %}
@@ -97,7 +127,7 @@ Antes de elegir una dinámica, completo un brief con el cliente. Si alguna de es
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> detectar en preventa cuándo un pedido de workshop era en realidad una necesidad de investigación previa. Reconstrucción de la plantilla con ejemplos genéricos.</figcaption>
 </figure>
 
-Un ejemplo de preventa: una organización de salud quería "medir la experiencia digital". En lugar de proponer un tablero, propuse un plan en tres etapas que primero alinea qué medir y para qué, y solo después cómo.
+Un ejemplo de preventa: una organización de salud quería "medir la experiencia digital". La propuesta fue un plan en tres etapas que primero alinea qué medir y para qué, y después cómo.
 
 <figure class="artifact" aria-labelledby="l1b-t">
 {% include artifact-head.html id="l1b" kind="anonymized" title="Propuesta de preventa: métricas de experiencia en tres etapas" question="¿Cómo se convierte “queremos medir la experiencia” en un plan que UX y Tecnología puedan sostener?" %}
@@ -115,9 +145,9 @@ Un ejemplo de preventa: una organización de salud quería "medir la experiencia
 <section id="seleccion" markdown="1">
 ## El diseño metodológico como parte del servicio
 
-No uso una secuencia fija de actividades para todos los proyectos.
+No hay una secuencia fija de actividades para todos los proyectos.
 
-Cuando el problema requiere comprender una situación poco explorada, priorizo la investigación y el mapeo del contexto. Cuando existe información suficiente, pero los equipos tienen perspectivas diferentes, diseño instancias orientadas a explicitar tensiones y construir criterios compartidos. Si la necesidad está vinculada con un proceso operativo, incorporo herramientas que permitan representar las interacciones, dependencias y responsabilidades que sostienen el servicio.
+Cuando el problema requiere comprender una situación poco explorada, se priorizan la investigación y el mapeo del contexto. Cuando existe información suficiente, pero los equipos tienen perspectivas diferentes, se diseñan instancias orientadas a explicitar tensiones y construir criterios compartidos. Si la necesidad está vinculada con un proceso operativo, se suman herramientas que permitan representar las interacciones, dependencias y responsabilidades que sostienen el servicio.
 
 <div class="table-scroll" role="region" aria-label="Necesidad y abordaje" tabindex="0">
 <table class="matrix matrix--stack">
@@ -157,7 +187,7 @@ Cuando el problema requiere comprender una situación poco explorada, priorizo l
 <section id="sesion" markdown="1">
 ## Una práctica orientada a decisiones
 
-Para diseñar una intervención, busco definir antes qué debería quedar resuelto al finalizarla. Esto implica distinguir entre los acuerdos que pueden construirse durante una sesión, las preguntas que requieren investigación adicional y las decisiones que corresponden a otros responsables.
+Antes de diseñar una intervención se define qué debería quedar resuelto al finalizarla. Esto implica distinguir entre los acuerdos que pueden construirse durante una sesión, las preguntas que requieren investigación adicional y las decisiones que corresponden a otros responsables.
 
 El resultado de un workshop no debería agotarse en un tablero colaborativo. Tiene que permitir reconocer qué se aprendió, qué se acordó y qué condiciones hacen falta para avanzar.
 
@@ -200,6 +230,12 @@ El resultado de un workshop no debería agotarse en un tablero colaborativo. Tie
 </figure>
 </section>
 
+<section id="entrega" markdown="1">
+## Entregables y criterios de trabajo
+
+{% include delivery.html %}
+</section>
+
 <section id="resultados" markdown="1">
 ## Resultados y contribuciones
 
@@ -221,8 +257,6 @@ También contribuye al desarrollo de las capacidades del laboratorio mediante la
 <section id="reflexion" markdown="1">
 ## Reflexión profesional
 
-La facilitación forma parte de mi práctica de investigación porque permite trabajar con el conocimiento distribuido dentro de una organización. Me interesa diseñar espacios en los que ese conocimiento pueda hacerse visible, contrastarse y traducirse en decisiones.
-
-Mi aporte consiste en construir las condiciones metodológicas para que los equipos puedan abordar problemas complejos con mayor claridad y una dirección de trabajo compartida.
+La facilitación forma parte de la práctica de investigación porque permite trabajar con el conocimiento distribuido dentro de una organización: hacerlo visible, contrastarlo y traducirlo en decisiones.
 
 </section>

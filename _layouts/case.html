@@ -20,6 +20,7 @@ layout: default
       <div><dt>{{ t.status_label }}</dt><dd>{% include status.html type=page.status_type label=page.status_label %}</dd></div>
       {%- if page.summary.outcome %}<div class="case-meta__result"><dt>{{ t.summary.outcome }}</dt><dd>{{ page.summary.outcome }}</dd></div>{% endif %}
     </dl>
+    {% include case-arc.html %}
   </header>
 
   <div class="case-intro">

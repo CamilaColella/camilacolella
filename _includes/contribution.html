@@ -1,0 +1,18 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.contribution -%}
+<div class="contrib{% unless page.contribution.team.size > 0 or page.contribution.decided %} contrib--solo{% endunless %}">
+  <div class="contrib__col">
+    <h3>{{ t.contrib.mine }}</h3>
+    <ul>{%- for i in page.contribution.mine %}<li>{{ i }}</li>{%- endfor %}</ul>
+  </div>
+  {%- if page.contribution.team.size > 0 or page.contribution.decided %}
+  <div class="contrib__col contrib__col--team">
+    {%- if page.contribution.team.size > 0 %}
+    <h3>{{ t.contrib.team }}</h3>
+    <ul>{%- for i in page.contribution.team %}<li>{{ i }}</li>{%- endfor %}</ul>
+    {%- endif %}
+    {%- if page.contribution.decided %}<p class="contrib__decided"><strong>{{ t.contrib.decided }}</strong> {{ page.contribution.decided }}</p>{% endif %}
+  </div>
+  {%- endif %}
+</div>
+{%- endif -%}

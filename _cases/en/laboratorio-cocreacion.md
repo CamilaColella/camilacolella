@@ -28,14 +28,44 @@ summary:
   contribution: I interview stakeholders and executives, design pre-sales methodological proposals, design and facilitate workshops, document decisions and build frameworks and resources for the Lab.
   method: A methodological brief before choosing techniques; selection by type of decision, audience and risk; agendas that alternate divergence and convergence; a decision log at the close.
   outcome: "Pre-sales proposals, research plans, agendas, decision logs and reusable resources for the lab."
+arc:
+  start: "Requests that arrive as formats (“a workshop”, “measure the experience”) rather than as problems."
+  question: "Which decision should each engagement enable, and which research or co-creation format supports it?"
+  deliverable: "Pre-sales proposals, research plans, guides, agendas, syntheses, decision logs and resources for the lab."
+  recommendation: "Define before each session what must be settled, and close with a record of what was learned, agreed and still needs validation."
+  rec_label: "Working principle"
+contribution:
+  mine:
+    - "I take part in scoping and pre-sales, and write methodological and commercial research proposals."
+    - "I interview stakeholders and executives to frame each request."
+    - "I design research plans, interview guides and session agendas."
+    - "I design and facilitate workshops, analyze their results and document decisions."
+    - "I wrote the lab’s service offering and develop reusable frameworks and resources."
+  team:
+    - "In projects, facilitation and event production are shared with the lab team."
+deliverables:
+  - "Methodological pre-sales proposals"
+  - "Research plans and interview guides"
+  - "Session agendas and collaborative boards"
+  - "Syntheses and decision logs"
+  - "The lab’s service offering"
+  - "Reusable frameworks and resources"
+recommendations:
+  - "Fill in a brief with the client before choosing activities. If information is missing, the first step is research."
+  - "Choose techniques based on the type of decision, the audience and the risk."
+  - "Alternate divergence and convergence in the agenda."
+  - "Separate the agreements a session can reach, the questions that need more research and the decisions that belong to other owners."
+  - "Close every engagement with a decision log."
+recs_title: "Working principles"
 toc:
   - { id: context, label: "Context" }
   - { id: role, label: "My contribution" }
-  - { id: structure, label: "How I structure an engagement" }
+  - { id: structure, label: "Structure of an engagement" }
   - { id: brief, label: "Framing the request" }
   - { id: selection, label: "Choosing the approach" }
   - { id: session, label: "Orienting the session to decisions" }
   - { id: handover, label: "Documenting and handing over" }
+  - { id: delivery, label: "Deliverables and working principles" }
   - { id: results, label: "Results" }
   - { id: reflection, label: "Professional reflection" }
 related: [workshop-ejecutivo-ia, rediseno-workshop-tecnico, sistema-escucha-b2b]
@@ -48,23 +78,23 @@ In consulting, projects don’t always start with a well-defined problem or a cl
 
 Organizations may come with a need for technology transformation, a solution hypothesis, operational difficulties or the intention to explore new opportunities. Before choosing a methodology, it is necessary to understand what the organization needs to solve, who is involved in that decision and what information is still missing.
 
-Within a co-creation lab, I build approaches that turn those initial requests into discovery and strategy definition processes.
+Work in a co-creation lab means building approaches that turn those initial requests into discovery and strategy definition processes.
 
 </section>
 
 <section id="role" markdown="1">
 ## My contribution
 
-My work spans different stages of consulting. I take part in scoping and pre-sales, design research proposals, prepare guides and session agendas, facilitate collaborative sessions and analyze their results.
+My work spans different stages of a consulting project, from pre-sales to handing over results. The scope of each engagement varies with the complexity of the problem and the information available.
 
-I also develop methodological resources to systematize learnings and adapt previous experiences to new projects. The scope of each engagement varies with the complexity of the problem, the information available and the organization’s needs.
+{% include contribution.html %}
 
 I present it as a way of working: the artifacts are reconstructed templates with generic examples, and the projects that came out of the lab have their own case studies.
 
 </section>
 
 <section id="structure" markdown="1">
-## How I structure an engagement
+## Structure of an engagement
 
 1. **Understanding the request.** Identify the problem raised, the client’s needs, the actors involved and the decisions the initiative should enable.
 2. **Contextual research.** Gather information about the organization, its industry, its situation and the relevant background of the problem.
@@ -77,7 +107,7 @@ I present it as a way of working: the artifacts are reconstructed templates with
 <section id="brief" markdown="1">
 ## Framing the request
 
-Before choosing an activity, I fill in a brief with the client. If any of these questions has no answer, the first step is research, not facilitation.
+Before choosing an activity, a brief is filled in with the client. If any of these questions has no answer, the first step is research, not facilitation.
 
 <figure class="artifact" aria-labelledby="l1-t">
 {% include artifact-head.html id="l1" kind="reconstruction" title="Methodological design brief" question="What needs to be clear before proposing a workshop?" %}
@@ -97,7 +127,7 @@ Before choosing an activity, I fill in a brief with the client. If any of these 
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> spotting in pre-sales when a workshop request was really a need for prior research. Reconstruction of the template with generic examples.</figcaption>
 </figure>
 
-A pre-sales example: a healthcare organization wanted to "measure the digital experience." Instead of proposing a dashboard, I proposed a three-stage plan that first aligns what to measure and why, and only then how.
+A pre-sales example: a healthcare organization wanted to "measure the digital experience." The proposal was a three-stage plan that first aligns what to measure and why, and then how.
 
 <figure class="artifact" aria-labelledby="l1b-t">
 {% include artifact-head.html id="l1b" kind="anonymized" title="Pre-sales proposal: experience metrics in three stages" question="How does “we want to measure the experience” become a plan UX and Technology can sustain?" %}
@@ -115,9 +145,9 @@ A pre-sales example: a healthcare organization wanted to "measure the digital ex
 <section id="selection" markdown="1">
 ## Methodological design as part of the service
 
-I don’t use a fixed sequence of activities for every project.
+There is no fixed sequence of activities for every project.
 
-When the problem requires understanding a little-explored situation, I prioritize research and context mapping. When there is enough information but teams have different perspectives, I design sessions that surface tensions and build shared criteria. If the need is tied to an operational process, I bring in tools that represent the interactions, dependencies and responsibilities that sustain the service.
+When the problem requires understanding a little-explored situation, research and context mapping come first. When there is enough information but teams have different perspectives, sessions are designed to surface tensions and build shared criteria. If the need is tied to an operational process, the approach adds tools that represent the interactions, dependencies and responsibilities that sustain the service.
 
 <div class="table-scroll" role="region" aria-label="Need and approach" tabindex="0">
 <table class="matrix matrix--stack">
@@ -157,7 +187,7 @@ When the problem requires understanding a little-explored situation, I prioritiz
 <section id="session" markdown="1">
 ## A decision-oriented practice
 
-To design an engagement, I try to define beforehand what should be settled by the end of it. This means distinguishing between the agreements that can be built during a session, the questions that require further research and the decisions that belong to other owners.
+Before designing an engagement, the team defines what should be settled by the end of it. This means distinguishing between the agreements that can be built during a session, the questions that require further research and the decisions that belong to other owners.
 
 The result of a workshop should not end with a collaborative board. It has to make clear what was learned, what was agreed and what conditions are needed to move forward.
 
@@ -200,6 +230,12 @@ The result of a workshop should not end with a collaborative board. It has to ma
 </figure>
 </section>
 
+<section id="delivery" markdown="1">
+## Deliverables and working principles
+
+{% include delivery.html %}
+</section>
+
 <section id="results" markdown="1">
 ## Results and contributions
 
@@ -221,7 +257,7 @@ It also contributes to the lab’s capabilities through systematizing experience
 <section id="reflection" markdown="1">
 ## Professional reflection
 
-Facilitation is part of my research practice because it allows me to work with the knowledge distributed within an organization. I’m interested in designing spaces where that knowledge can become visible, be contrasted and be translated into decisions.
+Facilitation is part of research practice because it makes it possible to work with the knowledge distributed within an organization: make it visible, contrast it and turn it into decisions.
 
 My contribution is to build the methodological conditions for teams to tackle complex problems with more clarity and a shared direction.
 
