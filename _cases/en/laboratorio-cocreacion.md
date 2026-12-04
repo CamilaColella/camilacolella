@@ -8,10 +8,10 @@ short_title: Methodological design at a co-creation lab
 title: "Methodological design in consulting and pre-sales"
 description: "Methodological design and facilitation case at a co-creation lab. How I turn a vague request into a question that can be answered, choose techniques for the context and leave reusable decisions and resources."
 dek: In consulting, requests arrive as "we want a workshop" or "we need to align the teams." My job is to turn that request into a question that can be answered, choose the technique that works best with that audience, and close with a decision or a concrete next step.
-card: Interviews with stakeholders and executives, pre-sales methodological proposals, technique selection by context, facilitating divergence and convergence, decision logs and reusable frameworks.
+card: "How I turn requests like “we want a workshop” into a question, a technique suited to the audience and a recorded decision. Includes pre-sales proposals and reusable resources for the team."
 capabilities: [facilitation, research-ops, strategy-ai]
 context: Co-creation lab at a technology consultancy · clients across industries
-role: Methodological design, facilitation and framework development
+role: "Methodological design, facilitation and team resources"
 methods:
   - { icon: brief, label: "Methodological brief" }
   - { icon: matrix, label: "Technique selection" }

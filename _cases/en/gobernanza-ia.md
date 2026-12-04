@@ -8,10 +8,10 @@ short_title: AI governance and adoption
 title: "Minimum viable AI governance based on an international benchmark"
 description: "Strategic research case. Desk research on AI governance at advanced North American organizations, a review of NIST AI RMF, ISO/IEC 42001, the OECD principles and the EU AI Act, and the design of a governed adoption offering adapted to the local context."
 dek: "The executive AI workshop showed that organizations were held back less by technology than by the lack of a structure to decide, prioritize and control its use. I researched how the most advanced organizations handle this and turned it into a support offering for the local context."
-card: A benchmark of advanced organizations, a review of NIST AI RMF, ISO/IEC 42001, OECD and the EU AI Act, a maturity model and a phased minimum viable governance proposal. Implementation still to be validated.
+card: "I researched how advanced organizations govern AI and what frameworks such as NIST AI RMF, ISO/IEC 42001 and the EU AI Act require. I turned it into a phased minimum viable governance proposal, not yet implemented."
 capabilities: [strategy-ai, market-research]
 context: Technology consultancy · international research to design an offering
-role: Desk research, benchmark, synthesis and service proposal design
+role: "Research, benchmark and service proposal design"
 methods:
   - { icon: desk, label: "Desk research" }
   - { icon: benchmark, label: "Benchmark of cases and frameworks" }

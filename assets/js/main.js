@@ -204,4 +204,83 @@
     r.addEventListener("change", upd);
     upd();
   });
+
+  /* 6. Tablero tipo FigJam: agrupamiento por afinidad. Estado inicial = agrupado (sin JS también).
+     Nunca se reproduce solo; con reduced motion cambia de estado sin animación. */
+  var TF = lang === "en"
+    ? { play: "Play grouping", loose: "Loose notes", grouped: "Grouped", sLoose: "Loose notes, before grouping", sGrouped: "Notes grouped into __N__ themes" }
+    : { play: "Reproducir agrupamiento", loose: "Notas sueltas", grouped: "Agrupadas", sLoose: "Notas sueltas, antes de agrupar", sGrouped: "Notas agrupadas en __N__ temas" };
+  Array.prototype.forEach.call(document.querySelectorAll("[data-fj]"), function (fj) {
+    var canvas = fj.querySelector(".fj__canvas");
+    var groups = fj.querySelectorAll(".fj__group");
+    var notes = fj.querySelectorAll(".fj__note");
+    if (!canvas || !notes.length) return;
+    var timers = [];
+    var bar = el("div", { "class": "fj__bar", role: "group", "aria-label": fj.getAttribute("data-label") || "" });
+    var bPlay = el("button", { type: "button", "class": "seq__btn seq__btn--play" }, ICON.play + "<span>" + TF.play + "</span>");
+    var seg = el("div", { "class": "fj__state" });
+    var bLoose = el("button", { type: "button", "aria-pressed": "false" }, TF.loose);
+    var bGroup = el("button", { type: "button", "aria-pressed": "true" }, TF.grouped);
+    seg.appendChild(bLoose); seg.appendChild(bGroup);
+    var status = el("p", { "class": "fj__status", "aria-live": "polite", "aria-atomic": "true" });
+    bar.appendChild(bPlay); bar.appendChild(seg); bar.appendChild(status);
+    fj.insertBefore(bar, fj.firstChild);
+    var cursor = el("div", { "class": "fj__cursor", "aria-hidden": "true" }, '<svg viewBox="0 0 18 18"><path d="M2 1.5l13 6.2-5.6 1.6-2.3 5.4z" fill="#2b43b0" stroke="#fff" stroke-width="1.2"/></svg><span>Camila</span>');
+    canvas.appendChild(cursor);
+    fj.classList.add("is-enhanced");
+    function clear() { timers.forEach(clearTimeout); timers = []; }
+    function setPressed(grouped) { bGroup.setAttribute("aria-pressed", String(grouped)); bLoose.setAttribute("aria-pressed", String(!grouped)); }
+    function scatter() {
+      fj.classList.remove("is-animating");
+      Array.prototype.forEach.call(notes, function (n) { n.style.transform = ""; });
+      var c = canvas.getBoundingClientRect();
+      var W = c.width, H = c.height, nw = notes[0].offsetWidth, cols = Math.max(1, Math.floor((W - 24) / (nw + 16)));
+      var order = []; for (var k = 0; k < notes.length; k++) order.push(k);
+      for (k = order.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)); var tmp = order[k]; order[k] = order[j]; order[j] = tmp; }
+      var cellW = (W - 24) / cols, rows = Math.ceil(notes.length / cols), cellH = Math.max(90, (H - 24) / rows);
+      Array.prototype.forEach.call(notes, function (n, i) {
+        var r = n.getBoundingClientRect(), cell = order[i];
+        var x = 12 + (cell % cols) * cellW + Math.random() * Math.max(0, cellW - r.width);
+        var y = 12 + Math.floor(cell / cols) * cellH + Math.random() * Math.max(0, cellH - r.height) * 0.6;
+        x = Math.min(x, W - r.width - 8); y = Math.min(y, H - r.height - 8);
+        var rot = (Math.random() * 8 - 4).toFixed(1);
+        n.style.transform = "translate(" + Math.round(x - (r.left - c.left)) + "px," + Math.round(y - (r.top - c.top)) + "px) rotate(" + rot + "deg)";
+      });
+      fj.classList.add("is-scattered");
+      setPressed(false); status.textContent = TF.sLoose;
+    }
+    function moveCursor(target) {
+      var c = canvas.getBoundingClientRect(), r = target.getBoundingClientRect();
+      cursor.style.transform = "translate(" + Math.round(r.left - c.left + r.width * 0.6) + "px," + Math.round(r.top - c.top + r.height * 0.5) + "px)";
+    }
+    function group(animate) {
+      clear();
+      var anim = animate && !reduceMotion;
+      if (anim) {
+        fj.classList.add("is-animating");
+        var gi = 0;
+        Array.prototype.forEach.call(groups, function (g, gk) {
+          Array.prototype.forEach.call(g.querySelectorAll(".fj__note"), function (n, nk) { n.style.setProperty("--delay", (gk * 650 + nk * 110) + "ms"); });
+          timers.push(setTimeout(function () { moveCursor(g); }, gk * 650));
+          gi = gk;
+        });
+        cursor.classList.add("is-on");
+        timers.push(setTimeout(function () { cursor.classList.remove("is-on"); fj.classList.remove("is-animating"); }, gi * 650 + 1700));
+      } else { fj.classList.remove("is-animating"); cursor.classList.remove("is-on"); }
+      requestAnimationFrame(function () {
+        Array.prototype.forEach.call(notes, function (n) { n.style.transform = ""; });
+        var after = function () { fj.classList.remove("is-scattered"); };
+        if (anim) timers.push(setTimeout(after, groups.length * 650 + 500)); else after();
+      });
+      setPressed(true); status.textContent = TF.sGrouped.replace("__N__", groups.length);
+    }
+    bPlay.addEventListener("click", function () {
+      clear(); scatter();
+      if (reduceMotion) { timers.push(setTimeout(function () { group(false); }, 900)); return; }
+      timers.push(setTimeout(function () { group(true); }, 700));
+    });
+    bLoose.addEventListener("click", function () { clear(); cursor.classList.remove("is-on"); scatter(); });
+    bGroup.addEventListener("click", function () { group(false); });
+    window.addEventListener("resize", function () { if (fj.classList.contains("is-scattered")) group(false); });
+  });
 })();

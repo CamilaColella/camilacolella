@@ -8,7 +8,7 @@ short_title: Research Ops and scaling research
 title: "Research Ops across three teams: handbook, repository and planning"
 description: "Research Ops case. A UX Research handbook, templates, a repository with a taxonomy and quality criteria at a fintech; research embedded in Scrum roadmap planning in insurance; AI-assisted frameworks and workflows at a co-creation lab."
 dek: "In three different contexts I ran into the same problem: studies that weren't reused, requests that came too late and criteria that depended on each person. This case brings together what I designed so studies could be found, followed shared criteria and reached decisions in time."
-card: A UX Research handbook, templates, a repository with a taxonomy, quality criteria and research embedded in Scrum planning. I separate what was implemented from what was proposed.
+card: "I designed handbooks, templates, a repository and criteria so research can be found and reused, and brought it into Scrum teams' planning. Three interventions, in fintech, insurance and consulting."
 capabilities: [research-ops]
 context: Fintech, insurance and consulting · three interventions
 role: UX Researcher · process design and methodological support

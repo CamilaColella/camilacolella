@@ -9,7 +9,7 @@ short_title: Onboarding and activation at a fintech
 title: "Researching drop-off in a fintech sign-up flow"
 description: "UX Research and Product Analytics case at a fintech. I triangulated funnel data, interviews, usability tests and a market benchmark to explain drop-off during identity verification and define hypotheses and tracking metrics."
 dek: Funnel data showed where sign-up broke down, but not why. I combined funnel analysis, interviews with people who completed and abandoned the process, moderated tests and a market benchmark to explain those drop-offs and turn them into measurable design hypotheses.
-card: I triangulated funnel data, interviews, think-aloud tests and a benchmark to explain drop-off in identity verification. Recommendations were tied to metrics and tracking dashboards.
+card: "The funnel showed where sign-up broke down, but not why. I combined funnel data, interviews and tests, and the work ended in prioritized improvements with metrics and tracking dashboards."
 why: it combines qualitative research, funnel analysis and interface design criteria in a critical, regulated flow.
 capabilities: [product-research, product-design]
 context: Fintech · sign-up and activation of new users
@@ -171,6 +171,33 @@ The research started from four hypotheses: that unclear information caused drop-
 3. **Progress was invisible.** Without an indication of steps and what was pending, sign-up felt longer than it was.
 
 All three were problems of **understanding and trust** in a process with mandatory controls. Since those steps couldn't be removed, the proposal was to explain them better.
+
+<figure class="artifact" aria-labelledby="o2d-t">
+{% include artifact-head.html id="o2d" kind="illustrative" title="From signals to findings: how the sources were grouped" question="Which explanation repeated across the funnel, interviews and tests?" %}
+<div class="artifact__body">
+<div class="fj" data-fj data-label="Grouping onboarding signals">
+<div class="fj__canvas">
+<section class="fj__group" style="--g:var(--d-1)" aria-label="Identity verification creates distrust"><h4 class="fj__label">Identity verification creates distrust</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Funnel</span>Drop-offs concentrated in identity verification</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Interview</span>People didn't understand why certain data was requested</li>
+<li class="fj__note fj__note--c"><span class="fj__src">Test</span>Hesitation before submitting documents</li>
+</ul><p class="fj__insight">→ Explain the purpose and use of the data</p></section>
+<section class="fj__group" style="--g:var(--d-2)" aria-label="Errors aren't actionable"><h4 class="fj__label">Errors aren't actionable</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Funnel</span>Retries and exits after an error</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Interview</span>Messages that didn't say how to fix the problem</li>
+<li class="fj__note fj__note--c"><span class="fj__src">Test</span>The same error repeated several times</li>
+</ul><p class="fj__insight">→ Errors with cause, fix and action</p></section>
+<section class="fj__group" style="--g:var(--d-3)" aria-label="Progress is invisible"><h4 class="fj__label">Progress is invisible</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Funnel</span>Drop-off in intermediate steps</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Interview</span>A sense that the process never ended</li>
+<li class="fj__note fj__note--c"><span class="fj__src">Test</span>Questions about how much was left</li>
+</ul><p class="fj__insight">→ Show steps and what's pending</p></section>
+</div>
+<ul class="fj__legend" aria-hidden="true"><li><i class=""></i>Funnel</li><li><i class="b"></i>Interviews</li><li><i class="c"></i>Tests</li></ul>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> treating as a finding only what repeated across all three sources, and moving straight to a design hypothesis. Illustrative: notes summarize study patterns and are not participant quotes.</figcaption>
+</figure>
 </section>
 
 <section id="design" markdown="1">

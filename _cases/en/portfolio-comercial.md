@@ -8,7 +8,7 @@ short_title: Service portfolio strategy
 title: "Service offering strategy for a consultancy"
 description: "Business strategy and service design case. An offering benchmark, triangulation of buying signals and the design of a service architecture organized by problem, deliverable and expected outcome, with criteria for what to validate before investing."
 dek: "A consultancy wanted to know whether it should create new practices to respond to the market. I contrasted published offerings, documented cases and buying signals, and recommended starting with reversible moves: present services by problem, and validate buyer, budget and margin before retraining teams."
-card: An offering benchmark, triangulation of buying signals and a service architecture organized by problem. I recommended reversible adjustments before creating new practices. Commercial validation pending.
+card: "A consultancy was considering new practices. Based on an offering benchmark and buying signals, I recommended first organizing services by problem and validating buyer and margin before retraining teams."
 capabilities: [strategy-ai, market-research, cx-service-design]
 context: Technology and experience consultancy · follow-up to the role demand study
 role: Benchmark, source triangulation and offering proposal design

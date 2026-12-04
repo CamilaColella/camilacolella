@@ -18,7 +18,7 @@ Portfolio profesional de una UX Researcher. Jekyll 3.10 (gema `github-pages`), s
 - `_includes/`: componentes (`status.html`, `artifact-head.html`, `case-row.html`, `cases-index.html`, `career-page.html`, `contact.html`) y CSS en `_includes/css/`.
 - `_layouts/case.html`: plantilla de caso (portada ilustrada, “Cómo lo abordé” con `methods` del front matter, índice lateral, anterior/siguiente).
 - `assets/img/cases/*.svg`: portadas ilustradas, generadas con `python3 scripts/covers.py` (sin texto ni datos reales).
-- `assets/js/main.js`: mejoras progresivas. `scripts/`: OG, CV y capturas. `tests/qa.js`: QA automatizado.
+- `assets/js/main.js`: mejoras progresivas (secuencias `[data-seq]`, tableros tipo FigJam `[data-fj]`, filtros). `scripts/`: OG, CV y capturas. `tests/qa.js`: QA automatizado.
 
 ## Antes de cerrar cualquier cambio
 `jekyll build` sin errores → `npm run qa` (0 violaciones, 0 desbordes) → `npm run links` → revisar capturas a 390 y 1440 px. Si cambió un título o estado de caso: `npm run og`. Si cambió `career.yml`: `npm run cv`.

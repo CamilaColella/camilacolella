@@ -8,10 +8,10 @@ short_title: Diseño metodológico en un laboratorio de cocreación
 title: "Diseño metodológico en consultoría y preventa"
 description: Caso de diseño metodológico y facilitación en un laboratorio de cocreación. Cómo convierto una demanda difusa en una pregunta abordable, selecciono técnicas según el contexto y dejo decisiones y recursos reutilizables.
 dek: En consultoría, los pedidos llegan como "queremos un workshop" o "necesitamos alinear a los equipos". Mi trabajo es convertir ese pedido en una pregunta que se pueda responder, elegir la técnica que mejor funcione con esa audiencia y cerrar con una decisión o un próximo paso concreto.
-card: Entrevistas con stakeholders y ejecutivos, propuestas metodológicas de preventa, selección de técnicas según contexto, facilitación de divergencia y convergencia, registro de decisiones y frameworks reutilizables.
+card: "Cómo convierto pedidos como “queremos un workshop” en una pregunta, una técnica adecuada a la audiencia y una decisión registrada. Incluye propuestas de preventa y recursos reutilizables para el equipo."
 capabilities: [facilitation, research-ops, strategy-ai]
 context: Laboratorio de cocreación de una consultora tecnológica · clientes de distintas industrias
-role: Diseño metodológico, facilitación y desarrollo de frameworks
+role: "Diseño metodológico, facilitación y recursos para el equipo"
 methods:
   - { icon: brief, label: "Brief metodológico" }
   - { icon: matrix, label: "Selección de técnicas" }

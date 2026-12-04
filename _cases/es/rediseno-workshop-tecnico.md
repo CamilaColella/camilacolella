@@ -7,11 +7,11 @@ permalink: /casos/rediseno-workshop-tecnico/
 short_title: Rediseño de un workshop para equipos técnicos
 title: "Rediseño de un workshop para equipos técnicos de una entidad financiera"
 description: Caso de facilitación y gestión del cambio. Tras una primera sesión que la audiencia técnica leyó como abstracta, rediseñé encuadre, lenguaje y dinámicas hacia una mesa de dependencias, riesgos y capacidad con outputs operativos.
-dek: La primera presentación de una propuesta de cocreación a equipos de infraestructura, seguridad y operación de una entidad financiera no logró transmitir su valor. Diagnostiqué la brecha entre lo que quisimos decir y lo que se interpretó, y rediseñé la sesión con el lenguaje, las dinámicas y los outputs que esa audiencia reconoce como útiles.
-card: Diagnóstico de la brecha entre intención e interpretación, reencuadre del lenguaje y rediseño de dinámicas con dependency mapping, matrices de impacto y estimación individual antes de la discusión grupal.
+dek: "La primera presentación de una propuesta de cocreación a equipos de infraestructura, seguridad y operación de una entidad financiera no logró mostrar su valor. Analicé por qué y rediseñé la sesión con el lenguaje, las dinámicas y los entregables que esa audiencia reconoce como útiles."
+card: "Una propuesta de cocreación no convenció a equipos de infraestructura y seguridad de una entidad financiera. Rediseñé la sesión con el lenguaje, las dinámicas y los entregables que esa audiencia usa, como el mapa de dependencias."
 capabilities: [facilitation, cx-service-design]
 context: Entidad financiera · equipos técnicos y operativos
-role: Diagnóstico del encuadre, mini desk research y diseño metodológico
+role: "Diagnóstico, desk research y rediseño de la sesión"
 methods:
   - { icon: audit, label: "Análisis de la audiencia y de la sesión previa" }
   - { icon: desk, label: "Desk research" }

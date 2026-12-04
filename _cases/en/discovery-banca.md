@@ -8,7 +8,7 @@ short_title: Discovery in regulated banking
 title: "Discovery in banking: what can change and what can't"
 description: "Product discovery case in banking. I supported product squads in separating experience friction, regulatory constraints and technical dependencies, and in turning evidence into scope and prioritization criteria."
 dek: In banking, many friction points can't be removed because they come from regulation, risk controls or technical dependencies. I supported product squads in discovery to tell apart what could be changed, what needed a better explanation and what required coordination with other areas.
-card: I supported product squads in telling apart experience friction, regulatory constraints and technical dependencies, and in turning evidence into scope and prioritization criteria.
+card: "I helped a bank's product squads separate experience friction, regulatory constraints and technical dependencies, and turn that evidence into scope and prioritization criteria."
 capabilities: [product-research, cx-service-design]
 context: Banking · digital products with regulatory requirements
 role: Senior UX Researcher · methodological support to product squads (through a consultancy)

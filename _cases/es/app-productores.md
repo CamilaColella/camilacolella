@@ -9,7 +9,7 @@ short_title: Investigar antes de construir una app
 title: "¿Una app nueva o una web mejor? Investigar antes de invertir en un canal"
 description: Caso de UX Research en seguros. La investigación contrastó interés declarado y rutinas reales de productores, y la organización decidió no desarrollar la app y priorizar la web existente.
 dek: Una aseguradora evaluaba desarrollar una app móvil para sus productores. Diseñé una investigación para responder si esa app resolvía una necesidad que la web no cubría, o si sumaba un canal más que mantener.
-card: La investigación contrastó interés declarado con rutinas y herramientas reales. La organización decidió no avanzar con la app en ese momento y concentrar el esfuerzo en la web existente.
+card: "Una aseguradora evaluaba una app para sus productores. La investigación contrastó el interés declarado con sus rutinas y herramientas, y la organización decidió priorizar la web existente."
 why: la investigación se hizo antes de construir y llevó a no invertir en un canal nuevo.
 capabilities: [product-research, strategy-ai]
 context: Aseguradora · canal digital para productores (intermediarios)

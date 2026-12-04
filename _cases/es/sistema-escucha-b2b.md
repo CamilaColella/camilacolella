@@ -9,11 +9,11 @@ short_title: Sistema de escucha y satisfacción B2B
 title: "De un pedido de encuesta a un sistema de escucha de clientes B2B"
 description: Caso de CX y Service Design en una consultora B2B. Reencuadré un pedido de CSAT como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, taxonomía, reglas de derivación, automatizaciones y un piloto por validar.
 dek: El pedido inicial era una encuesta de satisfacción para clientes. En la investigación vi que el feedback ya llegaba, pero sin un registro común, sin criterio para clasificarlo y sin nadie responsable de cerrarlo. Diseñé ese circuito, con la encuesta como una de sus partes.
-card: "Reencuadré un pedido de CSAT como sistema de escucha: blueprints AS-IS y TO-BE, momentos de medición, taxonomía, derivación, close-the-loop y automatizaciones. MVP diseñado; piloto pendiente."
+card: "Un pedido de encuesta de satisfacción terminó en un sistema de escucha de clientes: blueprints, instrumentos, reglas de derivación, responsables y automatizaciones. MVP diseñado; piloto pendiente."
 why: es el caso más completo de Service Design y CX, y muestra cómo paso de un diagnóstico a un modelo operativo con responsables.
 capabilities: [cx-service-design, facilitation, research-ops]
 context: Consultora tecnológica B2B · proyecto interno de Operaciones
-role: Research, Service Design y diseño metodológico
+role: "Investigación, diseño del servicio y facilitación de workshops"
 methods:
   - { icon: interview, label: "Entrevistas semiestructuradas" }
   - { icon: affinity, label: "Affinity mapping" }
@@ -97,43 +97,25 @@ Con una encuesta sola, la organización iba a tener un número y nadie encargado
 <figure class="artifact" aria-labelledby="e2-t">
 {% include artifact-head.html id="e2" kind="synthetic" title="Affinity mapping: de notas sueltas a patrones" question="¿Qué tenían en común las observaciones de distintos equipos?" %}
 <div class="artifact__body">
-<div class="seq" data-seq data-label="Affinity mapping">
-<ol class="seq__steps">
-<li class="seq__step" data-title="Observaciones sueltas">
-<h4 class="seq__title"><span class="n">1</span> Observaciones sueltas</h4>
-<p class="seq__text">Cada nota es una observación de entrevista, escrita como hecho y no como opinión.</p>
-<ul class="notes-loose">
-<li>El feedback llega en la reunión mensual, si el cliente lo menciona</li>
-<li>Cada líder anota los comentarios en un lugar distinto</li>
-<li>Un reclamo se resolvió, pero nadie le avisó al cliente</li>
-<li>Una necesidad nueva quedó en una charla y no llegó a Comercial</li>
-<li>No está claro quién decide si algo es urgente</li>
-<li>Los reconocimientos al equipo no quedan registrados</li>
-<li>La renovación se entera tarde de los problemas</li>
-<li>Se pregunta "¿cómo venimos?" sin escala común</li>
-</ul>
-</li>
-<li class="seq__step" data-title="Clusters">
-<h4 class="seq__title"><span class="n">2</span> Clusters</h4>
-<p class="seq__text">Las notas se agrupan por lo que revelan del circuito, no por el área que las mencionó.</p>
-<div class="board">
-<div class="cluster cluster--1"><h4>Captura informal</h4><ul><li>El feedback llega en la reunión mensual, si el cliente lo menciona</li><li>Se pregunta "¿cómo venimos?" sin escala común</li></ul></div>
-<div class="cluster cluster--2"><h4>Registro disperso</h4><ul><li>Cada líder anota los comentarios en un lugar distinto</li><li>Los reconocimientos al equipo no quedan registrados</li></ul></div>
-<div class="cluster cluster--3"><h4>Sin responsable de cierre</h4><ul><li>Un reclamo se resolvió, pero nadie le avisó al cliente</li><li>No está claro quién decide si algo es urgente</li></ul></div>
-<div class="cluster cluster--4"><h4>Señales que no llegan</h4><ul><li>Una necesidad nueva quedó en una charla y no llegó a Comercial</li><li>La renovación se entera tarde de los problemas</li></ul></div>
+<div class="fj" data-fj data-label="Affinity mapping">
+<div class="fj__canvas">
+<section class="fj__group" style="--g:var(--d-1)" aria-label="Captura informal"><h4 class="fj__label">Captura informal</h4><ul class="fj__notes">
+<li class="fj__note">El feedback llega en la reunión mensual, si el cliente lo menciona</li>
+<li class="fj__note">Se pregunta "¿cómo venimos?" sin escala común</li>
+</ul><p class="fj__insight">→ Momentos de medición definidos y una escala comparable</p></section>
+<section class="fj__group" style="--g:var(--d-2)" aria-label="Registro disperso"><h4 class="fj__label">Registro disperso</h4><ul class="fj__notes">
+<li class="fj__note">Cada líder anota los comentarios en un lugar distinto</li>
+<li class="fj__note">Los reconocimientos al equipo no quedan registrados</li>
+</ul><p class="fj__insight">→ Un registro común con categorías compartidas</p></section>
+<section class="fj__group" style="--g:var(--d-3)" aria-label="Sin responsable de cierre"><h4 class="fj__label">Sin responsable de cierre</h4><ul class="fj__notes">
+<li class="fj__note">Un reclamo se resolvió, pero nadie le avisó al cliente</li>
+<li class="fj__note">No está claro quién decide si algo es urgente</li>
+</ul><p class="fj__insight">→ Reglas de derivación, responsables y close-the-loop</p></section>
+<section class="fj__group" style="--g:var(--d-4)" aria-label="Señales que no llegan"><h4 class="fj__label">Señales que no llegan</h4><ul class="fj__notes">
+<li class="fj__note">Una necesidad nueva quedó en una charla y no llegó a Comercial</li>
+<li class="fj__note">La renovación se entera tarde de los problemas</li>
+</ul><p class="fj__insight">→ Rutas para oportunidades comerciales y temas recurrentes</p></section>
 </div>
-</li>
-<li class="seq__step" data-title="Patrones e implicancias">
-<h4 class="seq__title"><span class="n">3</span> Patrones e implicancias de diseño</h4>
-<p class="seq__text">Cada cluster se traduce en un componente que el sistema debe tener.</p>
-<div class="board">
-<div class="cluster cluster--1"><h4>Captura informal</h4><p class="insight">→ Momentos de medición definidos y una escala comparable</p></div>
-<div class="cluster cluster--2"><h4>Registro disperso</h4><p class="insight">→ Un registro común con categorías compartidas</p></div>
-<div class="cluster cluster--3"><h4>Sin responsable de cierre</h4><p class="insight">→ Reglas de derivación, responsables y close-the-loop</p></div>
-<div class="cluster cluster--4"><h4>Señales que no llegan</h4><p class="insight">→ Rutas específicas para oportunidades comerciales y temas recurrentes</p></div>
-</div>
-</li>
-</ol>
 </div>
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> mostrar que el problema estaba en la gestión del feedback y justificar el reencuadre ante Operaciones. Datos sintéticos: las notas son ejemplos representativos redactados para el portfolio, no verbatims.</figcaption>

@@ -9,11 +9,11 @@ short_title: B2B customer listening and satisfaction system
 title: "From a survey request to a B2B client listening system"
 description: "CX and service design case at a B2B consultancy. I reframed a CSAT request as a listening system with AS-IS and TO-BE blueprints, instruments, taxonomy, routing rules, automations and a pilot still to be validated."
 dek: The initial request was a customer satisfaction survey. The research showed that feedback was already coming in, but with no shared record, no criteria to classify it and no one responsible for closing it. I designed that process, with the survey as one of its parts.
-card: "I reframed a CSAT request as a listening system: AS-IS and TO-BE blueprints, measurement moments, taxonomy, routing, close-the-loop and automations. MVP designed; pilot pending."
+card: "A request for a satisfaction survey became a customer listening system: blueprints, instruments, routing rules, owners and automations. MVP designed; pilot pending."
 why: it's the most complete service design and CX case, and shows how I move from diagnosis to an operating model with clear owners.
 capabilities: [cx-service-design, facilitation, research-ops]
 context: B2B technology consultancy · internal Operations project
-role: Research, service design and methodological design
+role: "Research, service design and workshop facilitation"
 methods:
   - { icon: interview, label: "Semi-structured interviews" }
   - { icon: affinity, label: "Affinity mapping" }
@@ -97,43 +97,25 @@ With a survey alone, the organization would have a number and no one in charge o
 <figure class="artifact" aria-labelledby="e2-t">
 {% include artifact-head.html id="e2" kind="synthetic" title="Affinity mapping: from loose notes to patterns" question="What did observations from different teams have in common?" %}
 <div class="artifact__body">
-<div class="seq" data-seq data-label="Affinity mapping">
-<ol class="seq__steps">
-<li class="seq__step" data-title="Loose observations">
-<h4 class="seq__title"><span class="n">1</span> Loose observations</h4>
-<p class="seq__text">Each note is an interview observation, written as a fact rather than an opinion.</p>
-<ul class="notes-loose">
-<li>Feedback comes up in the monthly meeting, if the client mentions it</li>
-<li>Each lead writes comments down in a different place</li>
-<li>A complaint was solved, but nobody told the client</li>
-<li>A new need stayed in a chat and never reached Sales</li>
-<li>It's unclear who decides whether something is urgent</li>
-<li>Recognition for the team isn't recorded</li>
-<li>Renewal learns about problems late</li>
-<li>People ask "how are we doing?" with no common scale</li>
-</ul>
-</li>
-<li class="seq__step" data-title="Clusters">
-<h4 class="seq__title"><span class="n">2</span> Clusters</h4>
-<p class="seq__text">Notes are grouped by what they reveal about the process, not by the area that mentioned them.</p>
-<div class="board">
-<div class="cluster cluster--1"><h4>Informal capture</h4><ul><li>Feedback comes up in the monthly meeting, if the client mentions it</li><li>People ask "how are we doing?" with no common scale</li></ul></div>
-<div class="cluster cluster--2"><h4>Scattered records</h4><ul><li>Each lead writes comments down in a different place</li><li>Recognition for the team isn't recorded</li></ul></div>
-<div class="cluster cluster--3"><h4>No one closes the loop</h4><ul><li>A complaint was solved, but nobody told the client</li><li>It's unclear who decides whether something is urgent</li></ul></div>
-<div class="cluster cluster--4"><h4>Signals that don't arrive</h4><ul><li>A new need stayed in a chat and never reached Sales</li><li>Renewal learns about problems late</li></ul></div>
+<div class="fj" data-fj data-label="Affinity mapping">
+<div class="fj__canvas">
+<section class="fj__group" style="--g:var(--d-1)" aria-label="Informal capture"><h4 class="fj__label">Informal capture</h4><ul class="fj__notes">
+<li class="fj__note">Feedback comes up in the monthly meeting, if the client mentions it</li>
+<li class="fj__note">People ask "how are we doing?" with no common scale</li>
+</ul><p class="fj__insight">→ Defined measurement moments and a comparable scale</p></section>
+<section class="fj__group" style="--g:var(--d-2)" aria-label="Scattered records"><h4 class="fj__label">Scattered records</h4><ul class="fj__notes">
+<li class="fj__note">Each lead writes comments down in a different place</li>
+<li class="fj__note">Recognition for the team isn't recorded</li>
+</ul><p class="fj__insight">→ A shared record with common categories</p></section>
+<section class="fj__group" style="--g:var(--d-3)" aria-label="No one closes the loop"><h4 class="fj__label">No one closes the loop</h4><ul class="fj__notes">
+<li class="fj__note">A complaint was solved, but nobody told the client</li>
+<li class="fj__note">It's unclear who decides whether something is urgent</li>
+</ul><p class="fj__insight">→ Routing rules, owners and close-the-loop</p></section>
+<section class="fj__group" style="--g:var(--d-4)" aria-label="Signals that don't arrive"><h4 class="fj__label">Signals that don't arrive</h4><ul class="fj__notes">
+<li class="fj__note">A new need stayed in a chat and never reached Sales</li>
+<li class="fj__note">Renewal learns about problems late</li>
+</ul><p class="fj__insight">→ Specific routes for sales opportunities and recurring issues</p></section>
 </div>
-</li>
-<li class="seq__step" data-title="Patterns and implications">
-<h4 class="seq__title"><span class="n">3</span> Patterns and design implications</h4>
-<p class="seq__text">Each cluster becomes a component the system must have.</p>
-<div class="board">
-<div class="cluster cluster--1"><h4>Informal capture</h4><p class="insight">→ Defined measurement moments and a comparable scale</p></div>
-<div class="cluster cluster--2"><h4>Scattered records</h4><p class="insight">→ A shared record with common categories</p></div>
-<div class="cluster cluster--3"><h4>No one closes the loop</h4><p class="insight">→ Routing rules, owners and close-the-loop</p></div>
-<div class="cluster cluster--4"><h4>Signals that don't arrive</h4><p class="insight">→ Specific routes for sales opportunities and recurring issues</p></div>
-</div>
-</li>
-</ol>
 </div>
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> showing that the problem was in how feedback was managed, and justifying the reframe to Operations. Synthetic data: the notes are representative examples written for this portfolio, not verbatims.</figcaption>

@@ -8,12 +8,12 @@ permalink: /en/cases/executive-ai-workshop/
 short_title: Executive workshop on AI adoption
 title: "A workshop with 20 leaders to identify AI adoption barriers and service opportunities"
 description: "Strategic facilitation and research case. Desk research on executive tensions, design of a workshop with technology leaders, thematic analysis of what they produced and translation of AI adoption barriers into service opportunities."
-dek: "A session with 20 technology and product leaders from different industries had two goals at once: deliver value to participants and open sales conversations. I did the research that adapted needs, concerns, communication styles and AI trends to this audience, and turned it into the workshop's content, presentation and activities."
-card: Desk research, prompts and activities (Iceberg, First step and Lever), thematic analysis and a commercial synthesis. Exploratory findings; opportunities still to be validated.
+dek: "A workshop with 20 technology and product leaders had two goals: be useful to participants and open sales conversations for the consultancy. I researched what concerns this audience about AI and how they prefer to communicate, and used it to design the content, presentation and activities."
+card: "I researched the audience and designed the content and activities of a workshop with 20 leaders. Analyzing what was produced in the room led to five service hypotheses and a new line of research on AI governance."
 why: it shows the full arc of strategic facilitation, from prior research to commercial application, with explicit limits on what can be inferred.
 capabilities: [facilitation, strategy-ai, market-research]
 context: B2B session with 20 technology and product leaders from different industries, co-organized with a technology vendor
-role: Audience research, content and activity design, co-facilitation and synthesis
+role: "Audience research, content and activity design, co-facilitation and synthesis"
 methods:
   - { icon: desk, label: "Desk research" }
   - { icon: workshop, label: "Low-exposure activities" }
@@ -186,6 +186,33 @@ After the session I analyzed three sources: the live poll, the group actions and
 </ol>
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> making every recommendation traceable to what was produced in the room. 20 leaders took part; the number of actions collected is not published.</figcaption>
+</figure>
+
+<figure class="artifact" aria-labelledby="w5-t">
+{% include artifact-head.html id="w5" kind="reconstruction" title="Workshop actions grouped by theme" question="Which actions depended on the organization and which on each leader?" %}
+<div class="artifact__body">
+<div class="fj" data-fj data-label="Grouping workshop actions">
+<div class="fj__canvas">
+<section class="fj__group" style="--g:var(--d-1)" aria-label="Value"><h4 class="fj__label">Value</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Group</span>Define a narrow use case</li>
+<li class="fj__note"><span class="fj__src">Group</span>Agree on a success criterion</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Individual</span>Explore a process of their own</li>
+</ul></section>
+<section class="fj__group" style="--g:var(--d-2)" aria-label="Governance"><h4 class="fj__label">Governance</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Group</span>Identify risks</li>
+<li class="fj__note"><span class="fj__src">Group</span>Define owners</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Individual</span>Review the area's constraints</li>
+</ul></section>
+<section class="fj__group" style="--g:var(--d-3)" aria-label="Adoption"><h4 class="fj__label">Adoption</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Group</span>Survey training needs</li>
+<li class="fj__note"><span class="fj__src">Group</span>Plan support</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Individual</span>Identify training for the team</li>
+</ul></section>
+</div>
+<ul class="fj__legend" aria-hidden="true"><li><i class=""></i>Group action</li><li><i class="b"></i>Individual action</li></ul>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> comparing both levels and seeing which themes needed organizational support. Reconstruction with representative examples; the number of actions is not published.</figcaption>
 </figure>
 </section>
 

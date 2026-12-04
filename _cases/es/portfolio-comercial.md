@@ -8,7 +8,7 @@ short_title: Estrategia de portfolio comercial
 title: "Estrategia de oferta de servicios para una consultora"
 description: Caso de estrategia de negocio y Service Design. Benchmark de oferta, triangulación de señales de compra y diseño de una arquitectura de servicios organizada por problema, entregable y resultado esperado, con criterios para decidir qué validar antes de invertir.
 dek: "Una consultora quería saber si debía crear nuevas prácticas para responder al mercado. Contrasté oferta publicada, casos documentados y señales de compra, y recomendé empezar por movimientos reversibles: presentar los servicios por problema y validar comprador, presupuesto y margen antes de reconvertir equipos."
-card: Benchmark de oferta, triangulación de señales de compra y arquitectura de servicios por problema. Recomendé ajustes reversibles antes de crear prácticas nuevas. Validación comercial pendiente.
+card: "Una consultora evaluaba crear prácticas nuevas. Con un benchmark de oferta y señales de compra, recomendé ordenar primero los servicios por problema y validar comprador y margen antes de reconvertir equipos."
 capabilities: [strategy-ai, market-research, cx-service-design]
 context: Consultora de tecnología y experiencia · continuación del estudio de demanda de roles
 role: Benchmark, triangulación de fuentes y diseño de la propuesta de oferta

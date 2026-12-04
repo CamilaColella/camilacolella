@@ -7,11 +7,11 @@ permalink: /en/cases/technical-workshop-redesign/
 short_title: Redesigning a workshop for technical teams
 title: "Redesigning a workshop for technical teams at a financial institution"
 description: "Facilitation and change management case. After a first session that a technical audience read as abstract, I redesigned the framing, language and activities into a working session on dependencies, risks and capacity with operational outputs."
-dek: The first presentation of a co-creation proposal to infrastructure, security and operations teams at a financial institution didn't get its value across. I diagnosed the gap between what we meant and what was understood, and redesigned the session with the language, activities and outputs that audience recognizes as useful.
-card: Diagnosis of the gap between intent and interpretation, reframed language and redesigned activities with dependency mapping, impact matrices and individual estimation before group discussion.
+dek: "The first presentation of a co-creation proposal to a financial institution's infrastructure, security and operations teams failed to show its value. I analyzed why and redesigned the session with the language, activities and outputs that audience sees as useful."
+card: "A co-creation proposal didn't land with a financial institution's infrastructure and security teams. I redesigned the session with the language, activities and outputs that audience uses, such as a dependency map."
 capabilities: [facilitation, cx-service-design]
 context: Financial institution · technical and operations teams
-role: Framing diagnosis, short desk research and methodological design
+role: "Diagnosis, desk research and session redesign"
 methods:
   - { icon: audit, label: "Analysis of the audience and previous session" }
   - { icon: desk, label: "Desk research" }

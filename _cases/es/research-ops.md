@@ -8,7 +8,7 @@ short_title: Research Ops y escalabilidad de la investigación
 title: "Research Ops en tres equipos: manual, repositorio y planificación"
 description: Caso de Research Ops. Manual de UX Research, plantillas, repositorio con taxonomía y criterios de calidad en una fintech; integración de research al roadmap Scrum en seguros; frameworks y workflows con IA en un laboratorio de cocreación.
 dek: "En tres contextos distintos me encontré con el mismo problema: estudios que no se reutilizaban, pedidos que llegaban tarde y criterios que dependían de cada persona. Este caso reúne lo que diseñé para que los estudios se pudieran encontrar, siguieran criterios comunes y llegaran a tiempo a las decisiones."
-card: Manual de UX Research, plantillas, repositorio con taxonomía, criterios de calidad e integración de research a la planificación Scrum. Distingo lo implementado de lo propuesto.
+card: "Diseñé manuales, plantillas, repositorio y criterios para que la investigación se pueda encontrar y reutilizar, y la integré a la planificación de equipos Scrum. Tres intervenciones, en fintech, seguros y consultoría."
 capabilities: [research-ops]
 context: Fintech, seguros y consultoría · tres intervenciones
 role: UX Researcher · diseño de procesos y acompañamiento metodológico

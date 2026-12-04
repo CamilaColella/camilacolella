@@ -9,7 +9,7 @@ short_title: Research before building an app
 title: "A new app or a better website? Research before investing in a channel"
 description: "UX Research case in insurance. The research contrasted stated interest with brokers' real routines, and the organization decided not to build the app and to prioritize the existing website."
 dek: An insurer was considering a mobile app for its brokers. I designed research to answer whether that app solved a need the website didn't cover, or just added one more channel to maintain.
-card: The research contrasted stated interest with real routines and tools. The organization decided not to move forward with the app at that time and to focus on the existing website.
+card: "An insurer was considering an app for its brokers. The research set stated interest against their routines and tools, and the organization decided to prioritize the existing website."
 why: the research happened before building and led to not investing in a new channel.
 capabilities: [product-research, strategy-ai]
 context: Insurer · digital channel for brokers (intermediaries)

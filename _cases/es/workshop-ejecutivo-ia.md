@@ -8,12 +8,12 @@ permalink: /casos/workshop-ejecutivo-ia/
 short_title: Workshop ejecutivo sobre adopción de IA
 title: "Workshop con 20 líderes para detectar barreras de adopción de IA y oportunidades de servicio"
 description: Caso de facilitación estratégica e investigación. Desk research sobre tensiones ejecutivas, diseño de un workshop con líderes de tecnología, análisis temático de su producción y traducción de barreras de adopción de IA en oportunidades de servicio.
-dek: "Un encuentro con 20 líderes de tecnología y producto de distintas industrias tenía dos objetivos a la vez: aportar valor a los participantes y abrir conversaciones comerciales. Hice la investigación que adaptó necesidades, preocupaciones, estilos de comunicación y tendencias sobre IA al tipo de público, y la traduje en el contenido, la presentación y las dinámicas del workshop."
-card: Desk research, diseño de consignas y dinámicas (Iceberg, Primer paso y Palanca), análisis temático y síntesis comercial. Hallazgos exploratorios, oportunidades por validar.
+dek: "Un workshop con 20 líderes de tecnología y producto tenía dos objetivos: que les sirviera a los participantes y abrir conversaciones comerciales para la consultora. Investigué qué le preocupa a esa audiencia sobre la IA y cómo prefiere comunicarse, y con eso diseñé el contenido, la presentación y las dinámicas."
+card: "Investigué a la audiencia y diseñé el contenido y las dinámicas de un workshop con 20 líderes. El análisis de lo producido en sala dio cinco hipótesis de servicio y abrió una investigación sobre gobernanza de IA."
 why: muestra el proceso completo de una facilitación estratégica, desde la investigación previa hasta la aplicación comercial, con límites de inferencia explícitos.
 capabilities: [facilitation, strategy-ai, market-research]
 context: Encuentro B2B con 20 líderes de tecnología y producto de distintas industrias, organizado junto a un proveedor tecnológico
-role: Investigación de audiencia, diseño de contenido y dinámicas, co-facilitación y síntesis
+role: "Investigación de audiencia, diseño de contenido y dinámicas, cofacilitación y síntesis"
 methods:
   - { icon: desk, label: "Desk research" }
   - { icon: workshop, label: "Dinámicas de baja exposición" }
@@ -186,6 +186,33 @@ Después del encuentro analicé tres fuentes: el pulso en vivo, las acciones gru
 </ol>
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada recomendación pudiera rastrearse hasta lo producido en sala. Participaron 20 líderes; las cantidades de acciones relevadas no se publican.</figcaption>
+</figure>
+
+<figure class="artifact" aria-labelledby="w5-t">
+{% include artifact-head.html id="w5" kind="reconstruction" title="Acciones del workshop agrupadas por tema" question="¿Qué acciones dependían de la organización y cuáles de cada líder?" %}
+<div class="artifact__body">
+<div class="fj" data-fj data-label="Agrupamiento de acciones del workshop">
+<div class="fj__canvas">
+<section class="fj__group" style="--g:var(--d-1)" aria-label="Valor"><h4 class="fj__label">Valor</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Grupal</span>Definir un caso de uso acotado</li>
+<li class="fj__note"><span class="fj__src">Grupal</span>Acordar un criterio de éxito</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Individual</span>Explorar un proceso propio</li>
+</ul></section>
+<section class="fj__group" style="--g:var(--d-2)" aria-label="Gobernanza"><h4 class="fj__label">Gobernanza</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Grupal</span>Identificar riesgos</li>
+<li class="fj__note"><span class="fj__src">Grupal</span>Definir responsables</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Individual</span>Revisar restricciones del área</li>
+</ul></section>
+<section class="fj__group" style="--g:var(--d-3)" aria-label="Adopción"><h4 class="fj__label">Adopción</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Grupal</span>Relevar necesidades de capacitación</li>
+<li class="fj__note"><span class="fj__src">Grupal</span>Planificar acompañamiento</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Individual</span>Identificar capacitación para el equipo</li>
+</ul></section>
+</div>
+<ul class="fj__legend" aria-hidden="true"><li><i class=""></i>Acción grupal</li><li><i class="b"></i>Acción individual</li></ul>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> comparar los dos niveles y ver qué temas necesitaban acompañamiento de la organización. Reconstrucción con ejemplos representativos; no se publican las cantidades de acciones.</figcaption>
 </figure>
 </section>
 

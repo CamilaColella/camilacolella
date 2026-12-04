@@ -8,10 +8,10 @@ short_title: Demand for UX, CX and Product roles
 title: "What UX, CX and Product job ads ask for beyond the title"
 description: "Market research case. Design of a study of UX, CX and Product job ads in Argentina and Latin America, with inclusion criteria, deduplication, title normalization, coding of responsibilities and limits of inference."
 dek: The same job title can describe very different work. To understand which capabilities organizations look for, I designed a study that separates the published title from the responsibilities each ad describes, and made explicit what can be inferred from a purposive sample.
-card: Study design, selection criteria, deduplication, title normalization and coding of responsibilities. I separated what was observed from what was interpreted and from what needs validation.
+card: "I designed a study of job ads that separates the job title from the responsibilities it describes, so a consultancy could decide which capabilities to strengthen. It is exploratory: it doesn't estimate market size or trends."
 capabilities: [market-research, strategy-ai]
 context: Job market in Argentina and Latin America · input for a consultancy's offering decisions
-role: Research design, desk research and analysis
+role: "Study design, coding and analysis"
 methods:
   - { icon: desk, label: "Purposive sample of job ads" }
   - { icon: filter, label: "Deduplication and title normalization" }

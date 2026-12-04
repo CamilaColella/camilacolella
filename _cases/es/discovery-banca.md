@@ -8,7 +8,7 @@ short_title: Discovery en banca regulada
 title: "Discovery en banca: qué se puede cambiar y qué no"
 description: Caso de Product Discovery en banca. Acompañé células de producto para separar fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y traducir evidencia en criterios de alcance y priorización.
 dek: En banca, muchas fricciones no se pueden eliminar porque responden a normas, controles de riesgo o dependencias técnicas. Acompañé células de producto en discovery para distinguir qué se podía cambiar, qué había que explicar mejor y qué exigía coordinar con otras áreas.
-card: Acompañé células de producto para distinguir fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y convertir la evidencia en criterios de alcance y priorización.
+card: "Acompañé a células de producto de un banco a separar fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y a convertir esa evidencia en criterios de alcance y priorización."
 capabilities: [product-research, cx-service-design]
 context: Banca · productos digitales con requisitos regulatorios
 role: Senior UX Researcher · soporte metodológico a células de producto (vía consultora)

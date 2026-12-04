@@ -8,7 +8,7 @@ short_title: Back office and manual review flows
 title: "Back office and manual review flows for a fintech sign-up"
 description: "Interaction and process design case at a fintech. I contributed to designing a back office for reviewers and the manual review flows, states and exceptions, together with IT and Product."
 dek: When automatic verification isn't enough, a person reviews the application. I took part in designing and building the back office those reviewers used, and in planning the manual review flows, together with IT and Product.
-card: "I helped design the internal tool and the manual review flows: an application's journey, states, transitions and exceptions. Prototypes are illustrative reconstructions."
+card: "Together with IT and Product, I took part in designing the internal tool and manual review flows for sign-up: states, transitions and exceptions for each application."
 capabilities: [product-design, cx-service-design]
 context: Fintech · onboarding operations
 role: Onboarding Analyst · collaborative design with IT and Product

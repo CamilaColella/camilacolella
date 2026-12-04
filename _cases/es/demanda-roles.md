@@ -8,10 +8,10 @@ short_title: Demanda de roles UX, CX y Producto
 title: "Qué piden los avisos de UX, CX y Producto más allá del título"
 description: Caso de market research. Diseño de un estudio sobre avisos laborales de UX, CX y Producto en Argentina y Latinoamérica, con criterios de inclusión, deduplicación, normalización de títulos, codificación de responsabilidades y límites de inferencia.
 dek: Un mismo título de puesto puede describir trabajos muy distintos. Para entender qué capacidades buscan las organizaciones, diseñé un estudio que separa el título publicado de las responsabilidades que describe cada aviso, y dejé explícito qué se puede inferir de una muestra intencional.
-card: Diseño del estudio, criterios de selección, deduplicación, normalización de títulos y codificación de responsabilidades. Separé lo observado de lo interpretado y de lo que exige validación.
+card: "Diseñé un estudio de avisos laborales que separa el título del puesto de las responsabilidades que describe, para que una consultora decidiera qué capacidades fortalecer. Es exploratorio: no estima tamaño ni tendencias del mercado."
 capabilities: [market-research, strategy-ai]
 context: Mercado laboral de Argentina y Latinoamérica · insumo para decisiones de oferta de una consultora
-role: Diseño de investigación, desk research y análisis
+role: "Diseño del estudio, codificación y análisis"
 methods:
   - { icon: desk, label: "Muestreo intencional de avisos" }
   - { icon: filter, label: "Deduplicación y normalización de títulos" }

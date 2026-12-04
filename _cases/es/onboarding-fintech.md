@@ -9,7 +9,7 @@ short_title: Onboarding y activación en una fintech
 title: "Investigación del abandono en el alta de una fintech"
 description: Caso de UX Research y Product Analytics en una fintech. Triangulé funnel, entrevistas y tests de usabilidad para explicar abandonos en la validación de identidad y definir hipótesis y métricas de seguimiento.
 dek: Los datos del funnel mostraban en qué pasos se interrumpía el alta, pero no por qué. Combiné análisis de funnel, entrevistas con personas que completaron y abandonaron el proceso y tests moderados para explicar esas interrupciones y convertirlas en hipótesis de diseño medibles.
-card: Triangulé funnel, entrevistas y tests think-aloud para explicar abandonos en la validación de identidad. Las recomendaciones se vincularon a métricas y tableros de seguimiento.
+card: "El funnel mostraba dónde se cortaba el alta, pero no por qué. Crucé funnel, entrevistas y tests, y el trabajo terminó en mejoras priorizadas con métricas y tableros de seguimiento."
 why: integra investigación cualitativa, análisis de funnel y criterios de diseño de interfaz en un flujo crítico y regulado.
 capabilities: [product-research, product-design]
 context: Fintech · alta y activación de nuevos usuarios
@@ -171,6 +171,33 @@ La investigación partió de cuatro hipótesis: que la información poco clara p
 3. **El progreso era invisible.** Sin una indicación de pasos y pendientes, el alta se percibía más larga de lo que era.
 
 Los tres eran problemas de **comprensión y confianza** en un proceso con controles obligatorios. Como esos pasos no se podían quitar, la propuesta fue explicarlos mejor.
+
+<figure class="artifact" aria-labelledby="o2d-t">
+{% include artifact-head.html id="o2d" kind="illustrative" title="De señales a hallazgos: cómo se agruparon las fuentes" question="¿Qué explicación se repetía en el funnel, las entrevistas y los tests?" %}
+<div class="artifact__body">
+<div class="fj" data-fj data-label="Agrupamiento de señales del onboarding">
+<div class="fj__canvas">
+<section class="fj__group" style="--g:var(--d-1)" aria-label="La validación de identidad genera desconfianza"><h4 class="fj__label">La validación de identidad genera desconfianza</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Funnel</span>Interrupciones concentradas en la validación de identidad</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Entrevista</span>No se entendía para qué se pedían ciertos datos</li>
+<li class="fj__note fj__note--c"><span class="fj__src">Test</span>Dudas antes de enviar la documentación</li>
+</ul><p class="fj__insight">→ Explicar el propósito y el uso de los datos</p></section>
+<section class="fj__group" style="--g:var(--d-2)" aria-label="Los errores no son accionables"><h4 class="fj__label">Los errores no son accionables</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Funnel</span>Reintentos y salidas después de un error</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Entrevista</span>Mensajes que no decían cómo resolver el problema</li>
+<li class="fj__note fj__note--c"><span class="fj__src">Test</span>El mismo error se repetía varias veces</li>
+</ul><p class="fj__insight">→ Errores con causa, solución y acción</p></section>
+<section class="fj__group" style="--g:var(--d-3)" aria-label="El progreso es invisible"><h4 class="fj__label">El progreso es invisible</h4><ul class="fj__notes">
+<li class="fj__note"><span class="fj__src">Funnel</span>Abandono en pasos intermedios</li>
+<li class="fj__note fj__note--b"><span class="fj__src">Entrevista</span>Sensación de que el proceso no terminaba</li>
+<li class="fj__note fj__note--c"><span class="fj__src">Test</span>Preguntas sobre cuánto faltaba</li>
+</ul><p class="fj__insight">→ Mostrar pasos y pendientes</p></section>
+</div>
+<ul class="fj__legend" aria-hidden="true"><li><i class=""></i>Funnel</li><li><i class="b"></i>Entrevistas</li><li><i class="c"></i>Tests</li></ul>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> tomar como hallazgo solo lo que se repetía en las tres fuentes y pasar directo a una hipótesis de diseño. Ilustrativo: las notas resumen patrones del estudio, no son citas de participantes.</figcaption>
+</figure>
 </section>
 
 <section id="diseno" markdown="1">

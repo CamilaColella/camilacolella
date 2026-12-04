@@ -8,7 +8,7 @@ short_title: Back office y flujos de validación manual
 title: "Back office y flujos de validación manual en el alta de una fintech"
 description: Caso de diseño de interacción y procesos en una fintech. Contribuí al diseño de un back office para validadores y a los flujos de revisión manual, estados y excepciones, junto a IT y Producto.
 dek: Cuando una validación automática no alcanza, una persona revisa la solicitud. Participé en el diseño y desarrollo del back office que usaban esos validadores y en la planificación de los flujos de revisión manual, junto a IT y Producto.
-card: "Contribuí a diseñar la herramienta interna y los flujos de revisión manual: recorrido de una solicitud, estados, transiciones y excepciones. Los prototipos son reconstrucciones ilustrativas."
+card: "Participé, junto a IT y Producto, en el diseño de la herramienta interna y los flujos de revisión manual del alta: estados, transiciones y excepciones de cada solicitud."
 capabilities: [product-design, cx-service-design]
 context: Fintech · operación de onboarding
 role: Onboarding Analyst · diseño colaborativo con IT y Producto
