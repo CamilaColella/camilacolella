@@ -1,15 +1,16 @@
 ---
 lang: en
 ref: demanda-roles
-order: 11
-featured: false
+order: 6
+featured: true
+featured_order: 6
 permalink: /en/cases/ux-cx-role-demand/
-short_title: Demand for UX, CX and Product roles
-title: "What UX, CX and Product job ads ask for beyond the title"
+short_title: "Demand for UX, CX and Product capabilities"
+title: "Market research on UX, CX and Product capabilities"
 description: "Market research case. Design of a study of UX, CX and Product job ads in Argentina and Latin America, with inclusion criteria, deduplication, title normalization, coding of responsibilities and limits of inference."
-dek: The same job title can describe very different work. To understand which capabilities organizations look for, I designed a study that separates the published title from the responsibilities each ad describes, and made explicit what can be inferred from a purposive sample.
+dek: "A technology consultancy needed to understand which capabilities organizations look for, to guide its team and its offering. I designed an exploratory study of job ads from Argentina and Latin America and changed the unit of analysis from job titles to the responsibilities they describe. That revealed overlaps between profiles and set criteria for a second stage on the commercial offering."
 card: "I designed a study of job ads that separates the job title from the responsibilities it describes, so a consultancy could decide which capabilities to strengthen. It is exploratory: it doesn't estimate market size or trends."
-capabilities: [market-research, strategy-ai]
+capabilities: [research, strategy]
 context: Job market in Argentina and Latin America · input for a consultancy's offering decisions
 role: "Study design, coding and analysis"
 methods:
@@ -51,8 +52,8 @@ Reading it by title was misleading. "UX Designer", "Product Designer" or "CX Ana
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I set the questions, units of analysis and limits of inference.</li><li>I defined markets, search strategy and inclusion and exclusion criteria.</li><li>I built the title and function taxonomy and coded responsibilities.</li><li>I did the descriptive analysis and the report.</li></ul></div>
-<div><h3>Scope</h3><ul><li>The original dataset and report are not in this repository. Examples on this page are synthetic and don't represent real frequencies.</li><li>Volumes, distributions and cross-tabs will be added once verified.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I set the questions, units of analysis and limits of inference.</li><li>I defined markets, search strategy and inclusion and exclusion criteria.</li><li>I built the title and function taxonomy and coded responsibilities.</li><li>I did the descriptive analysis and the report.</li></ul></div>
+<div><h3>Scope and responsibilities</h3><ul><li>The original dataset and report are not in this repository. Examples on this page are synthetic and don't represent real frequencies.</li><li>Volumes, distributions and cross-tabs will be added once verified.</li></ul></div>
 </div>
 </section>
 

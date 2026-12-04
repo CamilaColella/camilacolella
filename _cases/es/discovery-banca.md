@@ -1,15 +1,15 @@
 ---
 lang: es
 ref: discovery-banca
-order: 4
+order: 10
 featured: false
 permalink: /casos/discovery-banca-regulada/
-short_title: Discovery en banca regulada
-title: "Discovery en banca: qué se puede cambiar y qué no"
+short_title: "Discovery en banca regulada"
+title: "Discovery de producto en entornos financieros regulados"
 description: Caso de Product Discovery en banca. Acompañé células de producto para separar fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y traducir evidencia en criterios de alcance y priorización.
-dek: En banca, muchas fricciones no se pueden eliminar porque responden a normas, controles de riesgo o dependencias técnicas. Acompañé células de producto en discovery para distinguir qué se podía cambiar, qué había que explicar mejor y qué exigía coordinar con otras áreas.
+dek: "En banca, la experiencia depende de requisitos regulatorios, políticas de riesgo, sistemas heredados y circuitos de aprobación. Acompañé a células de producto en discovery para distinguir fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y traducir esa complejidad en criterios de alcance, priorización y diseño."
 card: "Acompañé a células de producto de un banco a separar fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y a convertir esa evidencia en criterios de alcance y priorización."
-capabilities: [product-research, cx-service-design]
+capabilities: [discovery, research]
 context: Banca · productos digitales con requisitos regulatorios
 role: Senior UX Researcher · soporte metodológico a células de producto (vía consultora)
 methods:
@@ -47,8 +47,8 @@ Por eso no alcanzaba con listar dolores de usuarios. Para cada uno, el equipo ne
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Acompañé células de producto en procesos de discovery.</li><li>Relevé contexto, restricciones y perspectivas internas y de usuarios.</li><li>Asesoré metodológicamente la formulación de preguntas y el análisis de flujos.</li><li>Ayudé a traducir hallazgos en priorización, ajustes de flujos y redefinición de iniciativas.</li></ul></div>
-<div><h3>Alcance</h3><ul><li>Trabajé desde una consultora, asignada a un banco.</li><li>Las decisiones las tomaron las células de producto.</li><li>Los artefactos muestran el método con ejemplos genéricos.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Acompañé células de producto en procesos de discovery.</li><li>Relevé contexto, restricciones y perspectivas internas y de usuarios.</li><li>Asesoré metodológicamente la formulación de preguntas y el análisis de flujos.</li><li>Ayudé a traducir hallazgos en priorización, ajustes de flujos y redefinición de iniciativas.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>Trabajé desde una consultora, asignada a un banco.</li><li>Las decisiones las tomaron las células de producto.</li><li>Los artefactos muestran el método con ejemplos genéricos.</li></ul></div>
 </div>
 </section>
 
@@ -139,7 +139,7 @@ Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Acompañamiento metodológico a células de producto y traducción de hallazgos en criterios de priorización, ajustes de flujos y redefinición de iniciativas.</p></li>
-<li>{% include status.html type="pending" %}<p>Las decisiones específicas, cifras de impacto y pantallas no se publican: son confidenciales y no tengo evidencia documentada que pueda compartirse.</p></li>
+<li>{% include status.html type="pending" %}<p>Las decisiones específicas, cifras de impacto y pantallas no se publican: están sujetas a restricciones de confidencialidad.</p></li>
 </ul>
 </section>
 

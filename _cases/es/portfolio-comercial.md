@@ -1,15 +1,15 @@
 ---
 lang: es
 ref: portfolio-comercial
-order: 12
+order: 7
 featured: false
 permalink: /casos/portfolio-comercial/
-short_title: Estrategia de portfolio comercial
-title: "Estrategia de oferta de servicios para una consultora"
+short_title: "Oferta de servicios de una consultora"
+title: "Investigación de mercado aplicada al diseño de una oferta de servicios"
 description: Caso de estrategia de negocio y Service Design. Benchmark de oferta, triangulación de señales de compra y diseño de una arquitectura de servicios organizada por problema, entregable y resultado esperado, con criterios para decidir qué validar antes de invertir.
-dek: "Una consultora quería saber si debía crear nuevas prácticas para responder al mercado. Contrasté oferta publicada, casos documentados y señales de compra, y recomendé empezar por movimientos reversibles: presentar los servicios por problema y validar comprador, presupuesto y margen antes de reconvertir equipos."
+dek: "Como continuación del estudio de demanda de capacidades, analicé cómo podía evolucionar la oferta de una consultora tecnológica. Combiné benchmark, análisis de propuestas de valor y señales de mercado para separar oportunidades de comunicación, necesidades de desarrollo de capacidades e hipótesis que requerían validación comercial. Recomendé ordenar la oferta por problemas del cliente y empezar por iniciativas reversibles antes de encarar cambios organizacionales."
 card: "Una consultora evaluaba crear prácticas nuevas. Con un benchmark de oferta y señales de compra, recomendé ordenar primero los servicios por problema y validar comprador y margen antes de reconvertir equipos."
-capabilities: [strategy-ai, market-research, cx-service-design]
+capabilities: [strategy, discovery]
 context: Consultora de tecnología y experiencia · continuación del estudio de demanda de roles
 role: Benchmark, triangulación de fuentes y diseño de la propuesta de oferta
 methods:
@@ -49,8 +49,8 @@ La respuesta obvia era crear prácticas nuevas. Antes había que ver si el probl
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Benchmark de oferta y modalidades de servicio a partir de fuentes públicas.</li><li>Triangulación con el estudio de demanda y con casos documentados por proveedores.</li><li>Mapa de problemas del comprador, capacidades existentes y entregables.</li><li>Arquitectura de servicios y marco de priorización por evidencia y reversibilidad.</li></ul></div>
-<div><h3>Fuera de este caso</h3><ul><li>Datos comerciales internos: contratos, pipeline, costos y márgenes.</li><li>La decisión final sobre la oferta, que corresponde a la dirección.</li><li>Los nombres de las firmas relevadas, que se omiten.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Benchmark de oferta y modalidades de servicio a partir de fuentes públicas.</li><li>Triangulación con el estudio de demanda y con casos documentados por proveedores.</li><li>Mapa de problemas del comprador, capacidades existentes y entregables.</li><li>Arquitectura de servicios y marco de priorización por evidencia y reversibilidad.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>Datos comerciales internos: contratos, pipeline, costos y márgenes.</li><li>La decisión final sobre la oferta, que corresponde a la dirección.</li><li>Los nombres de las firmas relevadas, que se omiten.</li></ul></div>
 </div>
 </section>
 
@@ -159,5 +159,5 @@ El análisis siguió cuatro pasos.
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Todas las fuentes eran públicas y declarativas: muestran cómo se presentan las firmas, no lo que venden ni con qué margen. Por eso la recomendación principal fue **un orden de decisiones**: primero lo que se puede probar barato, después lo que exige evidencia que este estudio no tenía.
+Todas las fuentes eran públicas y declarativas: muestran cómo se presentan las firmas, no lo que venden ni con qué margen. Por eso la recomendación principal fue **un orden de decisiones**: priorizar iniciativas reversibles y de bajo costo de validación, y dejar para después lo que exige evidencia que este estudio no tenía.
 </section>

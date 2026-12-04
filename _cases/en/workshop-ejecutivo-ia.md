@@ -1,17 +1,17 @@
 ---
 lang: en
 ref: workshop-ejecutivo-ia
-order: 7
-featured: true
+order: 8
+featured: false
 featured_order: 4
 permalink: /en/cases/executive-ai-workshop/
-short_title: Executive workshop on AI adoption
-title: "A workshop with 20 leaders to identify AI adoption barriers and service opportunities"
+short_title: "Executive facilitation on AI adoption"
+title: "Executive research and facilitation to explore AI adoption opportunities"
 description: "Strategic facilitation and research case. Desk research on executive tensions, design of a workshop with technology leaders, thematic analysis of what they produced and translation of AI adoption barriers into service opportunities."
-dek: "A workshop with 20 technology and product leaders had two goals: be useful to participants and open sales conversations for the consultancy. I researched what concerns this audience about AI and how they prefer to communicate, and used it to design the content, presentation and activities."
+dek: "I helped design a co-creation experience with 20 technology and product leaders on the challenges of adopting AI. My work combined audience research, content and activity design, co-facilitation and thematic analysis. The challenge was to hold a conversation that mattered to executives and identify support opportunities without steering answers toward a commercial solution."
 card: "I researched the audience and designed the content and activities of a workshop with 20 leaders. Analyzing what was produced in the room led to five service hypotheses and a new line of research on AI governance."
 why: it shows the full arc of strategic facilitation, from prior research to commercial application, with explicit limits on what can be inferred.
-capabilities: [facilitation, strategy-ai, market-research]
+capabilities: [facilitation, discovery]
 context: B2B session with 20 technology and product leaders from different industries, co-organized with a technology vendor
 role: "Audience research, content and activity design, co-facilitation and synthesis"
 methods:
@@ -57,7 +57,7 @@ If the session felt like a sales pitch, neither goal would be met. It had to be 
 ## My role and the team's
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I researched the needs, concerns, communication styles and AI trends of leaders in Argentina and Latin America.</li><li>I adapted those findings to the audience: I defined the workshop's content, presentation and activities, with opening questions and facilitation recommendations.</li><li>I took part in facilitating the in-person session.</li><li>I analyzed what the workshop produced and put together the synthesis for the final report.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I researched the needs, concerns, communication styles and AI trends of leaders in Argentina and Latin America.</li><li>I adapted those findings to the audience: I defined the workshop's content, presentation and activities, with opening questions and facilitation recommendations.</li><li>I took part in facilitating the in-person session.</li><li>I analyzed what the workshop produced and put together the synthesis for the final report.</li></ul></div>
 <div><h3>Team work</h3><ul><li>Facilitation and event production were shared with the lab team.</li><li>The relationship with the technology vendor and sales follow-up were handled by other areas.</li></ul></div>
 </div>
 </section>

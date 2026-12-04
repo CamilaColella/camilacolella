@@ -1,17 +1,17 @@
 ---
 lang: en
 ref: onboarding-fintech
-order: 2
+order: 3
 featured: true
 featured_order: 3
 permalink: /en/cases/fintech-onboarding/
-short_title: Onboarding and activation at a fintech
-title: "Researching drop-off in a fintech sign-up flow"
+short_title: "Onboarding and activation at a fintech"
+title: "Fintech onboarding: understanding drop-off to guide activation"
 description: "UX Research and Product Analytics case at a fintech. I triangulated funnel data, interviews, usability tests and a market benchmark to explain drop-off during identity verification and define hypotheses and tracking metrics."
-dek: Funnel data showed where sign-up broke down, but not why. I combined funnel analysis, interviews with people who completed and abandoned the process, moderated tests and a market benchmark to explain those drop-offs and turn them into measurable design hypotheses.
+dek: "Behavioral data showed at which steps people abandoned a fintech's sign-up, but not why. I designed and led research that combined funnel analysis, interviews and moderated tests, keeping the product's regulatory constraints in view. The findings guided which improvements to prioritize and defined hypotheses and metrics to track how onboarding evolved."
 card: "The funnel showed where sign-up broke down, but not why. I combined funnel data, interviews and tests, and the work ended in prioritized improvements with metrics and tracking dashboards."
 why: it combines qualitative research, funnel analysis and interface design criteria in a critical, regulated flow.
-capabilities: [product-research, product-design]
+capabilities: [research, discovery]
 context: Fintech · sign-up and activation of new users
 role: UX Researcher · I designed and led generative and evaluative research
 methods:
@@ -19,8 +19,8 @@ methods:
   - { icon: interview, label: "Interviews" }
   - { icon: test, label: "Moderated think-aloud tests" }
   - { icon: benchmark, label: "Benchmark" }
-status_type: pending
-status_label: Retention metric under verification
+status_type: decision
+status_label: "Improvements prioritized · tracking metrics defined"
 summary:
   problem: The sign-up funnel showed drop-offs at key steps, especially identity verification, with no explanation of their causes.
   decision: Which onboarding changes to prioritize and how to measure whether they worked.
@@ -45,7 +45,7 @@ og_image: /assets/og/en/onboarding-fintech.png
 <section id="context" markdown="1">
 ## Context and problem
 
-Sign-up is the first thing a person uses at a fintech, and if they don't finish it there is no account. The process includes **identity verification** with regulatory requirements the team couldn't simplify on its own.
+Completing sign-up is a precondition for accessing the product. The process includes **identity verification** with regulatory requirements the team couldn't simplify on its own.
 
 The product team had funnel metrics and knew where users dropped, but not why. Without that, it was hard to decide what to change without touching mandatory controls.
 </section>
@@ -62,7 +62,7 @@ We also needed to know **what could be changed**. For each difficult step, we wo
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I designed and led generative and evaluative research.</li><li>I combined funnel analysis with qualitative findings.</li><li>I formulated improvement hypotheses and criteria for copy, feedback and flow states.</li><li>I defined success metrics and built tracking dashboards in Tableau and Looker Studio.</li><li>I presented findings to stakeholders and facilitated the definition of hypotheses and metrics.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I designed and led generative and evaluative research.</li><li>I combined funnel analysis with qualitative findings.</li><li>I formulated improvement hypotheses and criteria for copy, feedback and flow states.</li><li>I defined success metrics and built tracking dashboards in Tableau and Looker Studio.</li><li>I presented findings to stakeholders and facilitated the definition of hypotheses and metrics.</li></ul></div>
 <div><h3>With whom</h3><ul><li>Product prioritized the changes.</li><li>Design and engineering implemented the improvements. The wireframes on this page are illustrations, not the final screens.</li></ul></div>
 </div>
 </section>

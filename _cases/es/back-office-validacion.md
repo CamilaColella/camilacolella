@@ -1,15 +1,15 @@
 ---
 lang: es
 ref: back-office-validacion
-order: 3
+order: 12
 featured: false
 permalink: /casos/back-office-validacion/
-short_title: Back office y flujos de validación manual
-title: "Back office y flujos de validación manual en el alta de una fintech"
+short_title: "Procesos internos de validación"
+title: "Diseño de procesos y herramientas internas para la validación de usuarios"
 description: Caso de diseño de interacción y procesos en una fintech. Contribuí al diseño de un back office para validadores y a los flujos de revisión manual, estados y excepciones, junto a IT y Producto.
-dek: Cuando una validación automática no alcanza, una persona revisa la solicitud. Participé en el diseño y desarrollo del back office que usaban esos validadores y en la planificación de los flujos de revisión manual, junto a IT y Producto.
+dek: "En una etapa temprana de mi carrera en fintech participé, junto a Producto e IT, en el diseño de herramientas internas para la revisión manual de solicitudes de alta. Mi experiencia previa en la operación me permitió aportar conocimiento directo sobre las necesidades de los validadores, los flujos, las excepciones y los puntos de contacto con las personas usuarias."
 card: "Participé, junto a IT y Producto, en el diseño de la herramienta interna y los flujos de revisión manual del alta: estados, transiciones y excepciones de cada solicitud."
-capabilities: [product-design, cx-service-design]
+capabilities: [service-cx]
 context: Fintech · operación de onboarding
 role: Onboarding Analyst · diseño colaborativo con IT y Producto
 methods:
@@ -50,8 +50,8 @@ Antes de este rol trabajé como agente de onboarding en otra fintech, validando 
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Participé en el desarrollo y diseño del back office para validadores, junto a IT y Producto.</li><li>Diseñé y planifiqué flujos y procesos de validación manual.</li><li>Colaboré con Soporte en los casos que requerían contacto con la persona usuaria.</li></ul></div>
-<div><h3>Alcance</h3><ul><li>Fue un rol de tres meses, en 2022, en el inicio de mi carrera.</li><li>No hubo un estudio formal de usabilidad. Los flujos y wireframes de esta página son reconstrucciones ilustrativas con datos ficticios.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Participé en el desarrollo y diseño del back office para validadores, junto a IT y Producto.</li><li>Diseñé y planifiqué flujos y procesos de validación manual.</li><li>Colaboré con Soporte en los casos que requerían contacto con la persona usuaria.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>Fue un rol de tres meses, en 2022, en el inicio de mi carrera.</li><li>No hubo un estudio formal de usabilidad. Los flujos y wireframes de esta página son reconstrucciones ilustrativas con datos ficticios.</li></ul></div>
 </div>
 </section>
 

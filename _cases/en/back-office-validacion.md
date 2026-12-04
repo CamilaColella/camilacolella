@@ -1,15 +1,15 @@
 ---
 lang: en
 ref: back-office-validacion
-order: 3
+order: 12
 featured: false
 permalink: /en/cases/validation-back-office/
-short_title: Back office and manual review flows
-title: "Back office and manual review flows for a fintech sign-up"
+short_title: "Internal validation processes"
+title: "Designing internal processes and tools for user validation"
 description: "Interaction and process design case at a fintech. I contributed to designing a back office for reviewers and the manual review flows, states and exceptions, together with IT and Product."
-dek: When automatic verification isn't enough, a person reviews the application. I took part in designing and building the back office those reviewers used, and in planning the manual review flows, together with IT and Product.
+dek: "Early in my fintech career, I worked with Product and IT on designing internal tools for the manual review of sign-up applications. My previous experience in operations let me bring first-hand knowledge of validators' needs, workflows, exceptions and touchpoints with users."
 card: "Together with IT and Product, I took part in designing the internal tool and manual review flows for sign-up: states, transitions and exceptions for each application."
-capabilities: [product-design, cx-service-design]
+capabilities: [service-cx]
 context: Fintech · onboarding operations
 role: Onboarding Analyst · collaborative design with IT and Product
 methods:
@@ -50,8 +50,8 @@ Before this role I worked as an onboarding agent at another fintech, verifying u
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I took part in building and designing the back office for reviewers, with IT and Product.</li><li>I designed and planned manual verification flows and processes.</li><li>I worked with Support on cases that required contacting the user.</li></ul></div>
-<div><h3>Scope</h3><ul><li>It was a three-month role in 2022, at the start of my career.</li><li>There was no formal usability study. The flows and wireframes on this page are illustrative reconstructions with fictitious data.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I took part in building and designing the back office for reviewers, with IT and Product.</li><li>I designed and planned manual verification flows and processes.</li><li>I worked with Support on cases that required contacting the user.</li></ul></div>
+<div><h3>Scope and responsibilities</h3><ul><li>It was a three-month role in 2022, at the start of my career.</li><li>There was no formal usability study. The flows and wireframes on this page are illustrative reconstructions with fictitious data.</li></ul></div>
 </div>
 </section>
 

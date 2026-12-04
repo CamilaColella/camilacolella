@@ -1,15 +1,15 @@
 ---
 lang: en
 ref: gobernanza-ia
-order: 10
+order: 9
 featured: false
 permalink: /en/cases/ai-governance/
-short_title: AI governance and adoption
-title: "Minimum viable AI governance based on an international benchmark"
+short_title: "AI governance and adoption"
+title: "Strategic research to design AI adoption and governance models"
 description: "Strategic research case. Desk research on AI governance at advanced North American organizations, a review of NIST AI RMF, ISO/IEC 42001, the OECD principles and the EU AI Act, and the design of a governed adoption offering adapted to the local context."
-dek: "The executive AI workshop showed that organizations were held back less by technology than by the lack of a structure to decide, prioritize and control its use. I researched how the most advanced organizations handle this and turned it into a support offering for the local context."
+dek: "The executive AI workshop raised the need to understand which organizational conditions support sustainable adoption. I ran an international benchmark of advanced organizations and analyzed reference frameworks to see how they structure decision-making, prioritization and risk management. I turned it into a support proposal based on maturity levels, adaptable to each organization's context."
 card: "I researched how advanced organizations govern AI and what frameworks such as NIST AI RMF, ISO/IEC 42001 and the EU AI Act require. I turned it into a phased minimum viable governance proposal, not yet implemented."
-capabilities: [strategy-ai, market-research]
+capabilities: [strategy, discovery]
 context: Technology consultancy · international research to design an offering
 role: "Research, benchmark and service proposal design"
 methods:
@@ -50,7 +50,7 @@ I researched how the most advanced North American organizations structure AI gov
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>Exploratory desk research and a benchmark of public cases.</li><li>Review and comparison of international frameworks.</li><li>Synthesis of patterns and a maturity model.</li><li>Design of the governed adoption offering and its application to a typical client.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>Exploratory desk research and a benchmark of public cases.</li><li>Review and comparison of international frameworks.</li><li>Synthesis of patterns and a maturity model.</li><li>Design of the governed adoption offering and its application to a typical client.</li></ul></div>
 <div><h3>Limits</h3><ul><li>The proposal is not legal advice and doesn't prepare for certification.</li><li>The typical client belongs to the financial ecosystem; its identity is omitted.</li><li>Market figures circulating about AI governance are not included because I couldn't verify their primary sources.</li></ul></div>
 </div>
 </section>

@@ -1,13 +1,14 @@
 ---
 lang: es
 ref: research-ops
-order: 6
-featured: false
+order: 4
+featured: true
+featured_order: 4
 permalink: /casos/research-ops/
-short_title: Research Ops y escalabilidad de la investigación
-title: "Research Ops en tres equipos: manual, repositorio y planificación"
+short_title: "Capacidades de investigación en equipos de producto"
+title: "Construcción de capacidades de investigación en equipos de producto"
 description: Caso de Research Ops. Manual de UX Research, plantillas, repositorio con taxonomía y criterios de calidad en una fintech; integración de research al roadmap Scrum en seguros; frameworks y workflows con IA en un laboratorio de cocreación.
-dek: "En tres contextos distintos me encontré con el mismo problema: estudios que no se reutilizaban, pedidos que llegaban tarde y criterios que dependían de cada persona. Este caso reúne lo que diseñé para que los estudios se pudieran encontrar, siguieran criterios comunes y llegaran a tiempo a las decisiones."
+dek: "En fintech, seguros y consultoría encontré los mismos problemas: estudios difíciles de reutilizar, criterios heterogéneos y pedidos que llegaban con la decisión ya tomada. Desarrollé un manual de UX Research, plantillas y un repositorio, integré la investigación a la planificación de equipos Scrum y diseñé frameworks y workflows asistidos por IA."
 card: "Diseñé manuales, plantillas, repositorio y criterios para que la investigación se pueda encontrar y reutilizar, y la integré a la planificación de equipos Scrum. Tres intervenciones, en fintech, seguros y consultoría."
 capabilities: [research-ops]
 context: Fintech, seguros y consultoría · tres intervenciones
@@ -42,7 +43,7 @@ og_image: /assets/og/es/research-ops.png
 
 Research Ops es la parte menos visible del trabajo de investigación: cómo se piden los estudios, cómo se planifican, dónde quedan los hallazgos y cómo se conectan con decisiones. Cuando eso no está resuelto, cada estudio empieza de cero.
 
-Junto acá **tres intervenciones** en equipos distintos que respondían al mismo problema:
+Este caso reúne **tres iniciativas** que abordaron un desafío común:
 
 - **Fintech:** manual de UX Research, plantillas, repositorio y tableros de seguimiento para el equipo de Experiencia.
 - **Seguros:** integración de la investigación a la planificación de equipos Scrum.
@@ -53,7 +54,7 @@ Junto acá **tres intervenciones** en equipos distintos que respondían al mismo
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Hice la auditoría interna de estudios, entregables y flujos de trabajo.</li><li>Desarrollé y documenté el manual de UX Research con procesos, métodos por tipo de pregunta y criterios de calidad.</li><li>Diseñé plantillas, la taxonomía del repositorio y tableros que vinculan estudios con métricas.</li><li>Integré la planificación de research al roadmap de equipos Scrum.</li><li>Diseño frameworks y workflows asistidos por IA para el Lab.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Hice la auditoría interna de estudios, entregables y flujos de trabajo.</li><li>Desarrollé y documenté el manual de UX Research con procesos, métodos por tipo de pregunta y criterios de calidad.</li><li>Diseñé plantillas, la taxonomía del repositorio y tableros que vinculan estudios con métricas.</li><li>Integré la planificación de research al roadmap de equipos Scrum.</li><li>Diseño frameworks y workflows asistidos por IA para el Lab.</li></ul></div>
 <div><h3>Qué se implementó</h3><ul><li><strong>Implementado:</strong> manual, plantillas y repositorio en la fintech; research en la planificación Scrum en seguros.</li><li><strong>Diseñado o en uso parcial:</strong> frameworks y workflows con IA en el Lab.</li><li><strong>No documentado:</strong> un circuito formal de intake y priorización. Aparece como necesidad del diagnóstico, no como componente implementado.</li></ul></div>
 </div>
 </section>
@@ -78,7 +79,7 @@ Junto acá **tres intervenciones** en equipos distintos que respondían al mismo
 </table>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> priorizar componentes por el problema que resolvían y no por moda. Reconstrucción sintetizada de la auditoría interna en la fintech.</figcaption>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> priorizar componentes en función de las necesidades operativas identificadas. Reconstrucción sintetizada de la auditoría interna en la fintech.</figcaption>
 </figure>
 </section>
 
@@ -203,5 +204,5 @@ En el laboratorio de cocreación integro skills, agentes y automatizaciones a la
 
 La principal limitación es la medición: diseñé el sistema, pero no medí su adopción con indicadores. Hoy incluiría desde el inicio dos métricas simples: porcentaje de estudios con plan completo y cantidad de hallazgos reutilizados por trimestre.
 
-Cada componente salió de un problema concreto del diagnóstico, para que le ahorrara trabajo a alguien.
+Cada componente partió de un problema concreto del diagnóstico, con el objetivo de reducir esfuerzo operativo y favorecer la autonomía de los equipos.
 </section>

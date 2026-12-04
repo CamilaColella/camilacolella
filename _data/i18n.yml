@@ -6,14 +6,14 @@ es:
   nav:
     home: Inicio
     cases: Casos
-    approach: Cómo trabajo
+    approach: Mi enfoque
     career: Trayectoria
     contact: Contacto
   switch_label: Read in English
   switch_short: EN
   menu: Menú
   close: Cerrar
-  role_line: UX Research · Product & Service Design
+  role_line: Senior UX Researcher · Discovery & Experience Strategy
   location: Buenos Aires, Argentina
   footer_note: Todos los casos están anonimizados. Los artefactos son reconstrucciones o ejemplos ilustrativos, salvo que se indique lo contrario.
   footer_updated: Actualizado
@@ -93,14 +93,14 @@ en:
   nav:
     home: Home
     cases: Case studies
-    approach: How I work
+    approach: My approach
     career: Experience
     contact: Contact
   switch_label: Leer en español
   switch_short: ES
   menu: Menu
   close: Close
-  role_line: UX Research · Product & Service Design
+  role_line: Senior UX Researcher · Discovery & Experience Strategy
   location: Buenos Aires, Argentina
   footer_note: All case studies are anonymized. Artifacts are reconstructions or illustrative examples unless stated otherwise.
   footer_updated: Updated

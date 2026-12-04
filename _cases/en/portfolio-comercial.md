@@ -1,15 +1,15 @@
 ---
 lang: en
 ref: portfolio-comercial
-order: 12
+order: 7
 featured: false
 permalink: /en/cases/service-portfolio-strategy/
-short_title: Service portfolio strategy
-title: "Service offering strategy for a consultancy"
+short_title: "A consultancy's service offering"
+title: "Market research applied to designing a service offering"
 description: "Business strategy and service design case. An offering benchmark, triangulation of buying signals and the design of a service architecture organized by problem, deliverable and expected outcome, with criteria for what to validate before investing."
-dek: "A consultancy wanted to know whether it should create new practices to respond to the market. I contrasted published offerings, documented cases and buying signals, and recommended starting with reversible moves: present services by problem, and validate buyer, budget and margin before retraining teams."
+dek: "Following the study on demand for capabilities, I analyzed how a technology consultancy's offering could evolve. I combined a benchmark, value proposition analysis and market signals to separate communication opportunities, capability development needs and hypotheses that required commercial validation. I recommended organizing the offering by client problems and starting with reversible initiatives before larger organizational changes."
 card: "A consultancy was considering new practices. Based on an offering benchmark and buying signals, I recommended first organizing services by problem and validating buyer and margin before retraining teams."
-capabilities: [strategy-ai, market-research, cx-service-design]
+capabilities: [strategy, discovery]
 context: Technology and experience consultancy · follow-up to the role demand study
 role: Benchmark, source triangulation and offering proposal design
 methods:
@@ -49,8 +49,8 @@ The obvious answer was to create new practices. First we needed to see whether t
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>A benchmark of offerings and service models from public sources.</li><li>Triangulation with the demand study and with cases documented by vendors.</li><li>A map of buyer problems, existing capabilities and deliverables.</li><li>A service architecture and a prioritization framework based on evidence and reversibility.</li></ul></div>
-<div><h3>Outside this case</h3><ul><li>Internal commercial data: contracts, pipeline, costs and margins.</li><li>The final decision on the offering, which belongs to leadership.</li><li>The names of the firms reviewed, which are omitted.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>A benchmark of offerings and service models from public sources.</li><li>Triangulation with the demand study and with cases documented by vendors.</li><li>A map of buyer problems, existing capabilities and deliverables.</li><li>A service architecture and a prioritization framework based on evidence and reversibility.</li></ul></div>
+<div><h3>Scope and responsibilities</h3><ul><li>Internal commercial data: contracts, pipeline, costs and margins.</li><li>The final decision on the offering, which belongs to leadership.</li><li>The names of the firms reviewed, which are omitted.</li></ul></div>
 </div>
 </section>
 
@@ -159,5 +159,5 @@ The analysis followed four steps.
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-All sources were public and declarative: they show how firms present themselves, not what they sell or at what margin. That's why the main recommendation was **an order of decisions**: first what can be tested cheaply, then what requires evidence this study didn't have.
+All sources were public and declarative: they show how firms present themselves, not what they sell or at what margin. That's why the main recommendation was **an order of decisions**: prioritize reversible initiatives that are cheap to validate, and leave for later what requires evidence this study didn't have.
 </section>

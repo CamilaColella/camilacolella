@@ -268,7 +268,11 @@
 @media (min-width: 40em) { .strengths { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 64em) { .strengths { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .strengths li { margin: 0; border-top: 2px solid var(--c-ink); padding-top: var(--sp-4); }
-.strengths h3 { font-size: var(--fs-h4); margin-bottom: var(--sp-2); }
+.strengths h4 { font-size: var(--fs-h4); margin-bottom: var(--sp-2); }
 .strengths p { font-size: var(--fs-sm); color: var(--c-ink-2); }
 .feature__role { font-size: var(--fs-sm); color: var(--c-ink-2); margin-top: var(--sp-2); }
 .feature__role span { font-weight: 700; color: var(--c-ink); }
+.hero__aside .areas li { font-weight: 400; font-size: var(--fs-sm); color: var(--c-ink-2); }
+.hero__aside .areas strong { display: block; font-size: var(--fs-base, 1rem); color: var(--c-ink); font-weight: 600; }
+.about { max-width: 68ch; margin: 0 0 var(--sp-6); }
+.about__sub { font-size: var(--fs-h3); margin: 0 0 var(--sp-4); }

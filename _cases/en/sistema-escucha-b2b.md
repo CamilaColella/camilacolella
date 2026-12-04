@@ -1,17 +1,17 @@
 ---
 lang: en
 ref: sistema-escucha-b2b
-order: 5
+order: 1
 featured: true
-featured_order: 2
+featured_order: 1
 permalink: /en/cases/b2b-listening-system/
-short_title: B2B customer listening and satisfaction system
-title: "From a survey request to a B2B client listening system"
+short_title: "B2B listening and feedback system"
+title: "Designing a B2B feedback listening and management system"
 description: "CX and service design case at a B2B consultancy. I reframed a CSAT request as a listening system with AS-IS and TO-BE blueprints, instruments, taxonomy, routing rules, automations and a pilot still to be validated."
-dek: The initial request was a customer satisfaction survey. The research showed that feedback was already coming in, but with no shared record, no criteria to classify it and no one responsible for closing it. I designed that process, with the survey as one of its parts.
+dek: "A technology consultancy needed to understand client satisfaction and anticipate risks in the relationship. The initial request was a CSAT survey. In interviews with Operations and service owners I found that feedback existed but arrived fragmented, with no one to record, classify and close it. I led the research and methodological design to reframe the scope and design a listening system with measurement, traceability, owners and follow-up."
 card: "A request for a satisfaction survey became a customer listening system: blueprints, instruments, routing rules, owners and automations. MVP designed; pilot pending."
 why: it's the most complete service design and CX case, and shows how I move from diagnosis to an operating model with clear owners.
-capabilities: [cx-service-design, facilitation, research-ops]
+capabilities: [service-cx, research, facilitation, discovery]
 context: B2B technology consultancy · internal Operations project
 role: "Research, service design and workshop facilitation"
 methods:
@@ -19,8 +19,8 @@ methods:
   - { icon: affinity, label: "Affinity mapping" }
   - { icon: blueprint, label: "AS-IS and TO-BE service blueprint" }
   - { icon: workshop, label: "Workshops" }
-status_type: pending
-status_label: MVP designed · dry run and pilot pending
+status_type: delivered
+status_label: "System and MVP designed · dry run and pilot pending"
 summary:
   problem: Information about client satisfaction existed, but it arrived through informal conversations, at different times, with no shared criteria and no one responsible for closing the loop.
   decision: Whether a CSAT survey was enough or a full listening and management process was needed, and how to implement it without overloading teams.
@@ -64,8 +64,8 @@ With a survey alone, the organization would have a number and no one in charge o
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I planned and ran research on the current process.</li><li>I synthesized with affinity mapping and built the AS-IS blueprint.</li><li>I designed and facilitated workshops to agree on the TO-BE and owners.</li><li>I designed instruments, taxonomy, routing rules and close-the-loop.</li><li>I specified automations, tracking views and the MVP, dry run and pilot plan.</li></ul></div>
-<div><h3>Scope</h3><ul><li>The diagnosis and design are done. Implementation and measurement are pending.</li><li>The artifacts are reconstructions with no client data.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I planned and ran research on the current process.</li><li>I synthesized with affinity mapping and built the AS-IS blueprint.</li><li>I designed and facilitated workshops to agree on the TO-BE and owners.</li><li>I designed instruments, taxonomy, routing rules and close-the-loop.</li><li>I specified automations, tracking views and the MVP, dry run and pilot plan.</li></ul></div>
+<div><h3>Scope and responsibilities</h3><ul><li>The diagnosis and design are done. Implementation and measurement are pending.</li><li>The artifacts are reconstructions with no client data.</li></ul></div>
 </div>
 </section>
 

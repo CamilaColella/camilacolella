@@ -1,15 +1,16 @@
 ---
 lang: en
 ref: laboratorio-cocreacion
-order: 9
-featured: false
+order: 5
+featured: true
+featured_order: 5
 permalink: /en/cases/co-creation-lab/
-short_title: Methodological design at a co-creation lab
-title: "Methodological design in consulting and pre-sales"
+short_title: "Methodological design at a co-creation lab"
+title: "Methodological design and strategic facilitation in consulting"
 description: "Methodological design and facilitation case at a co-creation lab. How I turn a vague request into a question that can be answered, choose techniques for the context and leave reusable decisions and resources."
-dek: In consulting, requests arrive as "we want a workshop" or "we need to align the teams." My job is to turn that request into a question that can be answered, choose the technique that works best with that audience, and close with a decision or a concrete next step.
+dek: "At a co-creation lab I design methodological approaches for discovery, service design and strategic alignment. My work starts with understanding the request, often during pre-sales, continues with setting objectives, choosing methods and designing collaborative sessions, and extends to frameworks and resources that systematize the team's knowledge."
 card: "How I turn requests like “we want a workshop” into a question, a technique suited to the audience and a recorded decision. Includes pre-sales proposals and reusable resources for the team."
-capabilities: [facilitation, research-ops, strategy-ai]
+capabilities: [facilitation, discovery, research-ops, strategy]
 context: Co-creation lab at a technology consultancy · clients across industries
 role: "Methodological design, facilitation and team resources"
 methods:
@@ -49,8 +50,8 @@ This case shows **how I make methodological decisions** in that work, with examp
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I interview users, stakeholders and executives to understand the client's need.</li><li>I design methodological proposals and discovery strategies in pre-sales.</li><li>I design and facilitate co-creation, alignment, ideation and prioritization workshops.</li><li>I build frameworks, processes and tools for the Lab.</li></ul></div>
-<div><h3>Scope</h3><ul><li>It's a way of working I apply across several projects.</li><li>The artifacts are templates reconstructed from my work, with generic examples.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I interview users, stakeholders and executives to understand the client's need.</li><li>I design methodological proposals and discovery strategies in pre-sales.</li><li>I design and facilitate co-creation, alignment, ideation and prioritization workshops.</li><li>I build frameworks, processes and tools for the Lab.</li></ul></div>
+<div><h3>Scope and responsibilities</h3><ul><li>It's a way of working I apply across several projects.</li><li>The artifacts are templates reconstructed from my work, with generic examples.</li></ul></div>
 </div>
 </section>
 
@@ -154,7 +155,7 @@ I choose each technique based on the decision, the audience and the risk. This m
 </table>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>What it enabled:</strong> making agreements outlive the session and turning methodological learnings into Lab resources. Illustrative example with generic content.</figcaption>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> giving agreements continuity beyond the workshop and turning methodological learnings into Lab resources. Illustrative example with generic content.</figcaption>
 </figure>
 </section>
 
@@ -171,5 +172,5 @@ I choose each technique based on the decision, the audience and the risk. This m
 <section id="reflection" markdown="1">
 ## Limitations and reflection
 
-This is the least measurable case in the portfolio, so I present it as a way of working rather than a project with results. When a workshop request has no clear decision behind it, I recommend doing research before bringing people together.
+This case reflects a cross-cutting practice whose impact is assessed in each project. When a workshop request has no clear decision behind it, I recommend doing research before bringing people together.
 </section>

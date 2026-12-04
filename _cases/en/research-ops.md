@@ -1,13 +1,14 @@
 ---
 lang: en
 ref: research-ops
-order: 6
-featured: false
+order: 4
+featured: true
+featured_order: 4
 permalink: /en/cases/research-ops/
-short_title: Research Ops and scaling research
-title: "Research Ops across three teams: handbook, repository and planning"
+short_title: "Research capabilities in product teams"
+title: "Building research capabilities in product teams"
 description: "Research Ops case. A UX Research handbook, templates, a repository with a taxonomy and quality criteria at a fintech; research embedded in Scrum roadmap planning in insurance; AI-assisted frameworks and workflows at a co-creation lab."
-dek: "In three different contexts I ran into the same problem: studies that weren't reused, requests that came too late and criteria that depended on each person. This case brings together what I designed so studies could be found, followed shared criteria and reached decisions in time."
+dek: "In fintech, insurance and consulting I ran into the same problems: studies that were hard to reuse, inconsistent criteria and requests that arrived after the decision was made. I developed a UX Research handbook, templates and a repository, brought research into Scrum teams' planning and designed AI-assisted frameworks and workflows."
 card: "I designed handbooks, templates, a repository and criteria so research can be found and reused, and brought it into Scrum teams' planning. Three interventions, in fintech, insurance and consulting."
 capabilities: [research-ops]
 context: Fintech, insurance and consulting · three interventions
@@ -42,7 +43,7 @@ og_image: /assets/og/en/research-ops.png
 
 Research Ops is the least visible part of research work: how studies are requested and planned, where findings end up and how they connect to decisions. When that isn't solved, every study starts from scratch.
 
-These are **three interventions** in different teams that responded to the same problem:
+This case brings together **three initiatives** that addressed a shared challenge:
 
 - **Fintech:** UX Research handbook, templates, repository and tracking dashboards for the Experience team.
 - **Insurance:** embedding research in Scrum teams' planning.
@@ -53,7 +54,7 @@ These are **three interventions** in different teams that responded to the same 
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I ran an internal audit of studies, deliverables and workflows.</li><li>I wrote and documented the UX Research handbook with processes, methods by type of question and quality criteria.</li><li>I designed templates, the repository taxonomy and dashboards linking studies to metrics.</li><li>I embedded research planning in Scrum teams' roadmap.</li><li>I design AI-assisted frameworks and workflows for the Lab.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I ran an internal audit of studies, deliverables and workflows.</li><li>I wrote and documented the UX Research handbook with processes, methods by type of question and quality criteria.</li><li>I designed templates, the repository taxonomy and dashboards linking studies to metrics.</li><li>I embedded research planning in Scrum teams' roadmap.</li><li>I design AI-assisted frameworks and workflows for the Lab.</li></ul></div>
 <div><h3>What was implemented</h3><ul><li><strong>Implemented:</strong> handbook, templates and repository at the fintech; research in Scrum planning in insurance.</li><li><strong>Designed or partly in use:</strong> AI-assisted frameworks and workflows at the Lab.</li><li><strong>Not documented:</strong> a formal intake and prioritization process. It appears as a need in the diagnosis, not as an implemented component.</li></ul></div>
 </div>
 </section>
@@ -78,7 +79,7 @@ These are **three interventions** in different teams that responded to the same 
 </table>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>What it enabled:</strong> prioritizing components by the problem they solved, not by trend. Summarized reconstruction of the fintech's internal audit.</figcaption>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> prioritizing components based on the operational needs identified. Summarized reconstruction of the fintech's internal audit.</figcaption>
 </figure>
 </section>
 
@@ -203,5 +204,5 @@ At the co-creation lab I integrate skills, agents and automations into research,
 
 The main limitation is measurement: I designed the system but didn't measure its adoption with indicators. Today I would include two simple metrics from the start: the share of studies with a complete plan and the number of findings reused per quarter.
 
-Each component came from a specific problem in the diagnosis, so that it would save someone work.
+Each component started from a specific problem in the diagnosis, aiming to reduce operational effort and support team autonomy.
 </section>

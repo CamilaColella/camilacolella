@@ -1,15 +1,15 @@
 ---
 lang: en
 ref: rediseno-workshop-tecnico
-order: 8
+order: 11
 featured: false
 permalink: /en/cases/technical-workshop-redesign/
-short_title: Redesigning a workshop for technical teams
-title: "Redesigning a workshop for technical teams at a financial institution"
+short_title: "Co-creation with technical teams"
+title: "Adapting a co-creation method for technical and operations teams"
 description: "Facilitation and change management case. After a first session that a technical audience read as abstract, I redesigned the framing, language and activities into a working session on dependencies, risks and capacity with operational outputs."
-dek: "The first presentation of a co-creation proposal to a financial institution's infrastructure, security and operations teams failed to show its value. I analyzed why and redesigned the session with the language, activities and outputs that audience sees as useful."
+dek: "An alignment proposal for a financial institution wasn't getting its value across to infrastructure, security and operations teams. I analyzed the gap between the initiative's goals and how the audience had read it, and reworked the framing, language and activities around dependencies, risks and follow-up outputs."
 card: "A co-creation proposal didn't land with a financial institution's infrastructure and security teams. I redesigned the session with the language, activities and outputs that audience uses, such as a dependency map."
-capabilities: [facilitation, cx-service-design]
+capabilities: [facilitation, service-cx]
 context: Financial institution · technical and operations teams
 role: "Diagnosis, desk research and session redesign"
 methods:
@@ -50,8 +50,8 @@ It could be read as resistance. I took it as **a framing problem**: if that audi
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I analyzed the previous session and the audience profile.</li><li>I did short desk research in practitioner sources on change management, IT teams and facilitation.</li><li>I proposed the reframe, the language translation, the activities and the outputs.</li></ul></div>
-<div><h3>Scope</h3><ul><li>It's a proposed redesign: I don't document how the new session ran or its results.</li><li>The matrix and examples are illustrative and contain no real initiatives.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I analyzed the previous session and the audience profile.</li><li>I did short desk research in practitioner sources on change management, IT teams and facilitation.</li><li>I proposed the reframe, the language translation, the activities and the outputs.</li></ul></div>
+<div><h3>Scope and responsibilities</h3><ul><li>It's a proposed redesign: I don't document how the new session ran or its results.</li><li>The matrix and examples are illustrative and contain no real initiatives.</li></ul></div>
 </div>
 </section>
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 ref: onboarding-fintech
-order: 2
+order: 3
 featured: true
 featured_order: 3
 permalink: /casos/onboarding-fintech/
-short_title: Onboarding y activación en una fintech
-title: "Investigación del abandono en el alta de una fintech"
+short_title: "Onboarding y activación en una fintech"
+title: "Onboarding fintech: comprender el abandono para orientar la activación"
 description: Caso de UX Research y Product Analytics en una fintech. Triangulé funnel, entrevistas y tests de usabilidad para explicar abandonos en la validación de identidad y definir hipótesis y métricas de seguimiento.
-dek: Los datos del funnel mostraban en qué pasos se interrumpía el alta, pero no por qué. Combiné análisis de funnel, entrevistas con personas que completaron y abandonaron el proceso y tests moderados para explicar esas interrupciones y convertirlas en hipótesis de diseño medibles.
+dek: "Los datos de comportamiento mostraban en qué pasos se abandonaba el alta de una fintech, pero no por qué. Diseñé y lideré una investigación que combinó análisis de funnel, entrevistas y tests moderados, sin perder de vista las restricciones regulatorias del producto. Los hallazgos orientaron la priorización de mejoras y definieron hipótesis y métricas para seguir la evolución del onboarding."
 card: "El funnel mostraba dónde se cortaba el alta, pero no por qué. Crucé funnel, entrevistas y tests, y el trabajo terminó en mejoras priorizadas con métricas y tableros de seguimiento."
 why: integra investigación cualitativa, análisis de funnel y criterios de diseño de interfaz en un flujo crítico y regulado.
-capabilities: [product-research, product-design]
+capabilities: [research, discovery]
 context: Fintech · alta y activación de nuevos usuarios
 role: UX Researcher · diseñé y lideré la investigación generativa y evaluativa
 methods:
@@ -19,8 +19,8 @@ methods:
   - { icon: interview, label: "Entrevistas" }
   - { icon: test, label: "Tests moderados con think-aloud" }
   - { icon: benchmark, label: "Benchmark" }
-status_type: pending
-status_label: Métrica de retención en verificación
+status_type: decision
+status_label: "Mejoras priorizadas · métricas de seguimiento definidas"
 summary:
   problem: El funnel de alta mostraba interrupciones en pasos clave, sobre todo en la validación de identidad, sin una explicación de sus causas.
   decision: Qué cambios priorizar en el onboarding y cómo medir si funcionaban.
@@ -45,7 +45,7 @@ og_image: /assets/og/es/onboarding-fintech.png
 <section id="contexto" markdown="1">
 ## Contexto y problema
 
-El alta es lo primero que una persona usa de una fintech, y si no la termina no hay cuenta. El proceso incluye una **validación de identidad** con requisitos regulatorios que el equipo no podía simplificar por su cuenta.
+Completar el alta es una condición necesaria para acceder al producto. El proceso incluye una **validación de identidad** con requisitos regulatorios que el equipo no podía simplificar por su cuenta.
 
 El equipo de producto tenía métricas del funnel y sabía en qué pasos se perdían usuarios, pero no por qué. Sin eso era difícil decidir qué cambiar sin tocar controles obligatorios.
 </section>
@@ -62,7 +62,7 @@ También había que saber **qué se podía cambiar**. Ante cada paso difícil, d
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Diseñé y lideré la investigación generativa y evaluativa.</li><li>Crucé el análisis del funnel con hallazgos cualitativos.</li><li>Formulé hipótesis de mejora y criterios para copy, feedback y estados del flujo.</li><li>Definí métricas de éxito y armé tableros de seguimiento en Tableau y Looker Studio.</li><li>Presenté los hallazgos a stakeholders y facilité la definición de hipótesis y métricas.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Diseñé y lideré la investigación generativa y evaluativa.</li><li>Crucé el análisis del funnel con hallazgos cualitativos.</li><li>Formulé hipótesis de mejora y criterios para copy, feedback y estados del flujo.</li><li>Definí métricas de éxito y armé tableros de seguimiento en Tableau y Looker Studio.</li><li>Presenté los hallazgos a stakeholders y facilité la definición de hipótesis y métricas.</li></ul></div>
 <div><h3>Con quiénes</h3><ul><li>Producto priorizó los cambios.</li><li>Diseño e ingeniería implementaron las mejoras. Los wireframes de esta página son ilustraciones, no las pantallas finales.</li></ul></div>
 </div>
 </section>

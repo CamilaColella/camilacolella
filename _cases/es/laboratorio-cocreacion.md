@@ -1,15 +1,16 @@
 ---
 lang: es
 ref: laboratorio-cocreacion
-order: 9
-featured: false
+order: 5
+featured: true
+featured_order: 5
 permalink: /casos/laboratorio-cocreacion/
-short_title: Diseño metodológico en un laboratorio de cocreación
-title: "Diseño metodológico en consultoría y preventa"
+short_title: "Diseño metodológico en un laboratorio de cocreación"
+title: "Diseño metodológico y facilitación estratégica en consultoría"
 description: Caso de diseño metodológico y facilitación en un laboratorio de cocreación. Cómo convierto una demanda difusa en una pregunta abordable, selecciono técnicas según el contexto y dejo decisiones y recursos reutilizables.
-dek: En consultoría, los pedidos llegan como "queremos un workshop" o "necesitamos alinear a los equipos". Mi trabajo es convertir ese pedido en una pregunta que se pueda responder, elegir la técnica que mejor funcione con esa audiencia y cerrar con una decisión o un próximo paso concreto.
+dek: "En un laboratorio de cocreación diseño abordajes metodológicos para discovery, diseño de servicios y alineación estratégica. Mi trabajo empieza en la comprensión del pedido, muchas veces en preventa, sigue con la definición de objetivos, la selección de métodos y el diseño de instancias colaborativas, y se completa con frameworks y recursos que sistematizan el conocimiento del equipo."
 card: "Cómo convierto pedidos como “queremos un workshop” en una pregunta, una técnica adecuada a la audiencia y una decisión registrada. Incluye propuestas de preventa y recursos reutilizables para el equipo."
-capabilities: [facilitation, research-ops, strategy-ai]
+capabilities: [facilitation, discovery, research-ops, strategy]
 context: Laboratorio de cocreación de una consultora tecnológica · clientes de distintas industrias
 role: "Diseño metodológico, facilitación y recursos para el equipo"
 methods:
@@ -49,8 +50,8 @@ Este caso muestra **cómo tomo decisiones metodológicas** en ese trabajo, con e
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Entrevisto a usuarios, stakeholders y perfiles ejecutivos para entender la necesidad del cliente.</li><li>Diseño propuestas metodológicas y estrategias de discovery en preventa.</li><li>Diseño y facilito workshops de cocreación, alineación, ideación y priorización.</li><li>Desarrollo frameworks, procesos y herramientas para el Lab.</li></ul></div>
-<div><h3>Alcance</h3><ul><li>Es una forma de trabajo que aplico en varios proyectos.</li><li>Los artefactos son plantillas reconstruidas a partir de mi trabajo, con ejemplos genéricos.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Entrevisto a usuarios, stakeholders y perfiles ejecutivos para entender la necesidad del cliente.</li><li>Diseño propuestas metodológicas y estrategias de discovery en preventa.</li><li>Diseño y facilito workshops de cocreación, alineación, ideación y priorización.</li><li>Desarrollo frameworks, procesos y herramientas para el Lab.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>Es una forma de trabajo que aplico en varios proyectos.</li><li>Los artefactos son plantillas reconstruidas a partir de mi trabajo, con ejemplos genéricos.</li></ul></div>
 </div>
 </section>
 
@@ -154,7 +155,7 @@ Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz r
 </table>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> que los acuerdos sobrevivieran a la sesión y que los aprendizajes metodológicos se convirtieran en recursos del Lab. Ejemplo ilustrativo con contenido genérico.</figcaption>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> dar continuidad a los acuerdos más allá del workshop y que los aprendizajes metodológicos se convirtieran en recursos del Lab. Ejemplo ilustrativo con contenido genérico.</figcaption>
 </figure>
 </section>
 
@@ -171,5 +172,5 @@ Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz r
 <section id="reflexion" markdown="1">
 ## Limitaciones y reflexión
 
-Es el caso menos medible del portfolio, por eso lo presento como una forma de trabajo y no como un proyecto con resultados. Cuando un pedido de workshop no tiene una decisión clara detrás, recomiendo investigar antes de convocar.
+Este caso refleja una práctica transversal, cuyo impacto se evalúa en cada proyecto. Cuando un pedido de workshop no tiene una decisión clara detrás, recomiendo investigar antes de convocar.
 </section>

@@ -1,17 +1,17 @@
 ---
 lang: es
 ref: app-productores
-order: 1
+order: 2
 featured: true
-featured_order: 1
+featured_order: 2
 permalink: /casos/app-productores-seguros/
-short_title: Investigar antes de construir una app
-title: "¿Una app nueva o una web mejor? Investigar antes de invertir en un canal"
+short_title: "Estrategia de canales digitales en seguros"
+title: "Investigar antes de construir: estrategia de canales digitales en seguros"
 description: Caso de UX Research en seguros. La investigación contrastó interés declarado y rutinas reales de productores, y la organización decidió no desarrollar la app y priorizar la web existente.
-dek: Una aseguradora evaluaba desarrollar una app móvil para sus productores. Diseñé una investigación para responder si esa app resolvía una necesidad que la web no cubría, o si sumaba un canal más que mantener.
+dek: "Una aseguradora evaluaba desarrollar una app móvil para sus productores. Lideré una investigación exploratoria para entender si un canal nuevo respondía a necesidades reales o si las oportunidades estaban en las herramientas que ya usaban. Contrastar el interés declarado con sus rutinas y contextos de uso orientó la decisión hacia mejorar la web."
 card: "Una aseguradora evaluaba una app para sus productores. La investigación contrastó el interés declarado con sus rutinas y herramientas, y la organización decidió priorizar la web existente."
 why: la investigación se hizo antes de construir y llevó a no invertir en un canal nuevo.
-capabilities: [product-research, strategy-ai]
+capabilities: [research, discovery, strategy]
 context: Aseguradora · canal digital para productores (intermediarios)
 role: UX Researcher · lideré la investigación exploratoria
 methods:
@@ -52,15 +52,15 @@ La organización estaba evaluando desarrollar una **app móvil específica** par
 
 <p class="pull">¿Se justificaba desarrollar un canal nuevo para los productores?</p>
 
-Un pedido de "validar la app" suele terminar en un testeo de concepto con resultados favorables, porque a la gente le cuesta rechazar una herramienta gratis que se le presenta como mejora. Lo que había que decidir era **dónde invertir**: construir la app, esperar o mejorar lo que ya existía. Eso pedía otro tipo de investigación.
+Un pedido de "validar la app" suele terminar en un testeo de concepto con resultados favorables, porque a la gente le cuesta rechazar una herramienta gratis que se le presenta como mejora. Lo que había que decidir era **dónde invertir**: construir la app, esperar o mejorar lo que ya existía. Esta decisión requería un enfoque exploratorio, más allá de la validación de concepto.
 </section>
 
 <section id="rol" markdown="1">
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Reencuadré el pedido como una decisión de inversión.</li><li>Lideré la investigación exploratoria: planificación, trabajo de campo, análisis y síntesis.</li><li>Armé la comparación de alternativas y la recomendación para Producto y Diseño.</li></ul></div>
-<div><h3>Fuera de este caso</h3><ul><li>La decisión final la tomó la organización con esta evidencia.</li><li>El diseño y la implementación de mejoras en la web no forman parte de este caso.</li><li>El estudio no incluyó costos de desarrollo ni retorno financiero.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Reencuadré el pedido como una decisión de inversión.</li><li>Lideré la investigación exploratoria: planificación, trabajo de campo, análisis y síntesis.</li><li>Armé la comparación de alternativas y la recomendación para Producto y Diseño.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>La decisión final la tomó la organización con esta evidencia.</li><li>El diseño y la implementación de mejoras en la web no forman parte de este caso.</li><li>El estudio no incluyó costos de desarrollo ni retorno financiero.</li></ul></div>
 </div>
 </section>
 

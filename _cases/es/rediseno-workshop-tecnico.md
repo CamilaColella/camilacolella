@@ -1,15 +1,15 @@
 ---
 lang: es
 ref: rediseno-workshop-tecnico
-order: 8
+order: 11
 featured: false
 permalink: /casos/rediseno-workshop-tecnico/
-short_title: Rediseño de un workshop para equipos técnicos
-title: "Rediseño de un workshop para equipos técnicos de una entidad financiera"
+short_title: "Cocreación con equipos técnicos"
+title: "Adaptación de una metodología de cocreación a equipos técnicos y operativos"
 description: Caso de facilitación y gestión del cambio. Tras una primera sesión que la audiencia técnica leyó como abstracta, rediseñé encuadre, lenguaje y dinámicas hacia una mesa de dependencias, riesgos y capacidad con outputs operativos.
-dek: "La primera presentación de una propuesta de cocreación a equipos de infraestructura, seguridad y operación de una entidad financiera no logró mostrar su valor. Analicé por qué y rediseñé la sesión con el lenguaje, las dinámicas y los entregables que esa audiencia reconoce como útiles."
+dek: "Una propuesta de alineamiento para una entidad financiera no lograba mostrar su valor a equipos de infraestructura, seguridad y operación. Analicé la distancia entre los objetivos de la iniciativa y cómo la había interpretado la audiencia, y reformulé el encuadre, el lenguaje y las dinámicas para trabajar sobre dependencias, riesgos y entregables de seguimiento."
 card: "Una propuesta de cocreación no convenció a equipos de infraestructura y seguridad de una entidad financiera. Rediseñé la sesión con el lenguaje, las dinámicas y los entregables que esa audiencia usa, como el mapa de dependencias."
-capabilities: [facilitation, cx-service-design]
+capabilities: [facilitation, service-cx]
 context: Entidad financiera · equipos técnicos y operativos
 role: "Diagnóstico, desk research y rediseño de la sesión"
 methods:
@@ -50,8 +50,8 @@ Se podía leer como resistencia. Yo lo tomé como **un problema de encuadre**: s
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Analicé la sesión previa y el perfil de la audiencia.</li><li>Hice un mini desk research en fuentes de práctica sobre gestión del cambio, equipos IT y facilitación.</li><li>Propuse el reencuadre, la traducción del lenguaje, las dinámicas y los outputs.</li></ul></div>
-<div><h3>Alcance</h3><ul><li>Es un rediseño propuesto: no documento la ejecución de la nueva sesión ni sus resultados.</li><li>La matriz y los ejemplos son ilustrativos y no contienen iniciativas reales.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Analicé la sesión previa y el perfil de la audiencia.</li><li>Hice un mini desk research en fuentes de práctica sobre gestión del cambio, equipos IT y facilitación.</li><li>Propuse el reencuadre, la traducción del lenguaje, las dinámicas y los outputs.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>Es un rediseño propuesto: no documento la ejecución de la nueva sesión ni sus resultados.</li><li>La matriz y los ejemplos son ilustrativos y no contienen iniciativas reales.</li></ul></div>
 </div>
 </section>
 

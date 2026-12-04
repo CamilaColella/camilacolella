@@ -1,17 +1,17 @@
 ---
 lang: es
 ref: sistema-escucha-b2b
-order: 5
+order: 1
 featured: true
-featured_order: 2
+featured_order: 1
 permalink: /casos/sistema-escucha-b2b/
-short_title: Sistema de escucha y satisfacción B2B
-title: "De un pedido de encuesta a un sistema de escucha de clientes B2B"
+short_title: "Sistema de escucha y feedback B2B"
+title: "Diseño de un sistema de escucha y gestión de feedback B2B"
 description: Caso de CX y Service Design en una consultora B2B. Reencuadré un pedido de CSAT como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, taxonomía, reglas de derivación, automatizaciones y un piloto por validar.
-dek: El pedido inicial era una encuesta de satisfacción para clientes. En la investigación vi que el feedback ya llegaba, pero sin un registro común, sin criterio para clasificarlo y sin nadie responsable de cerrarlo. Diseñé ese circuito, con la encuesta como una de sus partes.
+dek: "Una consultora tecnológica necesitaba conocer la satisfacción de sus clientes y anticipar riesgos en la relación. El pedido inicial era una encuesta CSAT. En las entrevistas con Operaciones y responsables de servicio vi que el feedback existía, pero llegaba fragmentado y sin nadie que lo registrara, clasificara y cerrara. Conduje la investigación y el diseño metodológico para reformular el alcance y diseñar un sistema de escucha con medición, trazabilidad, responsables y seguimiento."
 card: "Un pedido de encuesta de satisfacción terminó en un sistema de escucha de clientes: blueprints, instrumentos, reglas de derivación, responsables y automatizaciones. MVP diseñado; piloto pendiente."
 why: es el caso más completo de Service Design y CX, y muestra cómo paso de un diagnóstico a un modelo operativo con responsables.
-capabilities: [cx-service-design, facilitation, research-ops]
+capabilities: [service-cx, research, facilitation, discovery]
 context: Consultora tecnológica B2B · proyecto interno de Operaciones
 role: "Investigación, diseño del servicio y facilitación de workshops"
 methods:
@@ -19,8 +19,8 @@ methods:
   - { icon: affinity, label: "Affinity mapping" }
   - { icon: blueprint, label: "Service blueprint AS-IS y TO-BE" }
   - { icon: workshop, label: "Workshops" }
-status_type: pending
-status_label: MVP diseñado · simulacro y piloto pendientes
+status_type: delivered
+status_label: "Sistema y MVP diseñados · simulacro y piloto pendientes"
 summary:
   problem: La información sobre la satisfacción de los clientes existía, pero llegaba por conversaciones informales, en momentos distintos, sin criterio común ni responsable de cierre.
   decision: Si alcanzaba con una encuesta de CSAT o había que diseñar un circuito completo de escucha y gestión, y cómo implementarlo sin sobrecargar a los equipos.
@@ -64,8 +64,8 @@ Con una encuesta sola, la organización iba a tener un número y nadie encargado
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Planifiqué y conduje la investigación del circuito actual.</li><li>Sinteticé con affinity mapping y construí el blueprint AS-IS.</li><li>Diseñé y facilité workshops para acordar el TO-BE y los responsables.</li><li>Diseñé instrumentos, taxonomía, reglas de derivación y close-the-loop.</li><li>Especifiqué automatizaciones, vistas de seguimiento y el plan de MVP, simulacro y piloto.</li></ul></div>
-<div><h3>Alcance</h3><ul><li>El diagnóstico y el diseño están hechos. La implementación y la medición están pendientes.</li><li>Los artefactos son reconstrucciones sin datos de clientes.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Planifiqué y conduje la investigación del circuito actual.</li><li>Sinteticé con affinity mapping y construí el blueprint AS-IS.</li><li>Diseñé y facilité workshops para acordar el TO-BE y los responsables.</li><li>Diseñé instrumentos, taxonomía, reglas de derivación y close-the-loop.</li><li>Especifiqué automatizaciones, vistas de seguimiento y el plan de MVP, simulacro y piloto.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>El diagnóstico y el diseño están hechos. La implementación y la medición están pendientes.</li><li>Los artefactos son reconstrucciones sin datos de clientes.</li></ul></div>
 </div>
 </section>
 

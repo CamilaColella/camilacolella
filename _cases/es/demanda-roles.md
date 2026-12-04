@@ -1,15 +1,16 @@
 ---
 lang: es
 ref: demanda-roles
-order: 11
-featured: false
+order: 6
+featured: true
+featured_order: 6
 permalink: /casos/demanda-roles-ux-cx/
-short_title: Demanda de roles UX, CX y Producto
-title: "Qué piden los avisos de UX, CX y Producto más allá del título"
+short_title: "Demanda de capacidades UX, CX y Producto"
+title: "Investigación de mercado sobre capacidades de UX, CX y Producto"
 description: Caso de market research. Diseño de un estudio sobre avisos laborales de UX, CX y Producto en Argentina y Latinoamérica, con criterios de inclusión, deduplicación, normalización de títulos, codificación de responsabilidades y límites de inferencia.
-dek: Un mismo título de puesto puede describir trabajos muy distintos. Para entender qué capacidades buscan las organizaciones, diseñé un estudio que separa el título publicado de las responsabilidades que describe cada aviso, y dejé explícito qué se puede inferir de una muestra intencional.
+dek: "Una consultora tecnológica necesitaba entender qué capacidades buscan las organizaciones para orientar su equipo y su oferta. Diseñé un estudio exploratorio de avisos de Argentina y Latinoamérica y cambié la unidad de análisis: de los títulos de los puestos a las responsabilidades que describen. Eso permitió ver solapamientos entre perfiles y definir criterios para una segunda etapa sobre la oferta comercial."
 card: "Diseñé un estudio de avisos laborales que separa el título del puesto de las responsabilidades que describe, para que una consultora decidiera qué capacidades fortalecer. Es exploratorio: no estima tamaño ni tendencias del mercado."
-capabilities: [market-research, strategy-ai]
+capabilities: [research, strategy]
 context: Mercado laboral de Argentina y Latinoamérica · insumo para decisiones de oferta de una consultora
 role: "Diseño del estudio, codificación y análisis"
 methods:
@@ -51,8 +52,8 @@ Leerla por títulos era engañoso. "UX Designer", "Product Designer" o "CX Analy
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Formulé preguntas, unidades de análisis y límites de inferencia.</li><li>Definí mercados, estrategia de búsqueda y criterios de inclusión y exclusión.</li><li>Construí la taxonomía de títulos y funciones y codifiqué responsabilidades.</li><li>Hice el análisis descriptivo y el informe.</li></ul></div>
-<div><h3>Alcance</h3><ul><li>La base y el informe originales no están en este repositorio. Los ejemplos de esta página son sintéticos y no representan frecuencias reales.</li><li>Volúmenes, distribuciones y cruces se incorporarán cuando estén verificados.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Formulé preguntas, unidades de análisis y límites de inferencia.</li><li>Definí mercados, estrategia de búsqueda y criterios de inclusión y exclusión.</li><li>Construí la taxonomía de títulos y funciones y codifiqué responsabilidades.</li><li>Hice el análisis descriptivo y el informe.</li></ul></div>
+<div><h3>Alcance y responsabilidades</h3><ul><li>La base y el informe originales no están en este repositorio. Los ejemplos de esta página son sintéticos y no representan frecuencias reales.</li><li>Volúmenes, distribuciones y cruces se incorporarán cuando estén verificados.</li></ul></div>
 </div>
 </section>
 

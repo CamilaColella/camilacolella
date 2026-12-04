@@ -1,17 +1,17 @@
 ---
 lang: en
 ref: app-productores
-order: 1
+order: 2
 featured: true
-featured_order: 1
+featured_order: 2
 permalink: /en/cases/insurance-broker-app/
-short_title: Research before building an app
-title: "A new app or a better website? Research before investing in a channel"
+short_title: "Digital channel strategy in insurance"
+title: "Research before building: digital channel strategy in insurance"
 description: "UX Research case in insurance. The research contrasted stated interest with brokers' real routines, and the organization decided not to build the app and to prioritize the existing website."
-dek: An insurer was considering a mobile app for its brokers. I designed research to answer whether that app solved a need the website didn't cover, or just added one more channel to maintain.
+dek: "An insurer was considering a mobile app for its brokers. I led exploratory research to understand whether a new channel met real needs or whether the opportunities were in the tools they already used. Setting stated interest against their routines and contexts of use steered the decision toward improving the website."
 card: "An insurer was considering an app for its brokers. The research set stated interest against their routines and tools, and the organization decided to prioritize the existing website."
 why: the research happened before building and led to not investing in a new channel.
-capabilities: [product-research, strategy-ai]
+capabilities: [research, discovery, strategy]
 context: Insurer · digital channel for brokers (intermediaries)
 role: UX Researcher · I led the exploratory research
 methods:
@@ -52,15 +52,15 @@ The organization was considering a **dedicated mobile app** for them. The idea h
 
 <p class="pull">Did a new channel for brokers justify the build?</p>
 
-A request to "validate the app" usually ends in a concept test with favorable results, because people find it hard to reject a free tool presented as an improvement. The decision was **where to invest**: build the app, wait, or improve what already existed. That called for a different kind of research.
+A request to "validate the app" usually ends in a concept test with favorable results, because people find it hard to reject a free tool presented as an improvement. The decision was **where to invest**: build the app, wait, or improve what already existed. That decision called for an exploratory approach that went beyond concept validation.
 </section>
 
 <section id="role" markdown="1">
 ## My role and scope
 
 <div class="role-split">
-<div><h3>My part</h3><ul><li>I reframed the request as an investment decision.</li><li>I led the exploratory research: planning, fieldwork, analysis and synthesis.</li><li>I built the comparison of alternatives and the recommendation for Product and Design.</li></ul></div>
-<div><h3>Outside this case</h3><ul><li>The organization made the final decision with this evidence.</li><li>Designing and implementing website improvements is not part of this case.</li><li>The study did not include development costs or financial return.</li></ul></div>
+<div><h3>My contribution</h3><ul><li>I reframed the request as an investment decision.</li><li>I led the exploratory research: planning, fieldwork, analysis and synthesis.</li><li>I built the comparison of alternatives and the recommendation for Product and Design.</li></ul></div>
+<div><h3>Scope and responsibilities</h3><ul><li>The organization made the final decision with this evidence.</li><li>Designing and implementing website improvements is not part of this case.</li><li>The study did not include development costs or financial return.</li></ul></div>
 </div>
 </section>
 

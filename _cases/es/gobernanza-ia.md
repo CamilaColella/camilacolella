@@ -1,15 +1,15 @@
 ---
 lang: es
 ref: gobernanza-ia
-order: 10
+order: 9
 featured: false
 permalink: /casos/gobernanza-ia/
-short_title: Gobernanza y adopción de IA
-title: "Una gobernanza de IA mínima viable a partir de un benchmark internacional"
+short_title: "Gobernanza y adopción de IA"
+title: "Investigación estratégica para diseñar modelos de adopción y gobernanza de IA"
 description: Caso de investigación estratégica. Desk research sobre gobernanza de IA en organizaciones avanzadas de América del Norte, revisión de NIST AI RMF, ISO/IEC 42001, principios OCDE y EU AI Act, y diseño de una oferta de adopción gobernada adaptada al contexto local.
-dek: "En el workshop ejecutivo sobre IA apareció que a las organizaciones las frenaba menos la tecnología que la falta de una estructura para decidir, priorizar y controlar su uso. Investigué cómo lo resuelven las organizaciones más avanzadas y lo traduje en una propuesta de acompañamiento para el contexto local."
+dek: "Del workshop ejecutivo sobre IA surgió la necesidad de entender qué condiciones organizacionales favorecen una adopción sostenible. Hice un benchmark internacional de organizaciones avanzadas y analicé marcos de referencia para ver cómo estructuran la decisión, la priorización y la gestión de riesgos. Lo traduje en una propuesta de acompañamiento por niveles de madurez, adaptable al contexto de cada organización."
 card: "Investigué cómo gobiernan la IA organizaciones avanzadas y qué piden marcos como NIST AI RMF, ISO/IEC 42001 y EU AI Act. Lo traduje en una propuesta de gobernanza mínima viable por fases, todavía sin implementar."
-capabilities: [strategy-ai, market-research]
+capabilities: [strategy, discovery]
 context: Consultora tecnológica · investigación internacional para el diseño de oferta
 role: "Investigación, benchmark y diseño de la propuesta de servicio"
 methods:
@@ -50,7 +50,7 @@ Investigué cómo estructuran la gobernanza de IA las organizaciones más avanza
 ## Mi rol y alcance
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Desk research exploratorio y benchmark de casos públicos.</li><li>Revisión y comparación de marcos internacionales.</li><li>Síntesis de patrones y modelo de madurez.</li><li>Diseño de la oferta de adopción gobernada y de su aplicación a un cliente tipo.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Desk research exploratorio y benchmark de casos públicos.</li><li>Revisión y comparación de marcos internacionales.</li><li>Síntesis de patrones y modelo de madurez.</li><li>Diseño de la oferta de adopción gobernada y de su aplicación a un cliente tipo.</li></ul></div>
 <div><h3>Límites</h3><ul><li>La propuesta no constituye asesoramiento legal ni prepara para una certificación.</li><li>El cliente tipo pertenece al ecosistema financiero; su identidad se omite.</li><li>Las cifras de mercado que circulan sobre gobernanza de IA no se incluyen porque no pude verificar sus fuentes primarias.</li></ul></div>
 </div>
 </section>

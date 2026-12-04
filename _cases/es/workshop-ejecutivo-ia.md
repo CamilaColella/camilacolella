@@ -1,17 +1,17 @@
 ---
 lang: es
 ref: workshop-ejecutivo-ia
-order: 7
-featured: true
+order: 8
+featured: false
 featured_order: 4
 permalink: /casos/workshop-ejecutivo-ia/
-short_title: Workshop ejecutivo sobre adopción de IA
-title: "Workshop con 20 líderes para detectar barreras de adopción de IA y oportunidades de servicio"
+short_title: "Facilitación ejecutiva sobre adopción de IA"
+title: "Investigación y facilitación ejecutiva para explorar oportunidades de adopción de IA"
 description: Caso de facilitación estratégica e investigación. Desk research sobre tensiones ejecutivas, diseño de un workshop con líderes de tecnología, análisis temático de su producción y traducción de barreras de adopción de IA en oportunidades de servicio.
-dek: "Un workshop con 20 líderes de tecnología y producto tenía dos objetivos: que les sirviera a los participantes y abrir conversaciones comerciales para la consultora. Investigué qué le preocupa a esa audiencia sobre la IA y cómo prefiere comunicarse, y con eso diseñé el contenido, la presentación y las dinámicas."
+dek: "Participé en el diseño de una experiencia de cocreación con 20 líderes de tecnología y producto sobre los desafíos de adoptar IA. Mi trabajo integró investigación de audiencia, diseño de contenidos y dinámicas, cofacilitación y análisis temático. El desafío era sostener una conversación relevante para perfiles ejecutivos e identificar oportunidades de acompañamiento sin condicionar las respuestas a una solución comercial."
 card: "Investigué a la audiencia y diseñé el contenido y las dinámicas de un workshop con 20 líderes. El análisis de lo producido en sala dio cinco hipótesis de servicio y abrió una investigación sobre gobernanza de IA."
 why: muestra el proceso completo de una facilitación estratégica, desde la investigación previa hasta la aplicación comercial, con límites de inferencia explícitos.
-capabilities: [facilitation, strategy-ai, market-research]
+capabilities: [facilitation, discovery]
 context: Encuentro B2B con 20 líderes de tecnología y producto de distintas industrias, organizado junto a un proveedor tecnológico
 role: "Investigación de audiencia, diseño de contenido y dinámicas, cofacilitación y síntesis"
 methods:
@@ -57,7 +57,7 @@ Si la sesión se sentía como una presentación comercial, no se cumplía ningun
 ## Mi rol y el del equipo
 
 <div class="role-split">
-<div><h3>Mi parte</h3><ul><li>Hice la investigación sobre necesidades, preocupaciones, estilos de comunicación y tendencias de IA de líderes en Argentina y Latinoamérica.</li><li>Adapté esos hallazgos al público: definí el contenido, la presentación y las dinámicas del workshop, con preguntas disparadoras y recomendaciones para la facilitación.</li><li>Participé en la facilitación presencial.</li><li>Analicé la producción del workshop y armé la síntesis para el informe final.</li></ul></div>
+<div><h3>Mi contribución</h3><ul><li>Hice la investigación sobre necesidades, preocupaciones, estilos de comunicación y tendencias de IA de líderes en Argentina y Latinoamérica.</li><li>Adapté esos hallazgos al público: definí el contenido, la presentación y las dinámicas del workshop, con preguntas disparadoras y recomendaciones para la facilitación.</li><li>Participé en la facilitación presencial.</li><li>Analicé la producción del workshop y armé la síntesis para el informe final.</li></ul></div>
 <div><h3>Trabajo colectivo</h3><ul><li>La facilitación y la producción del encuentro fueron trabajo compartido con el equipo del laboratorio.</li><li>La relación con el proveedor tecnológico y el seguimiento comercial estuvieron a cargo de otras áreas.</li></ul></div>
 </div>
 </section>
