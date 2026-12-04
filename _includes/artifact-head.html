@@ -1,0 +1,9 @@
+{%- comment -%}
+  Encabezado estándar de artefacto.
+  Parámetros: id, kind (reconstruction|illustrative|concept|synthetic|anonymized), title, question. kind y question quedan como metadato interno: Camila pidió no mostrarlos (dic 2026); la procedencia se declara en el pie.
+  Se coloca como primer hijo de figure.artifact, seguido de .artifact__body y figcaption.artifact__cap.
+{%- endcomment -%}
+{%- assign tt = site.data.i18n[page.lang] -%}
+<header class="artifact__head">
+  <h3 class="artifact__title" id="{{ include.id }}-t">{{ include.title }}</h3>
+</header>

@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign all = site.cases | where: "lang", page.lang | sort: "order" -%}
+{%- if page.lang == "en" -%}{%- assign index_url = "/en/cases/" -%}{%- else -%}{%- assign index_url = "/casos/" -%}{%- endif -%}
+<div class="wrap">
+
+  <header class="case-head">
+    <ul class="caps" aria-label="{{ t.capabilities }}">
+      {%- if page.tags -%}{%- for c in page.tags -%}<li>{{ c }}</li>{%- endfor -%}
+      {%- else -%}{%- for c in page.capabilities -%}{%- assign cap = site.data.capabilities | where: "id", c | first -%}<li>{{ cap[page.lang] }}</li>{%- endfor -%}{%- endif -%}
+    </ul>
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.dek }}</p>
+    <dl class="case-meta">
+      <div><dt>{{ t.context }}</dt><dd>{{ page.context }}</dd></div>
+      {%- if page.period %}<div><dt>{{ t.period }}</dt><dd>{{ page.period }}</dd></div>{% endif %}
+      <div><dt>{{ t.role }}</dt><dd>{{ page.role }}</dd></div>
+      <div><dt>{{ t.status_label }}</dt><dd>{% include status.html type=page.status_type label=page.status_label %}</dd></div>
+      {%- if page.summary.outcome %}<div class="case-meta__result"><dt>{{ t.summary.outcome }}</dt><dd>{{ page.summary.outcome }}</dd></div>{% endif %}
+    </dl>
+    {% include case-arc.html %}
+  </header>
+
+  <div class="case-intro">
+  <figure class="case-cover"><img src="/assets/img/cases/{{ page.ref }}.svg" width="800" height="420" alt="" decoding="async"></figure>
+
+  {%- if page.methods %}
+  <section class="approach" aria-labelledby="approach-t">
+    <h2 id="approach-t">{{ t.approach }}</h2>
+    <ol class="methods">
+      {%- for m in page.methods %}
+      <li>{% include method-icon.html name=m.icon %}<span>{{ m.label }}</span></li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endif %}
+  </div>
+
+  <div class="case-body">
+    <nav class="toc" aria-label="{{ t.on_this_page }}">
+      <details open>
+        <summary>{{ t.on_this_page }}</summary>
+        <ol>
+          {%- for s in page.toc %}
+          <li><a href="#{{ s.id }}">{{ s.label }}</a></li>
+          {%- endfor %}
+        </ol>
+      </details>
+    </nav>
+    <article class="case-content">
+{{ content }}
+    </article>
+  </div>
+
+  {%- comment -%} Navegación anterior / siguiente (circular) {%- endcomment -%}
+  {%- for c in all -%}{%- if c.url == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+  {%- assign n = all | size -%}
+  {%- assign pi = idx | minus: 1 -%}{%- if pi < 0 -%}{%- assign pi = n | minus: 1 -%}{%- endif -%}
+  {%- assign ni = idx | plus: 1 -%}{%- if ni >= n -%}{%- assign ni = 0 -%}{%- endif -%}
+  {%- assign prev = all[pi] -%}{%- assign next = all[ni] -%}
+  <nav class="case-nav" aria-label="{{ t.prev }} / {{ t.next }}">
+    <a href="{{ prev.url }}" rel="prev"><span>← {{ t.prev }}</span><span>{{ prev.short_title }}</span></a>
+    <a class="case-nav__next" href="{{ next.url }}" rel="next"><span>{{ t.next }} →</span><span>{{ next.short_title }}</span></a>
+  </nav>
+
+</div>

@@ -1,0 +1,8 @@
+{%- assign c = include.case -%}
+<li>
+  <article class="case-card">
+    <img src="/assets/img/cases/{{ c.ref }}.svg" width="800" height="420" alt="" loading="lazy" decoding="async">
+    <h3><a href="{{ c.url }}">{{ c.short_title }}</a></h3>
+    {% include status.html type=c.status_type %}
+  </article>
+</li>

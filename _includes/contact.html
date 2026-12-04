@@ -1,0 +1,17 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<section class="section invert" id="contacto" aria-labelledby="contact-t" tabindex="-1">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">{{ t.nav.contact }}</p>
+      <h2 id="contact-t">{% if page.lang == "en" %}Let’s talk.{% else %}Hablemos.{% endif %}</h2>
+    </div>
+    <div class="flow">
+      <p><a class="contact__mail" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <p><a class="contact__phone" href="tel:{{ site.phone_href }}">{{ site.phone }}</a></p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="{{ site.linkedin }}">{{ t.linkedin }}</a>
+        <a class="btn btn--ghost" href="/assets/cv/camila-colella-cv-{{ page.lang }}.pdf">{{ t.cv }}</a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,8 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<footer class="site-footer">
+  {% include contact.html %}
+  <div class="wrap site-footer__bar">
+    <p><strong>Camila Colella</strong> · {{ t.role_line }} · {{ t.location }}</p>
+    <p class="muted">{{ t.footer_updated }}: <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: t.date_format }}</time></p>
+  </div>
+</footer>

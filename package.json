@@ -1,0 +1,17 @@
+{
+  "name": "camilacolella-portfolio-qa",
+  "private": true,
+  "description": "Herramientas de QA del portfolio (no forman parte del sitio publicado).",
+  "scripts": {
+    "serve": "python3 -m http.server 4000 -d _site",
+    "qa": "node tests/qa.js",
+    "links": "linkinator http://localhost:4000 --recurse --skip 'linkedin.com|mailto:|tel:|camilacolella.github.io'",
+    "og": "python3 scripts/og.py > /tmp/og.json && node scripts/og.js /tmp/og.json",
+    "cv": "node scripts/cv.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "lighthouse": "12.2.1",
+    "linkinator": "6.1.2"
+  }
+}

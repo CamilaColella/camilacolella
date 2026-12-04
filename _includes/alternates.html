@@ -1,0 +1,20 @@
+{%- comment -%}
+  Busca la versión equivalente en el otro idioma por `ref` y emite hreflang.
+  Deja la URL en la variable `alt_url` para el selector de idioma.
+{%- endcomment -%}
+{%- assign alt_url = nil -%}
+{%- if page.ref -%}
+  {%- if page.collection == "cases" -%}
+    {%- assign alts = site.cases | where: "ref", page.ref -%}
+  {%- else -%}
+    {%- assign alts = site.pages | where: "ref", page.ref -%}
+  {%- endif -%}
+  {%- for a in alts -%}
+<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url | absolute_url }}">
+    {%- if a.lang != page.lang %}{% assign alt_url = a.url %}{% endif -%}
+    {%- if a.lang == "es" %}{% assign xdef = a.url %}{% endif -%}
+  {%- endfor -%}
+  {%- if xdef %}
+<link rel="alternate" hreflang="x-default" href="{{ xdef | absolute_url }}">
+  {%- endif -%}
+{%- endif -%}

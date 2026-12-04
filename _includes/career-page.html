@@ -1,0 +1,64 @@
+{%- assign L = page.lang -%}
+{%- assign t = site.data.i18n[L] -%}
+{%- assign cv = site.data.career -%}
+<section class="case-head cv-head">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.nav.career }}</p>
+    <h1>{% if L == "en" %}Experience and education{% else %}Trayectoria y formación{% endif %}</h1>
+    <p class="lead">{% if L == "en" %}I started in financial product operations (2021–2022), moved into product research (2022–2023), then research and methodological leadership in fintech and insurance (2023–2025). Since 2025 I work in strategic consulting, leading discovery and research projects that combine research, service design and strategy.{% else %}Empecé en la operación de productos financieros (2021–2022), pasé a la investigación de producto (2022–2023) y después a research y liderazgo metodológico en fintech y seguros (2023–2025). Desde 2025 trabajo en consultoría estratégica, liderando proyectos de discovery e investigación que combinan research, diseño de servicios y estrategia.{% endif %}</p>
+    <div class="cv-print-contact">
+      <p class="cv-name">Camila Colella</p>
+      <p>{{ t.role_line }} · {{ t.location }}</p>
+      <p>{{ site.email }} · {{ site.phone }} · linkedin.com/in/camila-colella · camilacolella.github.io</p>
+    </div>
+    <div class="btn-row" style="margin-top:var(--sp-6)">
+      <a class="btn btn--primary" href="/assets/cv/camila-colella-cv-{{ L }}.pdf">{{ t.cv }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="exp-t">
+  <div class="wrap">
+    <h2 id="exp-t">{% if L == "en" %}Experience{% else %}Experiencia{% endif %}</h2>
+    <ol class="timeline">
+      {%- for r in cv.roles %}
+      <li>
+        <p class="timeline__period">{{ r.period[L] }}</p>
+        <div>
+          <h3>{{ r.title[L] }}</h3>
+          <p class="timeline__org">{{ r.org }} · <span class="muted">{{ r.org_note[L] }}</span></p>
+          <ul>{% for s in r.scope[L] %}<li>{{ s }}</li>{% endfor %}</ul>
+          {%- if r.sub %}<ul>{% for sb in r.sub %}<li><strong>{{ sb.period[L] }}:</strong> {{ sb.label[L] }}</li>{% endfor %}</ul>{% endif %}
+        </div>
+        <dl class="timeline__side">
+          <dt>{% if L == "en" %}Capabilities developed{% else %}Capacidades desarrolladas{% endif %}</dt>
+          <dd>{{ r.gained[L] }}</dd>
+        </dl>
+      </li>
+      {%- endfor %}
+    </ol>
+    <p class="note" style="margin-top:var(--sp-6)">{{ cv.antecedents[L] }}</p>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="edu-t">
+  <div class="wrap edu-grid">
+    <div>
+      <h2 id="edu-t">{% if L == "en" %}Education{% else %}Formación{% endif %}</h2>
+      <ul class="plain edu">
+        {%- for e in cv.education %}
+        <li><strong>{{ e.name[L] }}</strong><span>{{ e.org }} · {{ e.period }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2>{% if L == "en" %}Certifications{% else %}Certificaciones{% endif %}</h2>
+      <ul class="plain edu">
+        {%- for c in cv.certifications %}<li><strong>{{ c.name }}</strong><span>{{ c.org }}</span></li>{% endfor %}
+      </ul>
+      <h2 style="margin-top:var(--sp-8)">{% if L == "en" %}Languages{% else %}Idiomas{% endif %}</h2>
+      <p>{{ cv.languages[L] }}</p>
+    </div>
+  </div>
+</section>
+

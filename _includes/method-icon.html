@@ -1,0 +1,25 @@
+{%- comment -%} Íconos de métodos (40px), decorativos: el nombre del método siempre va en texto. {%- endcomment -%}
+<svg class="mi" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+{%- case include.name -%}
+{%- when "interview" -%}<path d="M5 9h19a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H13l-6 5v-5H8a3 3 0 0 1-3-3z"/><path d="M27 15h6a2 2 0 0 1 2 2v9h-3v4l-5-4h-6"/><path d="M10 15h12M10 19h8"/>
+{%- when "test" -%}<rect x="5" y="7" width="30" height="21" rx="3"/><path d="M15 34h10M20 28v6"/><path d="M19 14l9 4-4 1.5-1.5 4z" fill="currentColor"/>
+{%- when "funnel" -%}<path d="M5 7h30l-11 13v11l-8 3V20z"/><path d="M11 13h18"/>
+{%- when "benchmark" -%}<path d="M6 34V20M14 34V10M22 34V16M30 34V6"/><path d="M3 34h34"/>
+{%- when "desk" -%}<rect x="6" y="5" width="20" height="27" rx="2"/><path d="M11 12h10M11 17h10M11 22h6"/><circle cx="27" cy="26" r="6"/><path d="M31.5 30.5L36 35"/>
+{%- when "audit" -%}<rect x="8" y="7" width="24" height="28" rx="3"/><path d="M15 5h10v5H15z"/><path d="M13 19l3 3 5-6M13 28h14"/>
+{%- when "map" -%}<circle cx="9" cy="10" r="4"/><circle cx="31" cy="10" r="4"/><circle cx="20" cy="30" r="4"/><path d="M13 10h14M11 14l7 13M29 14l-7 13"/>
+{%- when "flow" -%}<rect x="4" y="15" width="10" height="10" rx="5"/><rect x="26" y="5" width="10" height="10" rx="5"/><rect x="26" y="25" width="10" height="10" rx="5"/><path d="M14 18l11-7M14 22l11 7"/>
+{%- when "exception" -%}<path d="M20 5l16 28H4z"/><path d="M20 15v9M20 28v.5"/>
+{%- when "coding" -%}<path d="M5 7h13l15 15-11 11L7 18z"/><circle cx="12" cy="13" r="2"/>
+{%- when "filter" -%}<path d="M5 10h30M10 20h20M15 30h10"/>
+{%- when "workshop" -%}<circle cx="20" cy="20" r="7"/><circle cx="20" cy="5" r="3"/><circle cx="20" cy="35" r="3"/><circle cx="5" cy="20" r="3"/><circle cx="35" cy="20" r="3"/>
+{%- when "affinity" -%}<rect x="5" y="5" width="12" height="12" rx="1"/><rect x="23" y="5" width="12" height="12" rx="1"/><rect x="5" y="23" width="12" height="12" rx="1"/><rect x="23" y="23" width="12" height="12" rx="1"/>
+{%- when "blueprint" -%}<rect x="4" y="6" width="32" height="28" rx="2"/><path d="M4 15h32M4 25h32" /><path d="M4 20h32" stroke-dasharray="3 3"/><circle cx="12" cy="10.5" r="1.5" fill="currentColor"/><circle cx="24" cy="29.5" r="1.5" fill="currentColor"/>
+{%- when "diamond" -%}<path d="M3 20l9-11 9 11-9 11zM19 20l9-11 9 11-9 11z"/>
+{%- when "brief" -%}<rect x="8" y="5" width="24" height="30" rx="2"/><path d="M13 12h14M13 18h14M13 24h8"/><path d="M24 28l3 3 5-6"/>
+{%- when "matrix" -%}<path d="M5 5h30v30H5zM5 15h30M5 25h30M15 5v30M25 5v30"/><rect x="16" y="16" width="8" height="8" fill="currentColor" stroke="none"/>
+{%- when "ladder" -%}<path d="M5 34h8v-8h8v-8h8v-8h6"/><path d="M5 34h30"/>
+{%- when "tool" -%}<path d="M24 6a8 8 0 0 0-8 10L6 26l4 4 4 4 10-10a8 8 0 0 0 10-8l-5 5-6-6z"/>
+{%- else -%}<circle cx="20" cy="20" r="12"/>
+{%- endcase -%}
+</svg>

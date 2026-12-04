@@ -1,0 +1,108 @@
+---
+lang: en
+ref: home
+title: Camila Colella — Senior UX Researcher · Discovery & Experience Strategy
+seo_title: Camila Colella — Senior UX Researcher · Discovery & Experience Strategy
+description: Senior UX Researcher based in Buenos Aires. Research, discovery and service design to guide product, service and business decisions in fintech, banking, insurance and consulting.
+permalink: /en/
+og_image: /assets/og/en/home.png
+---
+{%- assign cases = site.cases | where: "lang", page.lang | sort: "order" -%}
+{%- assign featured = cases | where: "featured", true | sort: "featured_order" -%}
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="eyebrow">Camila Colella · Senior UX Researcher · Discovery &amp; Experience Strategy · Buenos Aires</p>
+      <h1>I research and design to guide product, service and <em>business</em> decisions.</h1>
+      <p class="lead">I work across research, product strategy and service design. I lead discovery processes, facilitate agreement between teams and turn evidence into decisions, proposals and processes that can be implemented.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="#destacados">See featured cases</a>
+        <a class="btn btn--ghost" href="#contacto">Contact</a>
+      </div>
+    </div>
+    <aside class="hero__aside" aria-labelledby="areas-t">
+      <h2 id="areas-t">Areas of expertise</h2>
+      <ul class="areas">
+        <li><strong>Strategic Research &amp; Insights</strong> Research for product and business decisions.</li>
+        <li><strong>Discovery &amp; Product Strategy</strong> Defining problems, opportunities and priorities.</li>
+        <li><strong>Service Design &amp; CX</strong> Journeys, blueprints and the processes behind the experience.</li>
+        <li><strong>Facilitation</strong> Workshops with leaders and teams to build agreement.</li>
+        <li><strong>Research Ops</strong> Templates, repositories and ways of working that scale.</li>
+      </ul>
+      <p>Psychology studies (in progress) · Native Spanish · English C1</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="aporto-t">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="aporto-t">About me</h2>
+    </div>
+    <div class="about">
+      <p>I work at the intersection of research, product strategy and service design. I specialize in complex problems, especially when needs are not yet fully defined or require bringing different perspectives together.</p>
+      <p>Through research, discovery and facilitation, I work with product, technology and business teams to build evidence, challenge assumptions and turn learnings into decisions, proposals and processes.</p>
+      <p>My background in Psychology and my experience in operational and organizational settings complement my practice, with attention both to people’s behavior and to the systems that sustain their experiences.</p>
+    </div>
+    <h3 class="about__sub">What I bring to a team</h3>
+    <ul class="strengths">
+      <li><h4>From request to question</h4><p>Before choosing a method, I agree with stakeholders on which decision needs to be made and what evidence would change it. That is how a survey request became a listening system, and an app evaluation ended in the decision to improve the website.</p></li>
+      <li><h4>Qualitative and quantitative</h4><p>I combine interviews, usability tests and workshops with funnel analysis, behavioral analytics and A/B experiments, and I build the dashboards to track each change.</p></li>
+      <li><h4>Product, service and operations</h4><p>Beyond the interface, I look at the internal process and the people who keep it running, using flows, journeys and blueprints. I learned this working in onboarding and back office.</p></li>
+      <li><h4>Deliverables that stay in use</h4><p>I close with criteria, owners, metrics or processes. I build handbooks and templates and support other teams so they can do research without depending on me.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="section section--alt" id="destacados" aria-labelledby="dest-t">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="dest-t">Featured cases</h2>
+    </div>
+    <ol class="featured">
+      {%- for c in featured %}
+      <li>
+        <article class="feature">
+          <div class="feature__media">
+            <img src="/assets/img/cases/{{ c.ref }}.svg" width="800" height="420" alt="" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}" decoding="async">
+          </div>
+          <div>
+            <p class="feature__num">{{ forloop.index | prepend: "0" }} · {% for k in c.capabilities limit:2 %}{% assign cap = site.data.capabilities | where: "id", k | first %}{{ cap[page.lang] }}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+            <h3><a href="{{ c.url }}">{{ c.title }}</a></h3>
+            <p class="feature__role"><span>{{ site.data.i18n[page.lang].role }}:</span> {{ c.role }}</p>
+            <p>{{ c.card }}</p>
+            {% include status.html type=c.status_type label=c.status_label %}
+          </div>
+        </article>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="todos-t">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="todos-t">More case studies</h2>
+    </div>
+    <ul class="case-cards">
+      {%- for c in cases %}{% unless c.featured %}{% include case-card.html case=c %}{% endunless %}{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--alt" aria-labelledby="tray-t">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="tray-t">Experience</h2>
+      <p>I started out verifying users during sign-up at a fintech and moved on to product research, analytics and consulting.</p>
+    </div>
+    <ol class="growth">
+      <li><span class="period">2021 – 2022</span><strong>Ualá · Tap</strong><span>Onboarding operations and internal tools.</span></li>
+      <li><span class="period">2022 – 2023</span><strong>Pency · clicOH · Coderhouse</strong><span>Product research in digital commerce and logistics, and UX research tutoring.</span></li>
+      <li><span class="period">2023 – 2025</span><strong>Prex · Provincia ART</strong><span>Product research, behavioral analytics and Research Ops.</span></li>
+      <li><span class="period">2025 – today</span><strong>Natural Tech House</strong><span>Consulting, service design and facilitation.</span></li>
+    </ol>
+    <p style="margin-top:var(--sp-6)"><a href="/en/experience/">See full experience and education <span class="arrow" aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+

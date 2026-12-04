@@ -1,0 +1,12 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if page.arc -%}
+<section class="arc" aria-labelledby="arc-t">
+  <h2 id="arc-t" class="arc__title">{{ t.arc.title }}</h2>
+  <ol class="arc__steps">
+    <li><span class="arc__k">{{ t.arc.start }}</span><p>{{ page.arc.start }}</p></li>
+    <li><span class="arc__k">{{ t.arc.question }}</span><p>{{ page.arc.question }}</p></li>
+    <li><span class="arc__k">{{ t.arc.deliverable }}</span><p>{{ page.arc.deliverable }}</p></li>
+    <li><span class="arc__k">{{ page.arc.rec_label | default: t.arc.recommendation }}</span><p>{{ page.arc.recommendation }}</p></li>
+  </ol>
+</section>
+{%- endif -%}

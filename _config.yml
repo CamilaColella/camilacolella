@@ -1,0 +1,51 @@
+# Portfolio de Camila Colella — configuración de Jekyll (compatible con GitHub Pages)
+title: Camila Colella
+url: "https://camilacolella.github.io"
+baseurl: ""
+author: Camila Colella
+email: ccolella.uxr@gmail.com
+phone: "+54 9 11 3834 9626"
+phone_href: "+5491138349626"
+linkedin: "https://www.linkedin.com/in/camila-colella"
+default_lang: es
+languages: [es, en]
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  syntax_highlighter_opts:
+    disable: true
+
+plugins:
+  - jekyll-sitemap
+
+collections:
+  cases:
+    output: true
+
+defaults:
+  - scope: { path: "", type: cases }
+    values: { layout: case, sitemap: true }
+  - scope: { path: "" }
+    values: { layout: page }
+
+# Nunca se publican: documentación interna, pruebas, fuentes privadas y herramientas.
+exclude:
+  - README.md
+  - CLAUDE.md
+  - docs/
+  - tests/
+  - private-research/
+  - scripts/
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .claude/
+
+sass:
+  style: compressed

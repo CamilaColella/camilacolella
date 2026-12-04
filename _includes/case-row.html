@@ -1,0 +1,16 @@
+{%- assign c = include.case -%}
+<li data-caps="{{ c.capabilities | join: ' ' }}">
+  <article class="case-row">
+    <img class="case-row__img" src="/assets/img/cases/{{ c.ref }}.svg" width="800" height="420" alt="" loading="lazy" decoding="async">
+    <div>
+      <h3><a href="{{ c.url }}">{{ c.short_title }}</a></h3>
+      <p class="case-row__dek">{{ c.card }}</p>
+    </div>
+    <div class="case-row__meta">
+      <ul class="caps" aria-label="{{ site.data.i18n[page.lang].capabilities }}">
+        {%- for k in c.capabilities -%}{%- assign cap = site.data.capabilities | where: "id", k | first -%}<li>{{ cap[page.lang] }}</li>{%- endfor -%}
+      </ul>
+      <div>{% include status.html type=c.status_type label=c.status_label %}</div>
+    </div>
+  </article>
+</li>

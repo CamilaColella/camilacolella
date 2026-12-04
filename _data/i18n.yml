@@ -1,0 +1,195 @@
+# Textos de interfaz por idioma. Toda cadena visible de los layouts sale de acá.
+es:
+  locale: es_AR
+  skip: Saltar al contenido
+  nav_label: Navegación principal
+  nav:
+    home: Inicio
+    cases: Casos
+    approach: Mi enfoque
+    career: Trayectoria
+    contact: Contacto
+  switch_label: Read in English
+  switch_short: EN
+  menu: Menú
+  close: Cerrar
+  role_line: Senior UX Researcher · Discovery & Experience Strategy
+  location: Buenos Aires, Argentina
+  footer_note: Todos los casos están anonimizados. Los artefactos son reconstrucciones o ejemplos ilustrativos, salvo que se indique lo contrario.
+  footer_updated: Actualizado
+  email_cta: Escribime
+  linkedin: LinkedIn
+  linkedin_new: LinkedIn (se abre en una pestaña nueva)
+  cv: Descargar CV (PDF)
+  cv_view: Ver CV
+  back_to_cases: Volver a todos los casos
+  breadcrumb: Ruta de navegación
+  cases_crumb: Casos
+  approach: Cómo lo abordé
+  quick_read: Lectura rápida
+  on_this_page: En esta página
+  prev: Caso anterior
+  next: Caso siguiente
+  related: Casos relacionados
+  read_case: Leer el caso
+  capabilities: Capacidades
+  context: Contexto
+  period: Período
+  role: Mi rol
+  status_label: Estado
+  summary:
+    problem: Problema
+    decision: Decisión en juego
+    contribution: Mi contribución
+    method: Método y por qué
+    outcome: Resultado
+  arc:
+    title: Recorrido del caso
+    start: Punto de partida
+    question: Pregunta de investigación
+    deliverable: Entregable final
+    recommendation: Recomendación
+  contrib:
+    mine: Mi aporte específico
+    team: Trabajo con el equipo
+    decided: "Quién decidió:"
+  delivery:
+    deliverables: Entregables
+    recommendations: Recomendaciones
+  provenance_title: Procedencia del material
+  filter:
+    legend: Filtrar por capacidad
+    all: Todas
+    help: Podés elegir más de una.
+    count_one: "1 caso visible"
+    count_many: "__N__ casos visibles"
+    clear: Mostrar todos
+    empty: No hay casos para esa combinación.
+  seq:
+    region: Secuencia interactiva
+    prev: Paso anterior
+    next: Paso siguiente
+    play: Reproducir
+    pause: Pausar
+    restart: Reiniciar
+    step: Paso
+    of: de
+    show_all: Ver todos los pasos
+    show_one: Ver de a un paso
+    static_note: Cada paso se lee también sin animación.
+  artifact:
+    question: Pregunta que responde
+    use: Qué permitió
+    describe: Descripción textual
+    scroll_hint: Desplazá horizontalmente para ver toda la tabla
+  kind:
+    reconstruction: Reconstrucción de un artefacto real
+    illustrative: Ejemplo ilustrativo
+    concept: Prototipo conceptual
+    synthetic: Datos sintéticos
+    anonymized: Original anonimizado
+  status:
+    measured: Resultado verificado
+    decision: Decisión informada
+    delivered: Solución diseñada
+    research: Investigación completada
+  next_steps: Qué queda por validar
+  legend_status: Cómo leer los resultados
+  date_format: "%d/%m/%Y"
+en:
+  locale: en_US
+  skip: Skip to content
+  nav_label: Main navigation
+  nav:
+    home: Home
+    cases: Case studies
+    approach: My approach
+    career: Experience
+    contact: Contact
+  switch_label: Leer en español
+  switch_short: ES
+  menu: Menu
+  close: Close
+  role_line: Senior UX Researcher · Discovery & Experience Strategy
+  location: Buenos Aires, Argentina
+  footer_note: All case studies are anonymized. Artifacts are reconstructions or illustrative examples unless stated otherwise.
+  footer_updated: Updated
+  email_cta: Email me
+  linkedin: LinkedIn
+  linkedin_new: LinkedIn (opens in a new tab)
+  cv: Download CV (PDF)
+  cv_view: View CV
+  back_to_cases: Back to all case studies
+  breadcrumb: Breadcrumb
+  cases_crumb: Case studies
+  approach: How I approached it
+  quick_read: At a glance
+  on_this_page: On this page
+  prev: Previous case
+  next: Next case
+  related: Related case studies
+  read_case: Read the case
+  capabilities: Capabilities
+  context: Context
+  period: Period
+  role: My role
+  status_label: Status
+  summary:
+    problem: Problem
+    decision: Decision at stake
+    contribution: My contribution
+    method: Method and rationale
+    outcome: Outcome
+  arc:
+    title: Case at a glance
+    start: Starting point
+    question: Research question
+    deliverable: Final deliverable
+    recommendation: Recommendation
+  contrib:
+    mine: My specific contribution
+    team: Work with the team
+    decided: "Who decided:"
+  delivery:
+    deliverables: Deliverables
+    recommendations: Recommendations
+  provenance_title: Provenance of the material
+  filter:
+    legend: Filter by capability
+    all: All
+    help: You can select more than one.
+    count_one: "1 case shown"
+    count_many: "__N__ cases shown"
+    clear: Show all
+    empty: No cases match that combination.
+  seq:
+    region: Interactive sequence
+    prev: Previous step
+    next: Next step
+    play: Play
+    pause: Pause
+    restart: Restart
+    step: Step
+    of: of
+    show_all: Show all steps
+    show_one: Show one step at a time
+    static_note: Every step can also be read without animation.
+  artifact:
+    question: Question it answers
+    use: What it enabled
+    describe: Text description
+    scroll_hint: Scroll horizontally to see the full table
+  kind:
+    reconstruction: Reconstruction of a real artifact
+    illustrative: Illustrative example
+    concept: Concept prototype
+    synthetic: Synthetic data
+    anonymized: Anonymized original
+  status:
+    measured: Verified result
+    decision: Informed decision
+    delivered: Solution designed
+    research: Research completed
+  next_steps: What remains to be validated
+  legend_status: How to read the results
+  date_format: "%b %d, %Y"
