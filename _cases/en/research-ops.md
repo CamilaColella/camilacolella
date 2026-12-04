@@ -176,6 +176,37 @@ The handbook covered planning formats, documentation criteria, how results were 
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> searching findings by area, feature and profile, and knowing how much to trust each one. Synthetic data: the card is an example built for this portfolio.</figcaption>
 </figure>
+
+<figure class="artifact" aria-labelledby="r6-t">
+{% include artifact-head.html id="r6" kind="illustrative" title="Path of a finding through the repository" %}
+<div class="artifact__body">
+<div class="seq" data-seq data-label="Path of a finding">
+<ol class="seq__steps">
+<li class="seq__step" data-title="Log">
+<h4 class="seq__title"><span class="n">1</span> Log</h4>
+<p class="seq__text">When a study closes, each finding is logged as a record with area, feature, profile, method and evidence level.</p>
+<ul class="flow-steps"><li><strong>Source study</strong>Onboarding · interviews and test</li><li class="is-decision"><strong>Record</strong>Finding with area, profile and evidence level</li><li><strong>Decision</strong>—</li><li><strong>New study</strong>—</li></ul>
+</li>
+<li class="seq__step" data-title="Link">
+<h4 class="seq__title"><span class="n">2</span> Link</h4>
+<p class="seq__text">The record stays linked to the source study and to the decision it informed.</p>
+<ul class="flow-steps"><li><strong>Source study</strong>Onboarding · interviews and test</li><li><strong>Record</strong>Finding with area, profile and evidence level</li><li class="is-decision"><strong>Decision</strong>Verification copy redesign</li><li><strong>New study</strong>—</li></ul>
+</li>
+<li class="seq__step" data-title="Search">
+<h4 class="seq__title"><span class="n">3</span> Search</h4>
+<p class="seq__text">Later, another team filters the repository by area and profile before planning.</p>
+<ul class="flow-steps"><li><strong>Source study</strong>Onboarding · interviews and test</li><li class="is-decision"><strong>Record</strong>Finding with area, profile and evidence level</li><li><strong>Decision</strong>Verification copy redesign</li><li><strong>New study</strong>—</li></ul>
+</li>
+<li class="seq__step" data-title="Reuse">
+<h4 class="seq__title"><span class="n">4</span> Reuse</h4>
+<p class="seq__text">The finding becomes background in the new plan, and the research question starts from what is already known.</p>
+<ul class="flow-steps"><li><strong>Source study</strong>Onboarding · interviews and test</li><li><strong>Record</strong>Finding with area, profile and evidence level</li><li><strong>Decision</strong>Verification copy redesign</li><li class="is-decision"><strong>New study</strong>Another team’s plan on verification</li></ul>
+</li>
+</ol>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> making a finding easy to find and use in another project, with its evidence and decision in view. Illustrative example built for this portfolio.</figcaption>
+</figure>
 </section>
 
 <section id="agile" markdown="1">

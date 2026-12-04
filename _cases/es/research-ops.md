@@ -176,6 +176,37 @@ El manual abordó formatos de planificación, criterios de documentación, organ
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> buscar hallazgos por área, funcionalidad y perfil, y saber cuánto confiar en cada uno. Datos sintéticos: la ficha es un ejemplo construido para el portfolio.</figcaption>
 </figure>
+
+<figure class="artifact" aria-labelledby="r6-t">
+{% include artifact-head.html id="r6" kind="illustrative" title="Recorrido de un hallazgo en el repositorio" %}
+<div class="artifact__body">
+<div class="seq" data-seq data-label="Recorrido de un hallazgo">
+<ol class="seq__steps">
+<li class="seq__step" data-title="Registrar">
+<h4 class="seq__title"><span class="n">1</span> Registrar</h4>
+<p class="seq__text">Al cerrar un estudio, cada hallazgo se carga como ficha con área, funcionalidad, perfil, método y nivel de evidencia.</p>
+<ul class="flow-steps"><li><strong>Estudio fuente</strong>Onboarding · entrevistas y test</li><li class="is-decision"><strong>Ficha</strong>Hallazgo con área, perfil y nivel de evidencia</li><li><strong>Decisión</strong>—</li><li><strong>Nuevo estudio</strong>—</li></ul>
+</li>
+<li class="seq__step" data-title="Vincular">
+<h4 class="seq__title"><span class="n">2</span> Vincular</h4>
+<p class="seq__text">La ficha queda unida al estudio fuente y a la decisión que informó.</p>
+<ul class="flow-steps"><li><strong>Estudio fuente</strong>Onboarding · entrevistas y test</li><li><strong>Ficha</strong>Hallazgo con área, perfil y nivel de evidencia</li><li class="is-decision"><strong>Decisión</strong>Rediseño del copy de validación</li><li><strong>Nuevo estudio</strong>—</li></ul>
+</li>
+<li class="seq__step" data-title="Buscar">
+<h4 class="seq__title"><span class="n">3</span> Buscar</h4>
+<p class="seq__text">Tiempo después, otro equipo filtra el repositorio por área y perfil antes de planificar.</p>
+<ul class="flow-steps"><li><strong>Estudio fuente</strong>Onboarding · entrevistas y test</li><li class="is-decision"><strong>Ficha</strong>Hallazgo con área, perfil y nivel de evidencia</li><li><strong>Decisión</strong>Rediseño del copy de validación</li><li><strong>Nuevo estudio</strong>—</li></ul>
+</li>
+<li class="seq__step" data-title="Reutilizar">
+<h4 class="seq__title"><span class="n">4</span> Reutilizar</h4>
+<p class="seq__text">El hallazgo entra como antecedente en el nuevo plan, y la pregunta de investigación parte de lo que ya se sabe.</p>
+<ul class="flow-steps"><li><strong>Estudio fuente</strong>Onboarding · entrevistas y test</li><li><strong>Ficha</strong>Hallazgo con área, perfil y nivel de evidencia</li><li><strong>Decisión</strong>Rediseño del copy de validación</li><li class="is-decision"><strong>Nuevo estudio</strong>Plan de otro equipo sobre validación</li></ul>
+</li>
+</ol>
+</div>
+</div>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> que un hallazgo pudiera encontrarse y usarse en otro proyecto con su evidencia y su decisión a la vista. Ejemplo ilustrativo construido para el portfolio.</figcaption>
+</figure>
 </section>
 
 <section id="agil" markdown="1">

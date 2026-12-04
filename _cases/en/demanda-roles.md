@@ -159,13 +159,45 @@ Postings went through a pipeline of retrieval, normalization, deduplication, sel
 <figure class="artifact" aria-labelledby="m2-t">
 {% include artifact-head.html id="m2" kind="reconstruction" title="Job ad selection pipeline" question="How do you go from search results to a dataset you can analyze?" %}
 <div class="artifact__body">
-<ol class="pipeline">
-<li><strong>Retrieve</strong>Searches narrowed by term and market</li>
-<li><strong>Normalize</strong>Titles, countries and formats</li>
-<li><strong>Deduplicate</strong>An ad posted on several sites counts once</li>
-<li><strong>Select</strong>Inclusion and exclusion criteria</li>
-<li><strong>Code</strong>Responsibilities and predominant function</li>
+<div class="seq" data-seq data-label="Job ad selection pipeline, step by step">
+<ol class="seq__steps">
+<li class="seq__step" data-title="Retrieve">
+<h4 class="seq__title"><span class="n">1</span> Retrieve</h4>
+<p class="seq__text">Searches narrowed by term and market. Titles arrive in different formats, with repeated ads.</p>
+<ul class="ads"><li class="ad"><strong>Sr. UX Researcher</strong><span class="ad__src">Job board A</span></li><li class="ad"><strong>UX Researcher Senior</strong><span class="ad__src">Aggregator</span></li><li class="ad"><strong>Product Designer (UX/UI)</strong><span class="ad__src">Job board B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Job board C</span></li><li class="ad"><strong>UX Designer - Remote</strong><span class="ad__src">Job board A</span></li><li class="ad"><strong>Front-end Developer</strong><span class="ad__src">Job board B</span></li></ul>
+</li>
+<li class="seq__step" data-title="Normalize">
+<h4 class="seq__title"><span class="n">2</span> Normalize</h4>
+<p class="seq__text">Titles, countries and formats are brought into a common form so they can be compared.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Job board A</span></li><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Aggregator</span></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Job board B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Job board C</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Job board A</span></li><li class="ad"><strong>Front-end Developer</strong><span class="ad__src">Job board B</span></li></ul>
+</li>
+<li class="seq__step" data-title="Deduplicate">
+<h4 class="seq__title"><span class="n">3</span> Deduplicate</h4>
+<p class="seq__text">An ad posted on several sites counts once.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Job board A</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Aggregator</span><em>Duplicate: the same ad on an aggregator</em></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Job board B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Job board C</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Job board A</span></li><li class="ad"><strong>Front-end Developer</strong><span class="ad__src">Job board B</span></li></ul>
+</li>
+<li class="seq__step" data-title="Select">
+<h4 class="seq__title"><span class="n">4</span> Select</h4>
+<p class="seq__text">Inclusion and exclusion criteria are applied.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Job board A</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Aggregator</span><em>Duplicate: the same ad on an aggregator</em></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Job board B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Job board C</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Job board A</span></li><li class="ad is-out"><strong>Front-end Developer</strong><span class="ad__src">Job board B</span><em>Excluded: no experience component</em></li></ul>
+</li>
+<li class="seq__step" data-title="Code">
+<h4 class="seq__title"><span class="n">5</span> Code</h4>
+<p class="seq__text">Each ad gets its predominant function based on the responsibilities described, not only the title.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Job board A</span><span class="tag">Research</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Aggregator</span><em>Duplicate: the same ad on an aggregator</em></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Job board B</span><span class="tag">Product design</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Job board C</span><span class="tag">CX Analytics</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Job board A</span><span class="tag">Product design</span></li><li class="ad is-out"><strong>Front-end Developer</strong><span class="ad__src">Job board B</span><em>Excluded: no experience component</em></li></ul>
+</li>
+<li class="seq__step" data-title="Audit">
+<h4 class="seq__title"><span class="n">6</span> Audit</h4>
+<p class="seq__text">Ambiguous cases are reviewed and recoded when needed.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Job board A</span><span class="tag">Research</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Aggregator</span><em>Duplicate: the same ad on an aggregator</em></li><li class="ad is-flag"><strong>Product Designer</strong><span class="ad__src">Job board B</span><span class="tag">Product design · usability</span><em>Reviewed: mentions usability, no direct research with participants</em></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Job board C</span><span class="tag">CX Analytics</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Job board A</span><span class="tag">Product design</span></li><li class="ad is-out"><strong>Front-end Developer</strong><span class="ad__src">Job board B</span><em>Excluded: no experience component</em></li></ul>
+</li>
+<li class="seq__step" data-title="Synthesize">
+<h4 class="seq__title"><span class="n">7</span> Synthesize</h4>
+<p class="seq__text">The dataset is ready to cross titles with functions and to separate data, interpretation and hypothesis.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Job board A</span><span class="tag">Research</span></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Job board B</span><span class="tag">Product design · usability</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Job board C</span><span class="tag">CX Analytics</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Job board A</span><span class="tag">Product design</span></li></ul><p class="ads__synth">Unique, comparable dataset → title × function matrix</p>
+</li>
 </ol>
+</div>
 <div class="table-scroll" role="region" aria-label="Inclusion and exclusion criteria" tabindex="0" style="margin-top:1rem">
 <table class="matrix matrix--stack">
 <caption>Inclusion and exclusion criteria (examples)</caption>
@@ -178,7 +210,7 @@ Postings went through a pipeline of retrieval, normalization, deduplication, sel
 </table>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>What it enabled:</strong> making every ad in the dataset unique and comparable. Reconstruction of the procedure; internal volumes per stage are omitted.</figcaption>
+<figcaption class="artifact__cap"><strong>What it enabled:</strong> making every ad in the dataset unique and comparable. Reconstruction of the procedure with synthetic ads; internal volumes per stage are omitted.</figcaption>
 </figure>
 
 </section>

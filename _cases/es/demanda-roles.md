@@ -159,13 +159,45 @@ Los avisos pasaron por un pipeline de recuperación, normalización, deduplicaci
 <figure class="artifact" aria-labelledby="m2-t">
 {% include artifact-head.html id="m2" kind="reconstruction" title="Pipeline de selección de avisos" question="¿Cómo se pasa de resultados de búsqueda a una base analizable?" %}
 <div class="artifact__body">
-<ol class="pipeline">
-<li><strong>Recuperar</strong>Búsquedas acotadas por término y mercado</li>
-<li><strong>Normalizar</strong>Títulos, países y formatos</li>
-<li><strong>Deduplicar</strong>Un aviso publicado en varios sitios cuenta una vez</li>
-<li><strong>Seleccionar</strong>Criterios de inclusión y exclusión</li>
-<li><strong>Codificar</strong>Responsabilidades y función predominante</li>
+<div class="seq" data-seq data-label="Pipeline de selección de avisos, paso a paso">
+<ol class="seq__steps">
+<li class="seq__step" data-title="Recuperar">
+<h4 class="seq__title"><span class="n">1</span> Recuperar</h4>
+<p class="seq__text">Búsquedas acotadas por término y mercado. Llegan títulos con formatos distintos y avisos repetidos.</p>
+<ul class="ads"><li class="ad"><strong>Sr. UX Researcher</strong><span class="ad__src">Portal A</span></li><li class="ad"><strong>UX Researcher Senior</strong><span class="ad__src">Agregador</span></li><li class="ad"><strong>Product Designer (UX/UI)</strong><span class="ad__src">Portal B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Portal C</span></li><li class="ad"><strong>Diseñador/a UX - Remoto</strong><span class="ad__src">Portal A</span></li><li class="ad"><strong>Desarrollador/a Front-end</strong><span class="ad__src">Portal B</span></li></ul>
+</li>
+<li class="seq__step" data-title="Normalizar">
+<h4 class="seq__title"><span class="n">2</span> Normalizar</h4>
+<p class="seq__text">Títulos, países y formatos se llevan a una forma común para poder compararlos.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Portal A</span></li><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Agregador</span></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Portal B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Portal C</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Portal A</span></li><li class="ad"><strong>Front-end Developer</strong><span class="ad__src">Portal B</span></li></ul>
+</li>
+<li class="seq__step" data-title="Deduplicar">
+<h4 class="seq__title"><span class="n">3</span> Deduplicar</h4>
+<p class="seq__text">Un aviso publicado en varios sitios cuenta una sola vez.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Portal A</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Agregador</span><em>Duplicado: el mismo aviso en un agregador</em></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Portal B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Portal C</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Portal A</span></li><li class="ad"><strong>Front-end Developer</strong><span class="ad__src">Portal B</span></li></ul>
+</li>
+<li class="seq__step" data-title="Seleccionar">
+<h4 class="seq__title"><span class="n">4</span> Seleccionar</h4>
+<p class="seq__text">Se aplican los criterios de inclusión y exclusión.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Portal A</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Agregador</span><em>Duplicado: el mismo aviso en un agregador</em></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Portal B</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Portal C</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Portal A</span></li><li class="ad is-out"><strong>Front-end Developer</strong><span class="ad__src">Portal B</span><em>Excluido: sin componente de experiencia</em></li></ul>
+</li>
+<li class="seq__step" data-title="Codificar">
+<h4 class="seq__title"><span class="n">5</span> Codificar</h4>
+<p class="seq__text">Cada aviso recibe su función predominante según las responsabilidades descritas, además del título.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Portal A</span><span class="tag">Research</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Agregador</span><em>Duplicado: el mismo aviso en un agregador</em></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Portal B</span><span class="tag">Diseño de producto</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Portal C</span><span class="tag">CX Analytics</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Portal A</span><span class="tag">Diseño de producto</span></li><li class="ad is-out"><strong>Front-end Developer</strong><span class="ad__src">Portal B</span><em>Excluido: sin componente de experiencia</em></li></ul>
+</li>
+<li class="seq__step" data-title="Auditar">
+<h4 class="seq__title"><span class="n">6</span> Auditar</h4>
+<p class="seq__text">Los casos ambiguos se revisan y, si hace falta, se recodifican.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Portal A</span><span class="tag">Research</span></li><li class="ad is-dup"><strong>UX Researcher · Senior</strong><span class="ad__src">Agregador</span><em>Duplicado: el mismo aviso en un agregador</em></li><li class="ad is-flag"><strong>Product Designer</strong><span class="ad__src">Portal B</span><span class="tag">Diseño de producto · usabilidad</span><em>Revisado: menciona usabilidad, sin investigación directa con participantes</em></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Portal C</span><span class="tag">CX Analytics</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Portal A</span><span class="tag">Diseño de producto</span></li><li class="ad is-out"><strong>Front-end Developer</strong><span class="ad__src">Portal B</span><em>Excluido: sin componente de experiencia</em></li></ul>
+</li>
+<li class="seq__step" data-title="Sintetizar">
+<h4 class="seq__title"><span class="n">7</span> Sintetizar</h4>
+<p class="seq__text">La base queda lista para cruzar títulos con funciones y separar dato, interpretación e hipótesis.</p>
+<ul class="ads"><li class="ad"><strong>UX Researcher · Senior</strong><span class="ad__src">Portal A</span><span class="tag">Research</span></li><li class="ad"><strong>Product Designer</strong><span class="ad__src">Portal B</span><span class="tag">Diseño de producto · usabilidad</span></li><li class="ad"><strong>CX Specialist</strong><span class="ad__src">Portal C</span><span class="tag">CX Analytics</span></li><li class="ad"><strong>UX Designer</strong><span class="ad__src">Portal A</span><span class="tag">Diseño de producto</span></li></ul><p class="ads__synth">Base única y comparable → matriz de títulos × funciones</p>
+</li>
 </ol>
+</div>
 <div class="table-scroll" role="region" aria-label="Criterios de inclusión y exclusión" tabindex="0" style="margin-top:1rem">
 <table class="matrix matrix--stack">
 <caption>Criterios de inclusión y exclusión (ejemplos)</caption>
@@ -178,7 +210,7 @@ Los avisos pasaron por un pipeline de recuperación, normalización, deduplicaci
 </table>
 </div>
 </div>
-<figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada aviso de la base fuera único y comparable. Reconstrucción del procedimiento; se omiten volúmenes internos por etapa.</figcaption>
+<figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada aviso de la base fuera único y comparable. Reconstrucción del procedimiento con avisos sintéticos; se omiten los volúmenes internos por etapa.</figcaption>
 </figure>
 
 </section>

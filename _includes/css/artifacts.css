@@ -255,3 +255,16 @@
   .fj.is-animating .fj__note, .fj__group, .fj__label, .fj__insight, .fj__cursor { transition: none !important; }
   .fj__cursor { display: none !important; }
 }
+
+/* ---------- Pipeline de avisos (secuencia) ---------- */
+.ads { list-style: none; padding: 0; margin-top: var(--sp-4); display: grid; gap: var(--sp-2); }
+@media (min-width: 48em) { .ads { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ad { margin: 0; padding: var(--sp-3); border: var(--bw) solid var(--c-line-strong); border-radius: var(--r-md); background: var(--c-bg); font-size: var(--fs-sm); display: grid; gap: var(--sp-1); align-content: start; }
+.ad strong { font-weight: 700; }
+.ad__src { color: var(--c-muted); font-size: var(--fs-xs); }
+.ad .tag { justify-self: start; }
+.ad em { font-style: normal; font-size: var(--fs-xs); color: var(--c-ink-2); }
+.ad.is-dup, .ad.is-out { background: var(--c-bg-2); border-style: dashed; color: var(--c-muted); }
+.ad.is-dup strong, .ad.is-out strong { text-decoration: line-through; }
+.ad.is-flag { border: 2px solid var(--c-accent); }
+.ads__synth { margin-top: var(--sp-3); font-weight: 700; font-size: var(--fs-sm); }
