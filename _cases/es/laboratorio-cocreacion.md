@@ -1,58 +1,77 @@
 ---
 lang: es
 ref: laboratorio-cocreacion
-order: 5
+order: 6
 featured: true
-featured_order: 5
+featured_order: 6
 permalink: /casos/laboratorio-cocreacion/
-short_title: "Diseño metodológico en un laboratorio de cocreación"
-title: "Diseño metodológico y facilitación estratégica en consultoría"
+short_title: "Metodología de discovery y cocreación"
+title: "Diseñar la metodología de proyectos de discovery y cocreación"
 description: Caso de diseño metodológico y facilitación en un laboratorio de cocreación. Cómo convierto una demanda difusa en una pregunta abordable, selecciono técnicas según el contexto y dejo decisiones y recursos reutilizables.
-dek: "En un laboratorio de cocreación diseño abordajes metodológicos para discovery, diseño de servicios y alineación estratégica. Mi trabajo empieza en la comprensión del pedido, muchas veces en preventa, sigue con la definición de objetivos, la selección de métodos y el diseño de instancias colaborativas, y se completa con frameworks y recursos que sistematizan el conocimiento del equipo."
-card: "Cómo convierto pedidos como “queremos un workshop” en una pregunta, una técnica adecuada a la audiencia y una decisión registrada. Incluye propuestas de preventa y recursos reutilizables para el equipo."
+dek: "En consultoría, los proyectos no siempre empiezan con un problema delimitado ni con una pregunta de investigación clara. Dentro de un laboratorio de cocreación, construyo abordajes que transforman esas demandas iniciales en procesos de discovery y definición estratégica, desde la preventa hasta la transferencia de resultados."
+card: "Diseño de abordajes de investigación y cocreación para iniciativas consultivas, desde la comprensión de la demanda y la elaboración de propuestas metodológicas hasta la facilitación, síntesis y transferencia de resultados."
 capabilities: [facilitation, discovery, research-ops, strategy]
-context: Laboratorio de cocreación de una consultora tecnológica · clientes de distintas industrias
-role: "Diseño metodológico, facilitación y recursos para el equipo"
+context: "Laboratorio de cocreación de una consultora tecnológica · práctica profesional transversal"
+tags: [Strategic Consulting, Discovery, Research Ops, Facilitation, Methodological Leadership]
+period: "2025 · actualidad"
+role: "Senior UX Researcher y facilitadora · diseño metodológico, preventa, discovery, facilitación y Research Ops"
 methods:
   - { icon: brief, label: "Brief metodológico" }
   - { icon: matrix, label: "Selección de técnicas" }
   - { icon: diamond, label: "Divergencia y convergencia" }
   - { icon: audit, label: "Registro de decisiones" }
 status_type: delivered
-status_label: Práctica transversal · ejemplos reconstruidos
+status_label: "Práctica aplicada en preventa, discovery y workshops"
 summary:
   problem: Las demandas de los clientes llegan como formatos ("un workshop") y no como problemas. Si las dinámicas se eligen porque son atractivas, la sesión puede salir bien y aun así no ayudar a decidir nada.
   decision: Qué formato de investigación o cocreación usar para cada demanda, con qué participantes y qué output debe quedar.
   contribution: Entrevisto stakeholders y perfiles ejecutivos, diseño propuestas metodológicas de preventa, diseño y facilito workshops, documento decisiones y desarrollo frameworks y recursos para el Lab.
   method: Brief metodológico antes de elegir técnicas; selección por tipo de decisión, audiencia y riesgo; agendas que alternan divergencia y convergencia; registro de decisiones al cierre.
-  outcome: Práctica aplicada en propuestas, discovery y workshops del Lab, con recursos reutilizables. No se afirma un impacto agregado medido.
+  outcome: "Propuestas de preventa, research plans, agendas, registros de decisiones y recursos reutilizables para el laboratorio."
 toc:
-  - { id: contexto, label: Contexto y problema }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: brief, label: Encuadrar la demanda }
-  - { id: seleccion, label: Seleccionar técnicas }
-  - { id: sesion, label: Diseñar la sesión }
-  - { id: transferencia, label: Documentar y transferir }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: estructura, label: "Cómo estructuro una intervención" }
+  - { id: brief, label: "Encuadrar la demanda" }
+  - { id: seleccion, label: "Elegir el abordaje" }
+  - { id: sesion, label: "Orientar la sesión a decisiones" }
+  - { id: transferencia, label: "Documentar y transferir" }
+  - { id: resultados, label: "Resultados" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [workshop-ejecutivo-ia, rediseno-workshop-tecnico, sistema-escucha-b2b]
 og_image: /assets/og/es/laboratorio-cocreacion.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y problema
+## Contexto
 
-En el laboratorio de cocreación trabajo con clientes de distintas industrias en discovery, diseño de servicios y alineación estratégica. Muchos proyectos empiezan en preventa, cuando el cliente todavía no tiene claro qué necesita y pide un formato conocido.
+En consultoría, los proyectos no siempre comienzan con un problema delimitado ni con una pregunta de investigación claramente formulada.
 
-Este caso muestra **cómo tomo decisiones metodológicas** en ese trabajo, con ejemplos de otros casos del portfolio.
+Las organizaciones pueden acercarse con una necesidad de transformación tecnológica, una hipótesis de solución, dificultades operativas o la intención de explorar nuevas oportunidades. Antes de seleccionar una metodología, es necesario comprender qué necesita resolver la organización, quiénes intervienen en esa decisión y qué información todavía falta.
+
+Dentro de un laboratorio de cocreación, trabajo en la construcción de abordajes que permitan transformar esas demandas iniciales en procesos de discovery y definición estratégica.
+
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Entrevisto a usuarios, stakeholders y perfiles ejecutivos para entender la necesidad del cliente.</li><li>Diseño propuestas metodológicas y estrategias de discovery en preventa.</li><li>Diseño y facilito workshops de cocreación, alineación, ideación y priorización.</li><li>Desarrollo frameworks, procesos y herramientas para el Lab.</li></ul></div>
-<div><h3>Alcance y responsabilidades</h3><ul><li>Es una forma de trabajo que aplico en varios proyectos.</li><li>Los artefactos son plantillas reconstruidas a partir de mi trabajo, con ejemplos genéricos.</li></ul></div>
-</div>
+Mi intervención abarca distintas etapas del trabajo consultivo. Participo en instancias de entendimiento y preventa, diseño propuestas de investigación, elaboro guías y agendas de trabajo, facilito sesiones colaborativas y analizo sus resultados.
+
+También desarrollo recursos metodológicos que permiten sistematizar los aprendizajes y adaptar experiencias previas a nuevos proyectos. El alcance de cada intervención varía según la complejidad del problema, la disponibilidad de información y las necesidades de la organización.
+
+Lo presento como una práctica de trabajo: los artefactos son plantillas reconstruidas con ejemplos genéricos, y los proyectos que surgieron del laboratorio tienen sus propios casos.
+
+</section>
+
+<section id="estructura" markdown="1">
+## Cómo estructuro una intervención
+
+1. **Entendimiento de la demanda.** Identificar el problema planteado, las necesidades del cliente, los actores involucrados y las decisiones que la iniciativa debe habilitar.
+2. **Investigación contextual.** Relevar información sobre la organización, su industria, su situación y los antecedentes relevantes del problema.
+3. **Diseño metodológico.** Definir objetivos, preguntas, participantes, técnicas de investigación y resultados esperados.
+4. **Facilitación.** Diseñar condiciones de participación y usar recursos visuales para construir una comprensión compartida de los problemas.
+5. **Síntesis y transferencia.** Traducir la información obtenida en hallazgos, acuerdos, oportunidades, criterios de priorización o propuestas de acción.
+6. **Sistematización.** Documentar los aprendizajes y desarrollar recursos reutilizables para futuras intervenciones.
 </section>
 
 <section id="brief" markdown="1">
@@ -94,9 +113,25 @@ Un ejemplo de preventa: una organización de salud quería "medir la experiencia
 </section>
 
 <section id="seleccion" markdown="1">
-## Seleccionar técnicas según el contexto
+## El diseño metodológico como parte del servicio
 
-Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz resume los criterios que apliqué en casos del portfolio.
+No uso una secuencia fija de actividades para todos los proyectos.
+
+Cuando el problema requiere comprender una situación poco explorada, priorizo la investigación y el mapeo del contexto. Cuando existe información suficiente, pero los equipos tienen perspectivas diferentes, diseño instancias orientadas a explicitar tensiones y construir criterios compartidos. Si la necesidad está vinculada con un proceso operativo, incorporo herramientas que permitan representar las interacciones, dependencias y responsabilidades que sostienen el servicio.
+
+<div class="table-scroll" role="region" aria-label="Necesidad y abordaje" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Necesidad del proyecto</th><th scope="col">Posible abordaje</th></tr></thead>
+<tbody>
+<tr><th scope="row">Comprender un problema poco definido.</th><td data-label="Posible abordaje">Entrevistas, research exploratorio y problem framing.</td></tr>
+<tr><th scope="row">Explorar una oportunidad tecnológica.</th><td data-label="Posible abordaje">Investigación contextual, análisis de casos y discovery.</td></tr>
+<tr><th scope="row">Rediseñar un proceso.</th><td data-label="Posible abordaje">Mapeo AS-IS, blueprint, diseño TO-BE y evaluación de escenarios.</td></tr>
+<tr><th scope="row">Alinear perspectivas entre áreas.</th><td data-label="Posible abordaje">Workshops de divergencia y convergencia.</td></tr>
+<tr><th scope="row">Priorizar alternativas.</th><td data-label="Posible abordaje">Matrices de decisión y criterios de evaluación.</td></tr>
+<tr><th scope="row">Dar continuidad a los aprendizajes.</th><td data-label="Posible abordaje">Documentación, frameworks y Research Ops.</td></tr>
+</tbody>
+</table>
+</div>
 
 <figure class="artifact" aria-labelledby="l2-t">
 {% include artifact-head.html id="l2" kind="reconstruction" title="Matriz de selección de técnicas" question="¿Qué técnica conviene según el tipo de decisión y de audiencia, y por qué?" %}
@@ -116,10 +151,15 @@ Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz r
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> justificar cada elección metodológica ante el cliente y el equipo, en lugar de reutilizar la misma agenda. Reconstrucción de criterios aplicados en casos documentados.</figcaption>
 </figure>
+
 </section>
 
 <section id="sesion" markdown="1">
-## Diseñar la sesión alrededor de una decisión
+## Una práctica orientada a decisiones
+
+Para diseñar una intervención, busco definir antes qué debería quedar resuelto al finalizarla. Esto implica distinguir entre los acuerdos que pueden construirse durante una sesión, las preguntas que requieren investigación adicional y las decisiones que corresponden a otros responsables.
+
+El resultado de un workshop no debería agotarse en un tablero colaborativo. Tiene que permitir reconocer qué se aprendió, qué se acordó y qué condiciones hacen falta para avanzar.
 
 <figure class="artifact" aria-labelledby="l3-t">
 {% include artifact-head.html id="l3" kind="illustrative" title="Agenda orientada a decisión: divergencia y convergencia" question="¿Cómo se organiza una sesión para que termine en una decisión y no en una lista de ideas?" %}
@@ -135,6 +175,7 @@ Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz r
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada bloque tuviera un propósito y que la sesión terminara con decisiones explícitas. Ejemplo ilustrativo de estructura.</figcaption>
 </figure>
+
 </section>
 
 <section id="transferencia" markdown="1">
@@ -160,17 +201,28 @@ Elijo cada técnica según la decisión, la audiencia y el riesgo. Esta matriz r
 </section>
 
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultados y contribuciones
+
+Esta práctica se materializa en propuestas metodológicas de preventa, research plans, guías de entrevistas, agendas de cocreación, análisis de hallazgos, registros de decisiones y frameworks de trabajo.
+
+También contribuye al desarrollo de las capacidades del laboratorio mediante la sistematización de experiencias, la revisión de metodologías y la construcción de recursos para futuras intervenciones.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Propuestas metodológicas de preventa, guías de entrevistas, agendas de sesión, tableros colaborativos, síntesis, registros de decisiones y recursos para el Lab.</p></li>
 <li>{% include status.html type="delivered" %}<p>Redacción de la oferta de servicios del Lab y de propuestas comerciales de investigación.</p></li>
-<li>{% include status.html type="pending" %}<p>No hay una medición agregada del impacto de los workshops; el resultado de cada uno depende del proyecto.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>No hay una medición agregada del impacto de los workshops; el resultado de cada uno depende del proyecto.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-Este caso refleja una práctica transversal, cuyo impacto se evalúa en cada proyecto. Cuando un pedido de workshop no tiene una decisión clara detrás, recomiendo investigar antes de convocar.
+La facilitación forma parte de mi práctica de investigación porque permite trabajar con el conocimiento distribuido dentro de una organización. Me interesa diseñar espacios en los que ese conocimiento pueda hacerse visible, contrastarse y traducirse en decisiones.
+
+Mi aporte consiste en construir las condiciones metodológicas para que los equipos puedan abordar problemas complejos con mayor claridad y una dirección de trabajo compartida.
+
 </section>

@@ -1,67 +1,81 @@
 ---
 lang: en
 ref: app-productores
-order: 2
+order: 3
 featured: true
-featured_order: 2
+featured_order: 3
 permalink: /en/cases/insurance-broker-app/
 short_title: "Digital channel strategy in insurance"
 title: "Research before building: digital channel strategy in insurance"
 description: "UX Research case in insurance. The research contrasted stated interest with brokers' real routines, and the organization decided not to build the app and to prioritize the existing website."
-dek: "An insurer was considering a mobile app for its brokers. I led exploratory research to understand whether a new channel met real needs or whether the opportunities were in the tools they already used. Setting stated interest against their routines and contexts of use steered the decision toward improving the website."
-card: "An insurer was considering an app for its brokers. The research set stated interest against their routines and tools, and the organization decided to prioritize the existing website."
+dek: "An insurance company was considering adding a mobile app to make its brokers’ work easier. The initiative had internal support, but it was still unclear whether a new app would solve needs relevant enough to justify building it, maintaining it and fitting it into work routines."
+card: "Exploratory research to assess whether to build a mobile app for insurance brokers. Contrasting their stated interest with their work practices led the company to reconsider the investment and prioritize improving the existing web platform."
 why: the research happened before building and led to not investing in a new channel.
 capabilities: [research, discovery, strategy]
-context: Insurer · digital channel for brokers (intermediaries)
-role: UX Researcher · I led the exploratory research
+context: "Insurance · insurance brokers and internal stakeholders"
+tags: [Product Discovery, Strategic Research, Concept Testing, Product Strategy]
+period: "2024–2025"
+role: "UX Researcher · research design, fieldwork and analysis"
 methods:
   - { icon: interview, label: "In-depth interviews" }
   - { icon: test, label: "Concept testing" }
   - { icon: audit, label: "Review of tools in use" }
 status_type: decision
-status_label: Don't build the app; prioritize the website
+status_label: "Channel strategy reframed · web prioritized"
 summary:
   problem: The organization had an app for insurance brokers in the pipeline, with no evidence that brokers would adopt it or of what it would solve that the website didn't.
   decision: Invest in a new channel or improve the channel brokers already used.
   contribution: I planned and ran the research, analyzed the evidence and presented a prioritization recommendation comparing alternatives.
   method: In-depth interviews, concept testing and a review of the tools brokers already used. I combined the three because concept testing on its own tends to overestimate intent to use.
-  outcome: The organization decided not to move forward with the app at that time and to prioritize improvements to the website. There is no public data on avoided cost or later adoption.
+  outcome: "The organization decided not to build the app at that time and to focus its efforts on the existing web platform."
 toc:
-  - { id: context, label: Context and problem }
-  - { id: decision, label: The decision at stake }
-  - { id: role, label: My role and scope }
-  - { id: method, label: Research design }
-  - { id: process, label: From interest to decision }
-  - { id: findings, label: Findings }
-  - { id: alternatives, label: Comparing alternatives }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: decision, label: "From interest to need" }
+  - { id: role, label: "My contribution" }
+  - { id: method, label: "Research design" }
+  - { id: process, label: "From interest to decision" }
+  - { id: findings, label: "Findings" }
+  - { id: alternatives, label: "The product decision" }
+  - { id: results, label: "Outcome and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [onboarding-fintech, discovery-banca, portfolio-comercial]
 og_image: /assets/og/en/app-productores.png
 ---
 <section id="context" markdown="1">
-## Context and problem
+## Context and challenge
 
-Insurance brokers are intermediaries: they sell and manage the insurer's policies for their own clients. A self-service website already existed for that work and, in many cases, brokers also had their own systems.
+An insurance company was considering adding a mobile app to its digital ecosystem to make work easier for its brokers, the intermediaries who sell and manage policies for their own clients.
 
-The organization was considering a **dedicated mobile app** for them. The idea had internal support, but there was no evidence on two things: whether brokers would use it often enough to justify it, and which tasks it would solve better than the existing channel.
+The initiative had internal support and rested on a reasonable initial hypothesis: a mobile tool could improve access to information and speed up certain sales and administrative tasks.
+
+It was still necessary to understand whether a new app would solve needs relevant enough to justify building it, maintaining it and fitting it into work routines. The challenge was to determine whether there was a real product opportunity, beyond assessing how well the concept was received.
+
 </section>
 
 <section id="decision" markdown="1">
-## The decision at stake
+## From stated interest to contextual need
 
-<p class="pull">Did a new channel for brokers justify the build?</p>
+One of the most important methodological decisions was to keep the research from being limited to asking brokers whether they would use an app. A positive attitude toward a concept does not, on its own, predict that it will become part of a work routine.
 
-A request to "validate the app" usually ends in a concept test with favorable results, because people find it hard to reject a free tool presented as an improvement. The decision was **where to invest**: build the app, wait, or improve what already existed. That decision called for an exploratory approach that went beyond concept validation.
+So I focused the study on understanding:
+
+- the tasks brokers carry out throughout their day;
+- the tools and channels they currently use;
+- the situations in which they need mobility;
+- the difficulties they encounter on the existing platform;
+- the conditions needed to adopt a new tool.
+
+The research combined in-depth interviews, analysis of current practices, concept testing and a review of the tool ecosystem.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I reframed the request as an investment decision.</li><li>I led the exploratory research: planning, fieldwork, analysis and synthesis.</li><li>I built the comparison of alternatives and the recommendation for Product and Design.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>The organization made the final decision with this evidence.</li><li>Designing and implementing website improvements is not part of this case.</li><li>The study did not include development costs or financial return.</li></ul></div>
-</div>
+I led exploratory research aimed at understanding brokers’ work practices, their relationship with existing digital tools and the situations in which a mobile app could add value.
+
+My responsibility was to design the methodological approach, lead the analysis and translate the findings into criteria for evaluating different product alternatives. The final decision was made by the organization based on this evidence.
+
 </section>
 
 <section id="method" markdown="1">
@@ -126,18 +140,21 @@ The sequence shows how the question changed as evidence emerged.
 </section>
 
 <section id="findings" markdown="1">
-## Findings
+## Key findings
 
-1. **Interest is not adoption.** Brokers liked the idea, but when we reconstructed their routines there was no moment of use the website didn't already cover.
-2. **The ecosystem was already full.** Many worked with their own systems and the insurer's website. An app added one more place to check; it didn't replace any.
-3. **The website had concrete, fixable friction.** Difficulties were concentrated in specific tasks on the existing channel, not in the absence of a mobile channel.
-4. **The most interested segment was small.** Potential adoption didn't seem enough to sustain a standalone app and its maintenance cost.
+1. **Interest did not guarantee adoption.** Although participants were open to an app, their practices did not show a widespread enough need to add another channel.
+2. **Existing tools were already part of established routines.** Brokers used different platforms and channels to get their tasks done. A new app would have to compete for a place in that ecosystem.
+3. **The web kept relevant advantages.** The existing platform was seen as more complete and reliable, even though it had room for improvement.
+4. **The need for mobility was not uniform.** Adoption potential varied by profile and type of work, which weakened the case for a general mobile solution.
 
 <p class="note"><strong>Type of evidence.</strong> These are qualitative findings from interviews and concept testing. They describe patterns among the profiles interviewed, not proportions of all brokers.</p>
+
 </section>
 
 <section id="alternatives" markdown="1">
-## Comparing alternatives
+## The product decision
+
+The results made it possible to question whether building a native app made sense at that stage and to steer the strategy toward improving the web experience. The research helped identify an alternative with more concrete needs and less adoption uncertainty.
 
 <figure class="artifact" aria-labelledby="a3-t">
 {% include artifact-head.html id="a3" kind="reconstruction" title="Alternatives compared with explicit criteria" question="Which alternative reduced risk the most with the evidence available?" %}
@@ -157,23 +174,31 @@ The sequence shows how the question changed as evidence emerged.
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> discussing the recommendation by criteria rather than preferences. The assessment is qualitative; it is not a financial calculation or scores from the original study.</figcaption>
 </figure>
+
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Outcome
+
+The organization decided not to move forward with the app at that time and to focus its efforts on the existing platform. The value of the research lay in informing an investment decision before committing resources to building a new channel.
 
 <ul class="outcomes">
 <li>{% include status.html type="decision" %}<p>The organization decided not to move forward with the app at that time and to focus on improving the existing website.</p></li>
 <li>{% include status.html type="delivered" %}<p>Research plan, synthesis of findings, comparison of alternatives and a prioritization recommendation with the website friction points to address.</p></li>
-<li>{% include status.html type="expected" %}<p>Avoid the cost of building and maintaining a channel with uncertain adoption. There is no estimate of the avoided cost.</p></li>
-<li>{% include status.html type="pending" %}<p>No later measurement of use, satisfaction or adoption of the website improvements is available.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Expected impact: avoid the cost of building and maintaining a channel with uncertain adoption. There is no estimate of the avoided cost.</li>
+<li>No later measurement of use, satisfaction or adoption of the website improvements is available.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-The research was qualitative: it explains why the app didn't fit, but not how many brokers would have used it. With more time, I would have added website usage analysis to quantify the friction points.
+Generative research becomes especially relevant when a solution has organizational support but there is not yet enough evidence about the need it is meant to address.
 
-Here, research contributed by **avoiding building something nobody would use**. Because the idea had internal support, presenting evidence against it meant framing the question well from the start and showing the whole reasoning, along with the conclusion.
+In this case, distinguishing between stated preference, intention to use and behavior in context brought a different perspective to the product decision.
+
 </section>

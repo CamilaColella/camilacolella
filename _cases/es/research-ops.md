@@ -1,66 +1,73 @@
 ---
 lang: es
 ref: research-ops
-order: 4
+order: 5
 featured: true
-featured_order: 4
+featured_order: 5
 permalink: /casos/research-ops/
-short_title: "Capacidades de investigación en equipos de producto"
-title: "Construcción de capacidades de investigación en equipos de producto"
+short_title: "Research Ops"
+title: "Research Ops: construir una práctica de investigación sostenible"
 description: Caso de Research Ops. Manual de UX Research, plantillas, repositorio con taxonomía y criterios de calidad en una fintech; integración de research al roadmap Scrum en seguros; frameworks y workflows con IA en un laboratorio de cocreación.
-dek: "En fintech, seguros y consultoría encontré los mismos problemas: estudios difíciles de reutilizar, criterios heterogéneos y pedidos que llegaban con la decisión ya tomada. Desarrollé un manual de UX Research, plantillas y un repositorio, integré la investigación a la planificación de equipos Scrum y diseñé frameworks y workflows asistidos por IA."
-card: "Diseñé manuales, plantillas, repositorio y criterios para que la investigación se pueda encontrar y reutilizar, y la integré a la planificación de equipos Scrum. Tres intervenciones, en fintech, seguros y consultoría."
+dek: "Trabajando con distintos equipos de producto identifiqué desafíos recurrentes que no dependían de la ejecución de los estudios: información dispersa, criterios de documentación distintos entre proyectos y pedidos de investigación que llegaban cuando algunas decisiones ya estaban tomadas. Empecé a abordarlos desde Research Ops, con recursos que ordenaran la práctica sin volverla rígida."
+card: "Desarrollo de prácticas de Research Ops para mejorar la consistencia de la investigación, la reutilización del conocimiento y su integración con los procesos de decisión de los equipos."
 capabilities: [research-ops]
-context: Fintech, seguros y consultoría · tres intervenciones
-role: UX Researcher · diseño de procesos y acompañamiento metodológico
+context: "Fintech, seguros y consultoría tecnológica · práctica transversal"
+tags: [Research Operations, Knowledge Management, Enablement, Research Strategy, Process Design]
+period: "Desde 2023"
+role: "Diseño de estándares, procesos, documentación y recursos metodológicos"
 methods:
   - { icon: audit, label: "Auditoría de estudios y entregables" }
   - { icon: ladder, label: "Diagnóstico de madurez" }
   - { icon: flow, label: "Sistema de trabajo por etapas" }
 status_type: delivered
-status_label: Manual y prácticas desarrolladas · adopción no cuantificada
+status_label: "Manual, repositorio y prácticas de investigación desarrolladas"
 summary:
   problem: La investigación dependía de pedidos ad hoc, formatos heterogéneos y memoria individual. Los aprendizajes eran difíciles de encontrar y reutilizar.
   decision: Qué estandarizar, qué dejar flexible y cómo integrar la investigación al ritmo de los equipos de producto sin volverla burocrática.
   contribution: Relevé cómo se investigaba, desarrollé y documenté el manual de UX Research, plantillas, repositorio y criterios, integré research a la planificación Scrum y diseño frameworks y workflows con IA en el Lab.
   method: Auditoría interna de estudios y entregables, diagnóstico de madurez por dimensión y diseño de un sistema de trabajo por etapas. Empecé por el diagnóstico para no estandarizar a ciegas.
-  outcome: "Manual, plantillas, repositorio y prácticas de planificación desarrolladas. La reducción de retrabajo y la autonomía son observaciones cualitativas: no hay indicadores comparables de adopción."
+  outcome: "Manual, plantillas, repositorio e integración de research a la planificación de equipos ágiles. La adopción no se midió con indicadores."
 toc:
-  - { id: contexto, label: Contexto y problema }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: diagnostico, label: Diagnóstico de madurez }
-  - { id: sistema, label: Sistema de trabajo }
-  - { id: repositorio, label: Repositorio y taxonomía }
-  - { id: agil, label: Integración con Scrum }
-  - { id: ia, label: Workflows asistidos por IA }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: diagnostico, label: "Estandarizar en fintech" }
+  - { id: sistema, label: "Sistema de trabajo" }
+  - { id: repositorio, label: "Repositorio y taxonomía" }
+  - { id: agil, label: "Integrar con equipos ágiles" }
+  - { id: ia, label: "Capacidades en consultoría" }
+  - { id: principios, label: "Principios" }
+  - { id: resultados, label: "Resultados y alcance" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [sistema-escucha-b2b, laboratorio-cocreacion, onboarding-fintech]
 og_image: /assets/og/es/research-ops.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y problema
+## Contexto
 
-Research Ops es la parte menos visible del trabajo de investigación: cómo se piden los estudios, cómo se planifican, dónde quedan los hallazgos y cómo se conectan con decisiones. Cuando eso no está resuelto, cada estudio empieza de cero.
+A medida que fui trabajando con diferentes equipos de producto, identifiqué desafíos recurrentes que no dependían exclusivamente de la ejecución de los estudios.
 
-Este caso reúne **tres iniciativas** que abordaron un desafío común:
+La información obtenida en una investigación podía quedar dispersa, los criterios de documentación variar entre proyectos y las necesidades de research surgir en momentos en los que determinadas decisiones ya habían sido tomadas. Estas situaciones dificultaban la reutilización de aprendizajes y la integración de la investigación a los procesos habituales de trabajo.
 
-- **Fintech:** manual de UX Research, plantillas, repositorio y tableros de seguimiento para el equipo de Experiencia.
-- **Seguros:** integración de la investigación a la planificación de equipos Scrum.
-- **Consultoría:** frameworks, procesos y workflows con IA para el laboratorio de cocreación.
+Comencé a abordar estas necesidades desde Research Ops, desarrollando recursos que permitieran ordenar la práctica sin convertirla en un proceso excesivamente rígido.
+
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Hice la auditoría interna de estudios, entregables y flujos de trabajo.</li><li>Desarrollé y documenté el manual de UX Research con procesos, métodos por tipo de pregunta y criterios de calidad.</li><li>Diseñé plantillas, la taxonomía del repositorio y tableros que vinculan estudios con métricas.</li><li>Integré la planificación de research al roadmap de equipos Scrum.</li><li>Diseño frameworks y workflows asistidos por IA para el Lab.</li></ul></div>
-<div><h3>Qué se implementó</h3><ul><li><strong>Implementado:</strong> manual, plantillas y repositorio en la fintech; research en la planificación Scrum en seguros.</li><li><strong>Diseñado o en uso parcial:</strong> frameworks y workflows con IA en el Lab.</li><li><strong>No documentado:</strong> un circuito formal de intake y priorización. Aparece como necesidad del diagnóstico, no como componente implementado.</li></ul></div>
-</div>
+Diseñé frameworks, plantillas y recursos metodológicos orientados a facilitar la planificación, ejecución, documentación y transferencia de investigaciones. El trabajo se desarrolló en distintas organizaciones y evolucionó según las necesidades de cada contexto.
+
+<h3>Qué se implementó en cada contexto</h3>
+<ul><li><strong>Fintech:</strong> manual, plantillas, repositorio y tableros de seguimiento, implementados.</li><li><strong>Seguros:</strong> research integrado a la planificación de los equipos Scrum, implementado.</li><li><strong>Consultoría:</strong> frameworks y workflows con IA para el laboratorio, diseñados o en uso parcial.</li><li><strong>No documentado:</strong> un circuito formal de intake y priorización. Aparece como necesidad del diagnóstico, no como componente implementado.</li></ul>
+
 </section>
 
 <section id="diagnostico" markdown="1">
-## Diagnóstico de madurez
+## Estandarizar la investigación en fintech
+
+En una primera etapa, elaboré un manual de UX Research orientado a establecer criterios compartidos para el desarrollo de estudios. El objetivo fue construir una referencia que permitiera organizar las distintas etapas de investigación, facilitar la selección de métodos y mejorar la consistencia de los entregables.
+
+Trabajé sobre formatos de planificación, criterios de documentación, organización de resultados y mecanismos de seguimiento, a partir de un diagnóstico de cómo se hacían los estudios.
 
 <figure class="artifact" aria-labelledby="r1-t">
 {% include artifact-head.html id="r1" kind="reconstruction" title="Diagnóstico por dimensión: situación observada y objetivo" question="¿Dónde se perdía valor en el ciclo de investigación?" %}
@@ -81,6 +88,7 @@ Este caso reúne **tres iniciativas** que abordaron un desafío común:
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> priorizar componentes en función de las necesidades operativas identificadas. Reconstrucción sintetizada de la auditoría interna en la fintech.</figcaption>
 </figure>
+
 </section>
 
 <section id="sistema" markdown="1">
@@ -142,9 +150,11 @@ Este caso reúne **tres iniciativas** que abordaron un desafío común:
 </section>
 
 <section id="agil" markdown="1">
-## Integración con Scrum
+## Integrar Research a equipos de producto
 
-En seguros, los pedidos de investigación llegaban cuando la solución ya estaba decidida. Al sumar research a la planificación de los equipos, las preguntas empezaron a aparecer antes.
+Después, en un contexto de seguros, trabajé en la incorporación de la investigación a las dinámicas de equipos ágiles. La oportunidad consistía en vincular las preguntas de investigación con las necesidades de las células de producto, para que el research no funcionara como una actividad desconectada del roadmap.
+
+Esta experiencia me permitió profundizar en el diseño de instancias de trabajo compartidas, la comunicación de hallazgos y la conexión entre investigación, hipótesis y decisiones.
 
 <figure class="artifact" aria-labelledby="r4-t">
 {% include artifact-head.html id="r4" kind="illustrative" title="Research dentro del ciclo de planificación" question="¿En qué momento del ciclo tiene que entrar una pregunta de investigación para llegar a tiempo?" %}
@@ -162,12 +172,15 @@ En seguros, los pedidos de investigación llegaban cuando la solución ya estaba
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> reducir pedidos de último momento y dar continuidad al trabajo de investigación. Ejemplo ilustrativo de la articulación; no es un calendario real.</figcaption>
 </figure>
+
 </section>
 
 <section id="ia" markdown="1">
-## Workflows asistidos por IA
+## Desarrollar capacidades metodológicas en consultoría
 
-En el laboratorio de cocreación integro skills, agentes y automatizaciones a la investigación, el análisis y la gestión del conocimiento. La IA se ocupa de las tareas repetibles; **las decisiones metodológicas las toma una persona**.
+En mi práctica actual, el alcance de Research Ops se extendió hacia la construcción de recursos para proyectos de discovery, service design y facilitación. Trabajo en propuestas metodológicas, plantillas, criterios para diseñar workshops y mecanismos de sistematización que puedan adaptarse a proyectos con necesidades diferentes.
+
+También incorporo herramientas de inteligencia artificial como soporte para tareas de investigación y organización de información, manteniendo el criterio profesional y la revisión de los resultados.
 
 <figure class="artifact" aria-labelledby="r5-t">
 {% include artifact-head.html id="r5" kind="illustrative" title="Dónde asiste la IA y dónde revisa una persona" question="¿Cómo usar IA en síntesis sin perder rigor ni trazabilidad?" %}
@@ -186,23 +199,41 @@ En el laboratorio de cocreación integro skills, agentes y automatizaciones a la
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> definir reglas de uso de IA que preservan la trazabilidad de la evidencia. Ejemplo ilustrativo del criterio; no describe herramientas ni datos de clientes.</figcaption>
 </figure>
+
+</section>
+
+<section id="principios" markdown="1">
+## Principios que orientan mi práctica
+
+- **Trazabilidad.** Conservar la relación entre la pregunta de investigación, la evidencia, los hallazgos y las decisiones.
+- **Consistencia.** Establecer criterios comunes sin imponer un método único para problemas diferentes.
+- **Reutilización.** Facilitar el acceso a conocimiento previo antes de iniciar un nuevo estudio.
+- **Autonomía.** Proporcionar recursos que permitan a otros integrantes de los equipos incorporar prácticas de investigación con criterios de calidad.
+- **Integración.** Vincular la planificación de research con las necesidades de producto y negocio.
 </section>
 
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultados y alcance
+
+A lo largo de estas experiencias desarrollé manuales, frameworks, recursos de planificación, formatos de documentación y propuestas de integración de research a los procesos de trabajo. Estas iniciativas muestran la evolución de mi práctica desde la conducción de estudios individuales hacia la construcción de condiciones que favorecen la continuidad de la investigación.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Manual de UX Research, plantillas de plan, entrevista, reporte y síntesis, repositorio con taxonomía y tableros que vinculan estudios con métricas.</p></li>
 <li>{% include status.html type="delivered" %}<p>Planificación de research integrada al roadmap de los equipos Scrum en seguros.</p></li>
-<li>{% include status.html type="expected" %}<p>Menos retrabajo en guías y reportes, y más autonomía para ejecutar estudios con el mismo estándar. Son beneficios esperados; solo hubo observaciones cualitativas, sin medición.</p></li>
-<li>{% include status.html type="pending" %}<p>No hay indicadores comparables de adopción, ahorro de tiempo o reutilización de hallazgos.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>Impacto esperado: menos retrabajo en guías y reportes, y más autonomía para ejecutar estudios con el mismo estándar. Son beneficios esperados; solo hubo observaciones cualitativas, sin medición.</li>
+<li>No hay indicadores comparables de adopción, ahorro de tiempo o reutilización de hallazgos.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
+
+Me interesa que Research Ops funcione como una infraestructura para la toma de decisiones. Un estándar es valioso cuando facilita el trabajo, mejora la calidad de la evidencia y permite que los aprendizajes circulen entre equipos.
 
 La principal limitación es la medición: diseñé el sistema, pero no medí su adopción con indicadores. Hoy incluiría desde el inicio dos métricas simples: porcentaje de estudios con plan completo y cantidad de hallazgos reutilizados por trimestre.
 
-Cada componente partió de un problema concreto del diagnóstico, con el objetivo de reducir esfuerzo operativo y favorecer la autonomía de los equipos.
 </section>

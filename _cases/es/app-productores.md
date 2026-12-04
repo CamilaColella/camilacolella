@@ -1,67 +1,81 @@
 ---
 lang: es
 ref: app-productores
-order: 2
+order: 3
 featured: true
-featured_order: 2
+featured_order: 3
 permalink: /casos/app-productores-seguros/
 short_title: "Estrategia de canales digitales en seguros"
 title: "Investigar antes de construir: estrategia de canales digitales en seguros"
 description: Caso de UX Research en seguros. La investigación contrastó interés declarado y rutinas reales de productores, y la organización decidió no desarrollar la app y priorizar la web existente.
-dek: "Una aseguradora evaluaba desarrollar una app móvil para sus productores. Lideré una investigación exploratoria para entender si un canal nuevo respondía a necesidades reales o si las oportunidades estaban en las herramientas que ya usaban. Contrastar el interés declarado con sus rutinas y contextos de uso orientó la decisión hacia mejorar la web."
-card: "Una aseguradora evaluaba una app para sus productores. La investigación contrastó el interés declarado con sus rutinas y herramientas, y la organización decidió priorizar la web existente."
+dek: "Una compañía de seguros evaluaba incorporar una aplicación móvil para facilitar el trabajo de sus productores. La iniciativa tenía interés interno, pero todavía no se sabía si una nueva app resolvería necesidades suficientemente relevantes como para justificar su desarrollo, mantenimiento e incorporación a las rutinas de trabajo."
+card: "Investigación exploratoria para evaluar la conveniencia de desarrollar una aplicación móvil para productores de seguros. El contraste entre el interés declarado y sus prácticas de trabajo permitió reconsiderar la inversión y priorizar la evolución de la plataforma web existente."
 why: la investigación se hizo antes de construir y llevó a no invertir en un canal nuevo.
 capabilities: [research, discovery, strategy]
-context: Aseguradora · canal digital para productores (intermediarios)
-role: UX Researcher · lideré la investigación exploratoria
+context: "Seguros · productores de seguros y stakeholders internos"
+tags: [Product Discovery, Strategic Research, Concept Testing, Product Strategy]
+period: "2024–2025"
+role: "UX Researcher · diseño, ejecución y análisis de la investigación"
 methods:
   - { icon: interview, label: "Entrevistas en profundidad" }
   - { icon: test, label: "Testeo de concepto" }
   - { icon: audit, label: "Revisión de las herramientas en uso" }
 status_type: decision
-status_label: No desarrollar la app y priorizar la web
+status_label: "Estrategia de canales reformulada · se priorizó la web"
 summary:
   problem: La organización tenía en carpeta una app para productores de seguros, sin evidencia de que fueran a adoptarla ni de qué problema resolvería que la web no resolviera.
   decision: Invertir en un canal nuevo o mejorar el canal que los productores ya usaban.
   contribution: Planifiqué y conduje la investigación, analicé la evidencia y presenté una recomendación de priorización con alternativas comparadas.
   method: Entrevistas en profundidad, testeo de concepto y revisión de las herramientas que ya usaban. Combiné los tres porque un testeo de concepto aislado tiende a sobrestimar la intención de uso.
-  outcome: La organización decidió no avanzar con la app en ese momento y priorizar mejoras sobre la web. No hay datos públicos de costo evitado ni de adopción posterior.
+  outcome: "La organización decidió no desarrollar la app en ese momento y concentrar el esfuerzo en la plataforma web existente."
 toc:
-  - { id: contexto, label: Contexto y problema }
-  - { id: decision, label: La decisión en juego }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: metodo, label: Diseño metodológico }
-  - { id: proceso, label: Del interés a la decisión }
-  - { id: hallazgos, label: Hallazgos }
-  - { id: alternativas, label: Comparación de alternativas }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: decision, label: "Del interés a la necesidad" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: metodo, label: "Diseño metodológico" }
+  - { id: proceso, label: "Del interés a la decisión" }
+  - { id: hallazgos, label: "Hallazgos" }
+  - { id: alternativas, label: "La decisión de producto" }
+  - { id: resultados, label: "Resultado y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [onboarding-fintech, discovery-banca, portfolio-comercial]
 og_image: /assets/og/es/app-productores.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y problema
+## Contexto y desafío
 
-Los productores de seguros son intermediarios: venden y gestionan pólizas de la aseguradora para sus propios clientes. Para ese trabajo ya existía una web de autogestión y, en muchos casos, sistemas propios de cada productor.
+Una compañía de seguros evaluaba incorporar una aplicación móvil a su ecosistema digital para facilitar el trabajo de sus productores, los intermediarios que venden y gestionan pólizas para sus propios clientes.
 
-La organización estaba evaluando desarrollar una **app móvil específica** para ellos. La idea tenía apoyo interno, pero no había evidencia sobre dos cosas: si los productores la usarían con la frecuencia necesaria para justificarla y qué tareas resolvería mejor que el canal existente.
+La iniciativa contaba con interés interno y respondía a una hipótesis inicialmente razonable: una herramienta móvil podría mejorar el acceso a la información y agilizar determinadas tareas comerciales y administrativas.
+
+Todavía era necesario comprender si una nueva aplicación resolvería necesidades suficientemente relevantes como para justificar su desarrollo, mantenimiento e incorporación a las rutinas de trabajo. El desafío era determinar si existía una oportunidad real de producto, además de evaluar la aceptación de un concepto.
+
 </section>
 
 <section id="decision" markdown="1">
-## La decisión en juego
+## Del interés declarado a la necesidad contextual
 
-<p class="pull">¿Se justificaba desarrollar un canal nuevo para los productores?</p>
+Una de las decisiones metodológicas más importantes fue evitar que la investigación se limitara a preguntarles a los productores si utilizarían una aplicación. La predisposición positiva frente a un concepto no permite anticipar, por sí sola, su incorporación a una rutina de trabajo.
 
-Un pedido de "validar la app" suele terminar en un testeo de concepto con resultados favorables, porque a la gente le cuesta rechazar una herramienta gratis que se le presenta como mejora. Lo que había que decidir era **dónde invertir**: construir la app, esperar o mejorar lo que ya existía. Esta decisión requería un enfoque exploratorio, más allá de la validación de concepto.
+Por eso orienté el estudio hacia la comprensión de:
+
+- las tareas que realizan los productores a lo largo de su jornada;
+- las herramientas y canales que utilizan actualmente;
+- las situaciones en las que necesitan movilidad;
+- las dificultades que encuentran en la plataforma existente;
+- las condiciones necesarias para incorporar una nueva herramienta.
+
+La investigación combinó entrevistas en profundidad, análisis de prácticas actuales, concept testing y revisión del ecosistema de herramientas.
+
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Reencuadré el pedido como una decisión de inversión.</li><li>Lideré la investigación exploratoria: planificación, trabajo de campo, análisis y síntesis.</li><li>Armé la comparación de alternativas y la recomendación para Producto y Diseño.</li></ul></div>
-<div><h3>Alcance y responsabilidades</h3><ul><li>La decisión final la tomó la organización con esta evidencia.</li><li>El diseño y la implementación de mejoras en la web no forman parte de este caso.</li><li>El estudio no incluyó costos de desarrollo ni retorno financiero.</li></ul></div>
-</div>
+Lideré una investigación exploratoria orientada a comprender las prácticas de trabajo de los productores, su relación con las herramientas digitales existentes y las situaciones en las que una aplicación móvil podría aportar valor.
+
+Mi responsabilidad fue diseñar el abordaje metodológico, conducir el análisis y traducir los hallazgos en criterios que permitieran evaluar distintas alternativas de producto. La decisión final la tomó la organización con esta evidencia.
+
 </section>
 
 <section id="metodo" markdown="1">
@@ -126,18 +140,21 @@ La secuencia muestra cómo cambió la pregunta a medida que aparecía evidencia.
 </section>
 
 <section id="hallazgos" markdown="1">
-## Hallazgos
+## Hallazgos principales
 
-1. **Interés no equivale a adopción.** Los productores valoraban la idea, pero al reconstruir sus rutinas no aparecía un momento de uso que la web no cubriera.
-2. **El ecosistema ya estaba ocupado.** Muchos trabajaban con sistemas propios y con la web de la aseguradora. Una app sumaba un lugar más para revisar, no reemplazaba ninguno.
-3. **La web tenía fricciones concretas y abordables.** Las dificultades se concentraban en tareas puntuales del canal existente, no en la ausencia de un canal móvil.
-4. **El segmento con mayor interés era acotado.** La adopción potencial no parecía suficiente para sostener una app independiente con su costo de mantenimiento.
+1. **El interés no garantizaba la adopción.** Aunque los participantes manifestaban predisposición hacia una aplicación, sus prácticas no evidenciaban una necesidad suficientemente generalizada de incorporar un canal adicional.
+2. **Las herramientas existentes ya formaban parte de rutinas consolidadas.** Los productores utilizaban distintas plataformas y canales para resolver sus tareas. Una nueva aplicación debía competir por un lugar dentro de ese ecosistema.
+3. **La web conservaba ventajas relevantes.** La plataforma existente era percibida como una herramienta más completa y confiable, aun cuando presentaba oportunidades de mejora.
+4. **La necesidad de movilidad no era homogénea.** El potencial de adopción variaba según el perfil y las características del trabajo, lo que limitaba la justificación de una solución móvil generalizada.
 
 <p class="note"><strong>Tipo de evidencia.</strong> Son hallazgos cualitativos de entrevistas y testeo de concepto. Describen patrones en los perfiles entrevistados, no proporciones del total de productores.</p>
+
 </section>
 
 <section id="alternativas" markdown="1">
-## Comparación de alternativas
+## La decisión de producto
+
+Los resultados permitieron cuestionar la conveniencia de desarrollar una aplicación nativa en esa etapa y orientar la estrategia hacia la optimización de la experiencia web. La investigación ayudó a identificar una alternativa con necesidades más concretas y menor incertidumbre de adopción.
 
 <figure class="artifact" aria-labelledby="a3-t">
 {% include artifact-head.html id="a3" kind="reconstruction" title="Alternativas comparadas con criterios explícitos" question="¿Qué alternativa reducía más el riesgo con la evidencia disponible?" %}
@@ -157,23 +174,31 @@ La secuencia muestra cómo cambió la pregunta a medida que aparecía evidencia.
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que la recomendación se discutiera por criterios y no por preferencias. La valoración es cualitativa; no representa un cálculo financiero ni puntajes del estudio original.</figcaption>
 </figure>
+
 </section>
 
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultado
+
+La organización decidió no avanzar con el desarrollo de la aplicación en ese momento y concentrar sus esfuerzos en la plataforma existente. El valor de la investigación estuvo en informar una decisión de inversión antes de comprometer recursos en el desarrollo de un nuevo canal.
 
 <ul class="outcomes">
 <li>{% include status.html type="decision" %}<p>La organización decidió no avanzar con la app en ese momento y concentrar el esfuerzo en mejorar la web existente.</p></li>
 <li>{% include status.html type="delivered" %}<p>Plan de investigación, síntesis de hallazgos, comparación de alternativas y recomendación de priorización con las fricciones de la web a abordar.</p></li>
-<li>{% include status.html type="expected" %}<p>Evitar el costo de construir y mantener un canal con adopción incierta. No hay una estimación del costo evitado.</p></li>
-<li>{% include status.html type="pending" %}<p>No se dispone de una medición posterior de uso, satisfacción o adopción de las mejoras en la web.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>Impacto esperado: evitar el costo de construir y mantener un canal con adopción incierta. No hay una estimación del costo evitado.</li>
+<li>No se dispone de una medición posterior de uso, satisfacción o adopción de las mejoras en la web.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-La investigación fue cualitativa: permite entender por qué la app no encajaba, pero no dimensionar cuántos productores la habrían usado. Con más tiempo, hubiera sumado un análisis de uso de la web para cuantificar las fricciones detectadas.
+La investigación generativa adquiere especial relevancia cuando una solución cuenta con interés organizacional, pero todavía no existe evidencia suficiente sobre la necesidad que pretende resolver.
 
-Como la idea tenía apoyo interno, para presentar evidencia en contra tuve que encuadrar bien la pregunta desde el inicio y mostrar el razonamiento completo junto con la conclusión.
+En este caso, distinguir entre preferencia declarada, intención de uso y comportamiento contextual permitió aportar otra perspectiva a la decisión de producto.
+
 </section>

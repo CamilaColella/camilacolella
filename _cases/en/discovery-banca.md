@@ -1,59 +1,68 @@
 ---
 lang: en
 ref: discovery-banca
-order: 10
+order: 11
 featured: false
 permalink: /en/cases/regulated-banking-discovery/
 short_title: "Discovery in regulated banking"
-title: "Product discovery in regulated financial environments"
+title: "Product discovery in a regulated banking ecosystem"
 description: "Product discovery case in banking. I supported product squads in separating experience friction, regulatory constraints and technical dependencies, and in turning evidence into scope and prioritization criteria."
-dek: "In banking, the experience depends on regulatory requirements, risk policies, legacy systems and approval processes. I supported product squads in discovery to tell apart experience friction, regulatory constraints and technical dependencies, and turn that complexity into scope, prioritization and design criteria."
-card: "I helped a bank's product squads separate experience friction, regulatory constraints and technical dependencies, and turn that evidence into scope and prioritization criteria."
+dek: "In a bank, design decisions can be shaped by regulatory requirements, security mechanisms, technology infrastructure, internal processes and approval chains. I supported product squads in understanding how those dimensions relate, so they could evaluate alternatives within the product’s real conditions."
+card: "Supporting product teams in discovery within a regulated financial ecosystem, bringing together user needs, business goals and technical and organizational constraints."
 capabilities: [discovery, research]
-context: Banking · digital products with regulatory requirements
-role: Senior UX Researcher · methodological support to product squads (through a consultancy)
+context: "Banking and financial services · Product, Design and Technology squads and business leads"
+tags: [Product Discovery, UX Research, Regulated Products, Systems Thinking, Stakeholder Management]
+period: "2025–2026"
+role: "Senior UX Researcher · research, discovery and methodological support"
 methods:
   - { icon: interview, label: "Stakeholder and user interviews" }
   - { icon: flow, label: "Flow analysis" }
   - { icon: coding, label: "Classification by type of constraint" }
-status_type: delivered
-status_label: Support to product squads
+status_type: research
+status_label: "Support for product squads"
 summary:
   problem: Product squads had open questions about flows and initiatives in an environment where every change had to be viable for Business, Technology and Compliance.
   decision: Which initiatives to prioritize, which flows to adjust and what scope to set without ignoring regulatory constraints or dependencies.
   contribution: I gathered context, constraints and stakeholder and user perspectives, and helped translate findings into prioritization criteria, flow adjustments and redefined initiatives.
   method: Stakeholder and user interviews, flow analysis and classification of problems by type of constraint.
-  outcome: Documented contribution to the squads' discovery. Specific findings and decisions per initiative are confidential and not published.
+  outcome: "Criteria to tell apart experience problems, dependencies and assumptions, used to define the scope of initiatives."
 toc:
-  - { id: context, label: Context and constraints }
-  - { id: role, label: My role and scope }
-  - { id: actors, label: Actors and perspectives }
-  - { id: classify, label: Classifying the problem }
-  - { id: decide, label: From evidence to scope }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: actors, label: "The layers of the problem" }
+  - { id: classify, label: "Approach" }
+  - { id: decide, label: "Contribution to decisions" }
+  - { id: results, label: "Results and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [app-productores, rediseno-workshop-tecnico, gobernanza-ia]
 og_image: /assets/og/en/discovery-banca.png
 ---
 <section id="context" markdown="1">
-## Context and constraints
+## Context and challenge
 
-Designing at a bank means working with rules the product team doesn't control: regulatory requirements, risk policies, security controls, legacy systems and cross-area approval processes. Change cycles are longer and the margin for error is smaller.
+Building banking products requires taking into account factors that go beyond the direct interaction between people and digital interfaces.
 
-So listing user pain points wasn't enough. For each one, the team needed to know **what type of problem** it was, because that determined who could solve it and how long it would take.
+Design decisions can be shaped by regulatory requirements, security mechanisms, technology infrastructure, internal processes and approval chains. In this context, an improvement opportunity identified from the user experience cannot always be solved with an isolated change to the interface.
+
+The challenge for research is to understand how these dimensions relate and provide information to evaluate alternatives within the product’s real conditions.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I supported product squads through discovery.</li><li>I gathered context, constraints, and internal and user perspectives.</li><li>I gave methodological guidance on framing questions and analyzing flows.</li><li>I helped translate findings into prioritization, flow adjustments and redefined initiatives.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>I worked from a consultancy, assigned to a bank.</li><li>The product squads made the decisions.</li><li>The artifacts show the method with generic examples.</li></ul></div>
-</div>
+I supported product squads in research and discovery initiatives, helping define questions, analyze flows and identify information needs.
+
+My work focused on distinguishing between the difficulties people experienced, the constraints that shaped how the product worked and the opportunities the teams could act on. I also helped design collaborative sessions to build understanding of the problems and shared criteria.
+
+I worked from a consultancy, assigned to the bank; decisions were made by the product squads.
+
 </section>
 
 <section id="actors" markdown="1">
-## Actors and perspectives
+## Understanding the layers of a problem
+
+An experience problem in a regulated product involves actors with different perspectives and responsibilities.
 
 <figure class="artifact" aria-labelledby="d1-t">
 {% include artifact-head.html id="d1" kind="illustrative" title="Actor map for a digital initiative" question="Who shapes a product decision in banking, and what does each one need to approve it?" %}
@@ -73,12 +82,15 @@ So listing user pain points wasn't enough. For each one, the team needed to know
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> anticipating what evidence each area needed before presenting a proposal, instead of discovering objections at the end. Illustrative example of the analysis structure; it doesn't describe the organization.</figcaption>
 </figure>
+
 </section>
 
 <section id="classify" markdown="1">
-## Classify the problem before proposing
+## Approach
 
-For each friction point we asked the same question: **is this design, regulation or a dependency?** The answer changed the treatment and the owner.
+My work focused on organizing existing knowledge, identifying uncertainties and helping define problems that could be addressed.
+
+I looked at user needs in relation to the product’s conditions and what the teams could actually change. For each friction point we asked the same question: **is this design, regulation or a dependency?** This led to more contextualized research questions and gave criteria to discuss priorities and solution alternatives.
 
 <figure class="artifact" aria-labelledby="d2-t">
 {% include artifact-head.html id="d2" kind="illustrative" title="Friction points classified by type of constraint" question="What can product change, and what needs another area?" %}
@@ -97,10 +109,15 @@ For each friction point we asked the same question: **is this design, regulation
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> avoiding unfeasible recommendations and routing each finding to whoever could solve it. Illustrative example: it doesn't attribute specific findings to the client.</figcaption>
 </figure>
+
 </section>
 
 <section id="decide" markdown="1">
-## From evidence to scope
+## Contribution to product decisions
+
+The discovery work made it possible to approach improvement opportunities considering different dimensions of feasibility. My contribution was helping teams tell apart experience problems, dependencies that required coordination and assumptions that still had to be tested.
+
+From this perspective, research served as an input for defining scope and planning cross-functional work.
 
 <figure class="artifact" aria-labelledby="d3-t">
 {% include artifact-head.html id="d3" kind="illustrative" title="Chain from evidence to decision" question="How does a finding connect to a scope definition?" %}
@@ -132,6 +149,7 @@ For each friction point we asked the same question: **is this design, regulation
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> letting squads discuss scope from evidence and explicit constraints. Generic example built for this portfolio; it doesn't represent a real initiative.</figcaption>
 </figure>
+
 </section>
 
 <section id="results" markdown="1">
@@ -139,12 +157,18 @@ For each friction point we asked the same question: **is this design, regulation
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Methodological support to product squads and translation of findings into prioritization criteria, flow adjustments and redefined initiatives.</p></li>
-<li>{% include status.html type="pending" %}<p>Specific decisions, impact figures and screens are not published: they are subject to confidentiality restrictions.</p></li>
+</ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Specific decisions, impact figures and screens are not published: they are subject to confidentiality restrictions.</li>
 </ul>
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-Because of confidentiality, this case shows the method and not the results. Classifying each friction point early helps avoid bringing proposals that Compliance or Technology can't approve later.
+Working in regulated environments strengthened my understanding that a digital experience is part of a broader system. Besides identifying needs, research helps teams understand them within the context in which they will have to make decisions.
+
+This perspective is one of the foundations of my interest in systems thinking and service design. For confidentiality reasons, this case shows the method and not the results of a specific initiative.
+
 </section>

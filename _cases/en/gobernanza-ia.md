@@ -4,55 +4,78 @@ ref: gobernanza-ia
 order: 9
 featured: false
 permalink: /en/cases/ai-governance/
-short_title: "AI governance and adoption"
-title: "Strategic research to design AI adoption and governance models"
+short_title: "AI governance"
+title: "AI governance: researching the conditions needed to scale a technology"
 description: "Strategic research case. Desk research on AI governance at advanced North American organizations, a review of NIST AI RMF, ISO/IEC 42001, the OECD principles and the EU AI Act, and the design of a governed adoption offering adapted to the local context."
-dek: "The executive AI workshop raised the need to understand which organizational conditions support sustainable adoption. I ran an international benchmark of advanced organizations and analyzed reference frameworks to see how they structure decision-making, prioritization and risk management. I turned it into a support proposal based on maturity levels, adaptable to each organization's context."
-card: "I researched how advanced organizations govern AI and what frameworks such as NIST AI RMF, ISO/IEC 42001 and the EU AI Act require. I turned it into a phased minimum viable governance proposal, not yet implemented."
+dek: "In a co-creation session with technology and business leaders, the main difficulties with AI showed up in identifying value, prioritizing, coordinating teams, security and defining responsibilities. That led to a new question: how organizations with advanced adoption experience were tackling these problems."
+card: "Strategic research on the organizational models that make it possible to adopt artificial intelligence in a controlled and sustainable way. The findings were translated into opportunities for designing diagnosis, governance and adoption support services."
 capabilities: [strategy, discovery]
-context: Technology consultancy · international research to design an offering
-role: "Research, benchmark and service proposal design"
+context: "Consulting and technology transformation"
+tags: [Strategic Research, AI Governance, Benchmarking, Service Strategy, Consulting]
+period: "2026"
+role: "Senior UX Researcher · research design, secondary research, benchmarking and conceptual service design"
 methods:
   - { icon: desk, label: "Desk research" }
   - { icon: benchmark, label: "Benchmark of cases and frameworks" }
   - { icon: ladder, label: "Maturity model" }
   - { icon: tool, label: "Translation into tools" }
-status_type: recommendation
-status_label: Research done · consulting model proposed
+status_type: research
+status_label: "Research and conceptual proposal developed"
 summary:
   problem: Organizations were already using AI informally or in isolated pilots, but without criteria, owners or validation routes to scale with control.
   decision: Whether the co-creation lab should offer AI governance support and with what scope, without promising certification or legal advice.
   contribution: I did the desk research and benchmark, compared international frameworks, synthesized patterns and designed the governed adoption offering and how it applies to a typical financial sector client.
   method: Exploratory desk research on public cases and reference frameworks, comparing mechanisms rather than structures, and translating them into usable tools.
-  outcome: A phased minimum viable governance proposal, with tools and outputs per stage. No implementation, certification or sale has been confirmed.
+  outcome: "Conceptual framework to design governed AI adoption services, with assessment, decision models and progressive support."
 toc:
-  - { id: context, label: Origin and question }
-  - { id: role, label: My role and scope }
-  - { id: maturity, label: Maturity levels }
-  - { id: benchmark, label: Benchmark }
-  - { id: frameworks, label: Reference frameworks }
-  - { id: model, label: Minimum viable governance }
-  - { id: offering, label: Adoption proposal }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: questions, label: "Questions and approach" }
+  - { id: maturity, label: "Maturity levels" }
+  - { id: benchmark, label: "Benchmark" }
+  - { id: frameworks, label: "Reference frameworks" }
+  - { id: model, label: "Minimum viable governance" }
+  - { id: offering, label: "Synthesis and opportunities" }
+  - { id: results, label: "Outcome and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [workshop-ejecutivo-ia, portfolio-comercial, discovery-banca]
 og_image: /assets/og/en/gobernanza-ia.png
 ---
 <section id="context" markdown="1">
-## Origin and question
+## Context and challenge
 
-The analysis of the [executive workshop](/en/cases/executive-ai-workshop/) showed that, beyond technical limits, AI adoption was held back by a **lack of structure to decide, prioritize and control**. Leaders' question was shifting from "which tool do we use?" to "how do we structure this to scale without losing control?".
+During a [co-creation session with technology and business leaders](/en/cases/executive-ai-workshop/), we found that some of the main difficulties with artificial intelligence went beyond the availability of tools.
 
-I researched how the most advanced North American organizations structure AI governance, with a practical goal: turn the findings into input for the lab's offering.
+Participants raised challenges related to identifying value, prioritizing initiatives, coordinating teams, security and defining responsibilities.
+
+These results led to a new research question: how were organizations with advanced AI adoption experience tackling these problems? The initiative aimed to understand different governance models and assess opportunities for consulting support.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>Exploratory desk research and a benchmark of public cases.</li><li>Review and comparison of international frameworks.</li><li>Synthesis of patterns and a maturity model.</li><li>Design of the governed adoption offering and its application to a typical client.</li></ul></div>
-<div><h3>Limits</h3><ul><li>The proposal is not legal advice and doesn't prepare for certification.</li><li>The typical client belongs to the financial ecosystem; its identity is omitted.</li><li>Market figures circulating about AI governance are not included because I couldn't verify their primary sources.</li></ul></div>
-</div>
+I designed a secondary research approach to identify organizational patterns, reference frameworks and practices relevant to adopting artificial intelligence.
+
+The work included defining research questions, case selection criteria, comparative analysis and a synthesis focused on service opportunities.
+
+<h3>Limits</h3>
+<ul><li>The proposal is not legal advice and does not prepare for a certification.</li><li>Market figures circulating about AI governance are not included because I could not verify their primary sources.</li></ul>
+
+</section>
+
+<section id="questions" markdown="1">
+## Questions and approach
+
+The study was organized around five questions:
+
+- How are responsibilities for AI adoption distributed?
+- What structures and criteria make it possible to evaluate and prioritize initiatives?
+- How are risk, security and compliance managed?
+- What organizational capabilities support adoption?
+- How do initiatives relate to business goals and user needs?
+
+The research combined benchmarking of organizations with advanced adoption experience, a review of public documentation and an analysis of international reference frameworks. The focus was on identifying practices and patterns applicable to designing support services, without assuming that an organizational model could be transferred directly to any company.
 </section>
 
 <section id="maturity" markdown="1">
@@ -184,7 +207,23 @@ The core proposal was **minimum viable governance**: the smallest set of criteri
 </section>
 
 <section id="offering" markdown="1">
-## Adoption proposal
+## Synthesis and opportunities
+
+The research framed AI governance as a problem that connects strategic, technical and organizational dimensions. From a service design perspective, this made it possible to identify different ways to support organizations with different needs and maturity levels.
+
+<div class="table-scroll" role="region" aria-label="Needs and service opportunities" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Need</th><th scope="col">Service opportunity</th></tr></thead>
+<tbody>
+<tr><th scope="row">Understand the starting point.</th><td data-label="Service opportunity">Maturity and capability assessment.</td></tr>
+<tr><th scope="row">Distribute responsibilities.</th><td data-label="Service opportunity">Design of a governance operating model.</td></tr>
+<tr><th scope="row">Evaluate new initiatives.</th><td data-label="Service opportunity">Prioritization frameworks and matrices.</td></tr>
+<tr><th scope="row">Align areas with different perspectives.</th><td data-label="Service opportunity">Discovery and strategic facilitation.</td></tr>
+<tr><th scope="row">Implement criteria progressively.</th><td data-label="Service opportunity">Support for pilots and learning.</td></tr>
+<tr><th scope="row">Adapt international references.</th><td data-label="Service opportunity">Contextualizing standards and good practices.</td></tr>
+</tbody>
+</table>
+</div>
 
 <figure class="artifact" aria-labelledby="g5-t">
 {% include artifact-head.html id="g5" kind="reconstruction" title="An incremental path to governed adoption" question="In what order to move forward, and what remains at the end of each stage?" %}
@@ -205,20 +244,32 @@ The core proposal was **minimum viable governance**: the smallest set of criteri
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> structuring a modular offering the client can contract stage by stage according to its maturity. Anonymized reconstruction of the application to a typical client. Pilots are a proposed stage.</figcaption>
 </figure>
+
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Outcome
+
+The study resulted in a conceptual framework to guide the design of governed AI adoption services. The proposal included assessment, definition of decision models, tool design, facilitation and progressive support.
+
+The work was research into the organizational conditions needed for technology adoption to proceed with better judgment. It did not include technical implementation or compliance certification.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Desk research, benchmark, framework comparison, maturity model, operating model proposal and an incremental support roadmap.</p></li>
-<li>{% include status.html type="recommendation" %}<p>Position the lab in designing governed AI adoption models adapted to each client's maturity and operational reality.</p></li>
-<li>{% include status.html type="pending" %}<p>Implementation, certification, adoption or sale of the proposal have not been confirmed.</p></li>
+<li>{% include status.html type="research" %}<p>Position the lab in designing governed AI adoption models adapted to each client's maturity and operational reality.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Implementation, certification, adoption or sale of the proposal have not been confirmed.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-The benchmark relied on public information from large North American organizations. In Argentina those models can't be copied, because of regulatory, cultural and operational differences, but the same principles can guide the work. That's why the proposal starts with a diagnosis rather than a structure.
+Adopting a technology doesn’t guarantee that an organization has the capabilities needed to make the most of it.
+
+In my view, research and service design can help identify which problems are worth addressing, how decisions should be structured and what conditions are needed to sustain change. This project extended my discovery practice into organizational transformation problems.
+
 </section>

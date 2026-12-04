@@ -1,58 +1,77 @@
 ---
 lang: en
 ref: laboratorio-cocreacion
-order: 5
+order: 6
 featured: true
-featured_order: 5
+featured_order: 6
 permalink: /en/cases/co-creation-lab/
-short_title: "Methodological design at a co-creation lab"
-title: "Methodological design and strategic facilitation in consulting"
+short_title: "Discovery and co-creation methodology"
+title: "Designing the methodology for discovery and co-creation projects"
 description: "Methodological design and facilitation case at a co-creation lab. How I turn a vague request into a question that can be answered, choose techniques for the context and leave reusable decisions and resources."
-dek: "At a co-creation lab I design methodological approaches for discovery, service design and strategic alignment. My work starts with understanding the request, often during pre-sales, continues with setting objectives, choosing methods and designing collaborative sessions, and extends to frameworks and resources that systematize the team's knowledge."
-card: "How I turn requests like “we want a workshop” into a question, a technique suited to the audience and a recorded decision. Includes pre-sales proposals and reusable resources for the team."
+dek: "In consulting, projects don’t always start with a well-defined problem or a clearly formulated research question. Within a co-creation lab, I build approaches that turn those initial requests into discovery and strategy definition processes, from pre-sales to the handover of results."
+card: "Design of research and co-creation approaches for consulting initiatives, from understanding the request and writing methodological proposals to facilitation, synthesis and handover of results."
 capabilities: [facilitation, discovery, research-ops, strategy]
-context: Co-creation lab at a technology consultancy · clients across industries
-role: "Methodological design, facilitation and team resources"
+context: "Co-creation lab at a technology consultancy · cross-cutting professional practice"
+tags: [Strategic Consulting, Discovery, Research Ops, Facilitation, Methodological Leadership]
+period: "2025 · present"
+role: "Senior UX Researcher and facilitator · methodological design, pre-sales, discovery, facilitation and Research Ops"
 methods:
   - { icon: brief, label: "Methodological brief" }
   - { icon: matrix, label: "Technique selection" }
   - { icon: diamond, label: "Divergence and convergence" }
   - { icon: audit, label: "Decision log" }
 status_type: delivered
-status_label: Ongoing practice · reconstructed examples
+status_label: "Practice applied in pre-sales, discovery and workshops"
 summary:
   problem: Client requests arrive as formats ("a workshop") rather than problems. If activities are chosen because they're attractive, a session can go well and still not help anyone decide anything.
   decision: Which research or co-creation format to use for each request, with which participants, and what output should remain.
   contribution: I interview stakeholders and executives, design pre-sales methodological proposals, design and facilitate workshops, document decisions and build frameworks and resources for the Lab.
   method: A methodological brief before choosing techniques; selection by type of decision, audience and risk; agendas that alternate divergence and convergence; a decision log at the close.
-  outcome: Practice applied in the Lab's proposals, discovery and workshops, with reusable resources. No aggregate measured impact is claimed.
+  outcome: "Pre-sales proposals, research plans, agendas, decision logs and reusable resources for the lab."
 toc:
-  - { id: context, label: Context and problem }
-  - { id: role, label: My role and scope }
-  - { id: brief, label: Framing the request }
-  - { id: selection, label: Choosing techniques }
-  - { id: session, label: Designing the session }
-  - { id: handover, label: Documenting and handing over }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context" }
+  - { id: role, label: "My contribution" }
+  - { id: structure, label: "How I structure an engagement" }
+  - { id: brief, label: "Framing the request" }
+  - { id: selection, label: "Choosing the approach" }
+  - { id: session, label: "Orienting the session to decisions" }
+  - { id: handover, label: "Documenting and handing over" }
+  - { id: results, label: "Results" }
+  - { id: reflection, label: "Professional reflection" }
 related: [workshop-ejecutivo-ia, rediseno-workshop-tecnico, sistema-escucha-b2b]
 og_image: /assets/og/en/laboratorio-cocreacion.png
 ---
 <section id="context" markdown="1">
-## Context and problem
+## Context
 
-At the co-creation lab I work with clients from different industries on discovery, service design and strategic alignment. Many projects start in pre-sales, when the client isn't yet sure what they need and asks for a familiar format.
+In consulting, projects don’t always start with a well-defined problem or a clearly formulated research question.
 
-This case shows **how I make methodological decisions** in that work, with examples from other cases in this portfolio.
+Organizations may come with a need for technology transformation, a solution hypothesis, operational difficulties or the intention to explore new opportunities. Before choosing a methodology, it is necessary to understand what the organization needs to solve, who is involved in that decision and what information is still missing.
+
+Within a co-creation lab, I build approaches that turn those initial requests into discovery and strategy definition processes.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I interview users, stakeholders and executives to understand the client's need.</li><li>I design methodological proposals and discovery strategies in pre-sales.</li><li>I design and facilitate co-creation, alignment, ideation and prioritization workshops.</li><li>I build frameworks, processes and tools for the Lab.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>It's a way of working I apply across several projects.</li><li>The artifacts are templates reconstructed from my work, with generic examples.</li></ul></div>
-</div>
+My work spans different stages of consulting. I take part in scoping and pre-sales, design research proposals, prepare guides and session agendas, facilitate collaborative sessions and analyze their results.
+
+I also develop methodological resources to systematize learnings and adapt previous experiences to new projects. The scope of each engagement varies with the complexity of the problem, the information available and the organization’s needs.
+
+I present it as a way of working: the artifacts are reconstructed templates with generic examples, and the projects that came out of the lab have their own case studies.
+
+</section>
+
+<section id="structure" markdown="1">
+## How I structure an engagement
+
+1. **Understanding the request.** Identify the problem raised, the client’s needs, the actors involved and the decisions the initiative should enable.
+2. **Contextual research.** Gather information about the organization, its industry, its situation and the relevant background of the problem.
+3. **Methodological design.** Define objectives, questions, participants, research techniques and expected outcomes.
+4. **Facilitation.** Design the conditions for participation and use visual resources to build a shared understanding of the problems.
+5. **Synthesis and handover.** Translate the information gathered into findings, agreements, opportunities, prioritization criteria or action proposals.
+6. **Systematization.** Document learnings and develop reusable resources for future engagements.
 </section>
 
 <section id="brief" markdown="1">
@@ -94,9 +113,25 @@ A pre-sales example: a healthcare organization wanted to "measure the digital ex
 </section>
 
 <section id="selection" markdown="1">
-## Choosing techniques for the context
+## Methodological design as part of the service
 
-I choose each technique based on the decision, the audience and the risk. This matrix summarizes the criteria I applied in cases in this portfolio.
+I don’t use a fixed sequence of activities for every project.
+
+When the problem requires understanding a little-explored situation, I prioritize research and context mapping. When there is enough information but teams have different perspectives, I design sessions that surface tensions and build shared criteria. If the need is tied to an operational process, I bring in tools that represent the interactions, dependencies and responsibilities that sustain the service.
+
+<div class="table-scroll" role="region" aria-label="Need and approach" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Project need</th><th scope="col">Possible approach</th></tr></thead>
+<tbody>
+<tr><th scope="row">Understand a poorly defined problem.</th><td data-label="Possible approach">Interviews, exploratory research and problem framing.</td></tr>
+<tr><th scope="row">Explore a technology opportunity.</th><td data-label="Possible approach">Contextual research, case analysis and discovery.</td></tr>
+<tr><th scope="row">Redesign a process.</th><td data-label="Possible approach">AS-IS mapping, blueprint, TO-BE design and scenario evaluation.</td></tr>
+<tr><th scope="row">Align perspectives across areas.</th><td data-label="Possible approach">Divergence and convergence workshops.</td></tr>
+<tr><th scope="row">Prioritize alternatives.</th><td data-label="Possible approach">Decision matrices and evaluation criteria.</td></tr>
+<tr><th scope="row">Keep learnings going.</th><td data-label="Possible approach">Documentation, frameworks and Research Ops.</td></tr>
+</tbody>
+</table>
+</div>
 
 <figure class="artifact" aria-labelledby="l2-t">
 {% include artifact-head.html id="l2" kind="reconstruction" title="Technique selection matrix" question="Which technique fits the type of decision and audience, and why?" %}
@@ -116,10 +151,15 @@ I choose each technique based on the decision, the audience and the risk. This m
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> justifying each methodological choice to the client and the team instead of reusing the same agenda. Reconstruction of criteria applied in documented cases.</figcaption>
 </figure>
+
 </section>
 
 <section id="session" markdown="1">
-## Designing the session around a decision
+## A decision-oriented practice
+
+To design an engagement, I try to define beforehand what should be settled by the end of it. This means distinguishing between the agreements that can be built during a session, the questions that require further research and the decisions that belong to other owners.
+
+The result of a workshop should not end with a collaborative board. It has to make clear what was learned, what was agreed and what conditions are needed to move forward.
 
 <figure class="artifact" aria-labelledby="l3-t">
 {% include artifact-head.html id="l3" kind="illustrative" title="Decision-oriented agenda: divergence and convergence" question="How do you structure a session so it ends in a decision rather than a list of ideas?" %}
@@ -135,6 +175,7 @@ I choose each technique based on the decision, the audience and the risk. This m
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> giving each block a purpose and ending the session with explicit decisions. Illustrative example of the structure.</figcaption>
 </figure>
+
 </section>
 
 <section id="handover" markdown="1">
@@ -160,17 +201,28 @@ I choose each technique based on the decision, the audience and the risk. This m
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Results and contributions
+
+This practice takes shape in pre-sales methodological proposals, research plans, interview guides, co-creation agendas, analyses of findings, decision logs and working frameworks.
+
+It also contributes to the lab’s capabilities through systematizing experiences, reviewing methodologies and building resources for future engagements.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Pre-sales methodological proposals, interview guides, session agendas, collaborative boards, syntheses, decision logs and resources for the Lab.</p></li>
 <li>{% include status.html type="delivered" %}<p>Writing the Lab's service offering and commercial research proposals.</p></li>
-<li>{% include status.html type="pending" %}<p>There's no aggregate measurement of workshop impact; each one's result depends on the project.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>There's no aggregate measurement of workshop impact; each one's result depends on the project.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-This case reflects a cross-cutting practice whose impact is assessed in each project. When a workshop request has no clear decision behind it, I recommend doing research before bringing people together.
+Facilitation is part of my research practice because it allows me to work with the knowledge distributed within an organization. I’m interested in designing spaces where that knowledge can become visible, be contrasted and be translated into decisions.
+
+My contribution is to build the methodological conditions for teams to tackle complex problems with more clarity and a shared direction.
+
 </section>

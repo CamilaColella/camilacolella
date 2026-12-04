@@ -4,55 +4,78 @@ ref: gobernanza-ia
 order: 9
 featured: false
 permalink: /casos/gobernanza-ia/
-short_title: "Gobernanza y adopción de IA"
-title: "Investigación estratégica para diseñar modelos de adopción y gobernanza de IA"
+short_title: "Gobernanza de IA"
+title: "Gobernanza de IA: investigar las condiciones necesarias para escalar una tecnología"
 description: Caso de investigación estratégica. Desk research sobre gobernanza de IA en organizaciones avanzadas de América del Norte, revisión de NIST AI RMF, ISO/IEC 42001, principios OCDE y EU AI Act, y diseño de una oferta de adopción gobernada adaptada al contexto local.
-dek: "Del workshop ejecutivo sobre IA surgió la necesidad de entender qué condiciones organizacionales favorecen una adopción sostenible. Hice un benchmark internacional de organizaciones avanzadas y analicé marcos de referencia para ver cómo estructuran la decisión, la priorización y la gestión de riesgos. Lo traduje en una propuesta de acompañamiento por niveles de madurez, adaptable al contexto de cada organización."
-card: "Investigué cómo gobiernan la IA organizaciones avanzadas y qué piden marcos como NIST AI RMF, ISO/IEC 42001 y EU AI Act. Lo traduje en una propuesta de gobernanza mínima viable por fases, todavía sin implementar."
+dek: "En una experiencia de cocreación con líderes de tecnología y negocio, las principales dificultades con la IA aparecieron en la identificación de valor, la priorización, la coordinación entre equipos, la seguridad y la definición de responsabilidades. De ahí surgió una nueva pregunta: cómo abordaban estos problemas las organizaciones con experiencias avanzadas de adopción."
+card: "Investigación estratégica sobre los modelos organizacionales que permiten adoptar inteligencia artificial de manera controlada y sostenible. Los hallazgos se tradujeron en oportunidades para el diseño de servicios de diagnóstico, gobernanza y acompañamiento de la adopción."
 capabilities: [strategy, discovery]
-context: Consultora tecnológica · investigación internacional para el diseño de oferta
-role: "Investigación, benchmark y diseño de la propuesta de servicio"
+context: "Consultoría y transformación tecnológica"
+tags: [Strategic Research, AI Governance, Benchmarking, Service Strategy, Consulting]
+period: "2026"
+role: "Senior UX Researcher · diseño del research, investigación secundaria, benchmarking y diseño conceptual de servicios"
 methods:
   - { icon: desk, label: "Desk research" }
   - { icon: benchmark, label: "Benchmark de casos y marcos" }
   - { icon: ladder, label: "Modelo de madurez" }
   - { icon: tool, label: "Traducción a herramientas" }
-status_type: recommendation
-status_label: Investigación realizada · modelo consultivo propuesto
+status_type: research
+status_label: "Investigación y propuesta conceptual desarrolladas"
 summary:
   problem: Las organizaciones ya usaban IA de manera informal o en pilotos aislados, pero sin criterios, responsables ni rutas de validación para escalar con control.
   decision: Si el laboratorio de cocreación debía ofrecer acompañamiento en gobernanza de IA y con qué alcance, sin prometer certificación ni asesoramiento legal.
   contribution: Hice el desk research y el benchmark, comparé marcos internacionales, sinteticé patrones y diseñé la oferta de adopción gobernada y su aplicación a un cliente tipo del sector financiero.
   method: Desk research exploratorio sobre casos públicos y marcos de referencia, comparación por mecanismos y no por estructuras, y traducción a herramientas utilizables.
-  outcome: Propuesta de gobernanza mínima viable en fases, con herramientas y outputs por etapa. No se acreditó implementación, certificación ni venta.
+  outcome: "Marco conceptual para diseñar servicios de adopción gobernada de IA, con instancias de diagnóstico, modelos de decisión y acompañamiento progresivo."
 toc:
-  - { id: contexto, label: Origen y pregunta }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: madurez, label: Niveles de madurez }
-  - { id: benchmark, label: Benchmark }
-  - { id: marcos, label: Marcos de referencia }
-  - { id: modelo, label: Gobernanza mínima viable }
-  - { id: oferta, label: Propuesta de adopción }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: preguntas, label: "Preguntas y abordaje" }
+  - { id: madurez, label: "Niveles de madurez" }
+  - { id: benchmark, label: "Benchmark" }
+  - { id: marcos, label: "Marcos de referencia" }
+  - { id: modelo, label: "Gobernanza mínima viable" }
+  - { id: oferta, label: "Síntesis y oportunidades" }
+  - { id: resultados, label: "Resultado y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [workshop-ejecutivo-ia, portfolio-comercial, discovery-banca]
 og_image: /assets/og/es/gobernanza-ia.png
 ---
 <section id="contexto" markdown="1">
-## Origen y pregunta
+## Contexto y desafío
 
-El análisis del [workshop ejecutivo](/casos/workshop-ejecutivo-ia/) mostró que, además de los límites técnicos, la adopción de IA se frenaba por **falta de estructura para decidir, priorizar y controlar**. La pregunta de los líderes estaba cambiando de "¿qué herramienta usamos?" a "¿cómo lo estructuramos para escalar sin perder control?".
+Durante una [experiencia de cocreación con líderes de tecnología y negocio](/casos/workshop-ejecutivo-ia/), identificamos que algunas de las principales dificultades relacionadas con la inteligencia artificial excedían la disponibilidad de herramientas.
 
-Investigué cómo estructuran la gobernanza de IA las organizaciones más avanzadas de América del Norte, con un objetivo práctico: convertir los hallazgos en insumos para la oferta del laboratorio.
+Los participantes planteaban desafíos asociados a la identificación de valor, la priorización de iniciativas, la coordinación entre equipos, la seguridad y la definición de responsabilidades.
+
+A partir de estos resultados surgió una nueva pregunta de investigación: cómo estaban abordando estas problemáticas las organizaciones con experiencias avanzadas de adopción de IA. La iniciativa buscaba generar conocimiento para comprender diferentes modelos de gobernanza y evaluar oportunidades de acompañamiento consultivo.
+
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Desk research exploratorio y benchmark de casos públicos.</li><li>Revisión y comparación de marcos internacionales.</li><li>Síntesis de patrones y modelo de madurez.</li><li>Diseño de la oferta de adopción gobernada y de su aplicación a un cliente tipo.</li></ul></div>
-<div><h3>Límites</h3><ul><li>La propuesta no constituye asesoramiento legal ni prepara para una certificación.</li><li>El cliente tipo pertenece al ecosistema financiero; su identidad se omite.</li><li>Las cifras de mercado que circulan sobre gobernanza de IA no se incluyen porque no pude verificar sus fuentes primarias.</li></ul></div>
-</div>
+Diseñé un abordaje de investigación secundaria orientado a identificar patrones organizacionales, marcos de referencia y prácticas relevantes para la adopción de inteligencia artificial.
+
+El trabajo incluyó la definición de preguntas de investigación, criterios de selección de casos, análisis comparativo y una síntesis orientada a oportunidades de servicio.
+
+<h3>Límites</h3>
+<ul><li>La propuesta no constituye asesoramiento legal ni prepara para una certificación.</li><li>Las cifras de mercado que circulan sobre gobernanza de IA no se incluyen porque no pude verificar sus fuentes primarias.</li></ul>
+
+</section>
+
+<section id="preguntas" markdown="1">
+## Preguntas y abordaje
+
+El estudio se organizó alrededor de cinco preguntas:
+
+- ¿Cómo se distribuyen las responsabilidades vinculadas con la adopción de IA?
+- ¿Qué estructuras y criterios permiten evaluar y priorizar iniciativas?
+- ¿Cómo se gestionan los riesgos, la seguridad y el cumplimiento?
+- ¿Qué capacidades organizacionales favorecen la adopción?
+- ¿Cómo se relacionan las iniciativas con objetivos de negocio y necesidades de los usuarios?
+
+La investigación combinó benchmarking de organizaciones con experiencias avanzadas de adopción, revisión de documentación pública y análisis de marcos de referencia internacionales. El foco estuvo en identificar prácticas y patrones aplicables al diseño de servicios de acompañamiento, sin asumir que un modelo organizacional podía trasladarse directamente a cualquier empresa.
 </section>
 
 <section id="madurez" markdown="1">
@@ -184,7 +207,23 @@ La propuesta central fue una **gobernanza mínima viable**: el menor conjunto de
 </section>
 
 <section id="oferta" markdown="1">
-## Propuesta de adopción
+## Síntesis y oportunidades
+
+La investigación permitió estructurar la gobernanza de IA como un problema que articula dimensiones estratégicas, técnicas y organizacionales. Desde el diseño de servicios, esto permitió identificar distintas formas de acompañar a organizaciones con necesidades y niveles de madurez diferentes.
+
+<div class="table-scroll" role="region" aria-label="Necesidades y oportunidades de servicio" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Necesidad</th><th scope="col">Oportunidad de servicio</th></tr></thead>
+<tbody>
+<tr><th scope="row">Comprender el punto de partida.</th><td data-label="Oportunidad de servicio">Diagnóstico de madurez y capacidades.</td></tr>
+<tr><th scope="row">Distribuir responsabilidades.</th><td data-label="Oportunidad de servicio">Diseño de un modelo operativo de gobernanza.</td></tr>
+<tr><th scope="row">Evaluar nuevas iniciativas.</th><td data-label="Oportunidad de servicio">Frameworks y matrices de priorización.</td></tr>
+<tr><th scope="row">Alinear áreas con diferentes perspectivas.</th><td data-label="Oportunidad de servicio">Discovery y facilitación estratégica.</td></tr>
+<tr><th scope="row">Implementar criterios de manera progresiva.</th><td data-label="Oportunidad de servicio">Acompañamiento de pilotos y aprendizaje.</td></tr>
+<tr><th scope="row">Adaptar referencias internacionales.</th><td data-label="Oportunidad de servicio">Contextualización de estándares y buenas prácticas.</td></tr>
+</tbody>
+</table>
+</div>
 
 <figure class="artifact" aria-labelledby="g5-t">
 {% include artifact-head.html id="g5" kind="reconstruction" title="Camino incremental hacia una adopción gobernada" question="¿En qué orden avanzar y qué queda al final de cada etapa?" %}
@@ -205,20 +244,32 @@ La propuesta central fue una **gobernanza mínima viable**: el menor conjunto de
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> estructurar una oferta modular que el cliente puede contratar por etapas según su madurez. Reconstrucción de la aplicación a un cliente tipo, anonimizada. Los pilotos son una etapa propuesta.</figcaption>
 </figure>
+
 </section>
 
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultado
+
+El estudio se tradujo en un marco conceptual para orientar el diseño de servicios de adopción gobernada de IA. La propuesta contempló instancias de diagnóstico, definición de modelos de decisión, diseño de herramientas, facilitación y acompañamiento progresivo.
+
+El trabajo fue una investigación sobre las condiciones organizacionales necesarias para que la adopción tecnológica se desarrolle con mayor criterio. No incluyó implementación técnica ni certificación de cumplimiento.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Desk research, benchmark, comparación de marcos, modelo de madurez, propuesta de modelo operativo y roadmap incremental de acompañamiento.</p></li>
-<li>{% include status.html type="recommendation" %}<p>Posicionar al laboratorio en el diseño de modelos de adopción gobernada de IA, adaptados a la madurez y la realidad operativa de cada cliente.</p></li>
-<li>{% include status.html type="pending" %}<p>No se acreditó la implementación, certificación, adopción ni venta de la propuesta.</p></li>
+<li>{% include status.html type="research" %}<p>Posicionar al laboratorio en el diseño de modelos de adopción gobernada de IA, adaptados a la madurez y la realidad operativa de cada cliente.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>No se acreditó la implementación, certificación, adopción ni venta de la propuesta.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-El benchmark se apoyó en información pública de organizaciones grandes de América del Norte. En Argentina no se pueden imitar esos modelos por diferencias regulatorias, culturales y operativas, pero sí orientarse por los mismos principios. Por eso la propuesta empieza por un diagnóstico y no por una estructura.
+La incorporación de una tecnología no garantiza que una organización cuente con las capacidades necesarias para aprovecharla.
+
+Desde mi perspectiva, la investigación y el diseño de servicios pueden contribuir a identificar qué problemas vale la pena abordar, cómo deberían estructurarse las decisiones y qué condiciones hacen falta para sostener el cambio. Este proyecto extendió mi práctica de discovery hacia problemas de transformación organizacional.
+
 </section>

@@ -8,14 +8,17 @@ layout: default
 
   <header class="case-head">
     <ul class="caps" aria-label="{{ t.capabilities }}">
-      {%- for c in page.capabilities -%}{%- assign cap = site.data.capabilities | where: "id", c | first -%}<li>{{ cap[page.lang] }}</li>{%- endfor -%}
+      {%- if page.tags -%}{%- for c in page.tags -%}<li>{{ c }}</li>{%- endfor -%}
+      {%- else -%}{%- for c in page.capabilities -%}{%- assign cap = site.data.capabilities | where: "id", c | first -%}<li>{{ cap[page.lang] }}</li>{%- endfor -%}{%- endif -%}
     </ul>
     <h1>{{ page.title }}</h1>
     <p class="lead">{{ page.dek }}</p>
     <dl class="case-meta">
       <div><dt>{{ t.context }}</dt><dd>{{ page.context }}</dd></div>
+      {%- if page.period %}<div><dt>{{ t.period }}</dt><dd>{{ page.period }}</dd></div>{% endif %}
       <div><dt>{{ t.role }}</dt><dd>{{ page.role }}</dd></div>
       <div><dt>{{ t.status_label }}</dt><dd>{% include status.html type=page.status_type label=page.status_label %}</dd></div>
+      {%- if page.summary.outcome %}<div class="case-meta__result"><dt>{{ t.summary.outcome }}</dt><dd>{{ page.summary.outcome }}</dd></div>{% endif %}
     </dl>
   </header>
 

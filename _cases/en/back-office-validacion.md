@@ -4,13 +4,15 @@ ref: back-office-validacion
 order: 12
 featured: false
 permalink: /en/cases/validation-back-office/
-short_title: "Internal validation processes"
-title: "Designing internal processes and tools for user validation"
+short_title: "Internal validation tools"
+title: "Designing internal tools from an understanding of operational work"
 description: "Interaction and process design case at a fintech. I contributed to designing a back office for reviewers and the manual review flows, states and exceptions, together with IT and Product."
-dek: "Early in my fintech career, I worked with Product and IT on designing internal tools for the manual review of sign-up applications. My previous experience in operations let me bring first-hand knowledge of validators' needs, workflows, exceptions and touchpoints with users."
-card: "Together with IT and Product, I took part in designing the internal tool and manual review flows for sign-up: states, transitions and exceptions for each application."
+dek: "Before specializing in UX Research, I worked in the operations of digital financial products. When a sign-up application requires manual review, people’s experience depends as much on the interfaces they use as on the tools and procedures internal teams work with. I took part in developing processes and tools to organize that work."
+card: "Contribution to the design of a back office for manual review of onboarding applications, bringing knowledge of operational work into the definition of internal processes and tools."
 capabilities: [service-cx]
-context: Fintech · onboarding operations
+context: "Fintech · work with Operations, Technology and Product"
+tags: [Internal Tools, Process Design, Fintech, Operations, Product Collaboration]
+period: "2022"
 role: Onboarding Analyst · collaborative design with IT and Product
 methods:
   - { icon: map, label: "Operational process mapping" }
@@ -23,36 +25,37 @@ summary:
   decision: How to organize an application's journey, states and exceptions so the team could review it without losing traceability.
   contribution: I took part in designing and building the back office for reviewers and in designing and planning manual review flows, with IT, Product and Support.
   method: Operational process mapping, user flows, definition of states and transitions, and exception cases. My earlier experience as an onboarding agent gave me first-hand knowledge of the task.
-  outcome: Tool and flows designed together with IT and Product. There are no documented productivity or error metrics, so none are claimed.
+  outcome: "Internal tool and manual review flows designed together with Technology and Product."
 toc:
-  - { id: context, label: Operational context }
-  - { id: role, label: My role and scope }
-  - { id: flow, label: Manual review flow }
-  - { id: states, label: States and transitions }
-  - { id: exceptions, label: Alternative cases }
-  - { id: interface, label: Architecture and interface }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: flow, label: "Manual review flow" }
+  - { id: states, label: "States and transitions" }
+  - { id: exceptions, label: "Alternative cases" }
+  - { id: interface, label: "Architecture and interface" }
+  - { id: perspective, label: "A perspective of my own" }
+  - { id: results, label: "Outcome and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [onboarding-fintech, sistema-escucha-b2b, research-ops]
 og_image: /assets/og/en/back-office-validacion.png
 ---
 <section id="context" markdown="1">
-## Operational context
+## Context and challenge
 
-In a digital sign-up, most verifications are resolved automatically. Those that aren't go to a team that reviews documents and data, decides whether the application moves forward and, if something is missing, asks the person for it.
+Before specializing in UX Research, I worked in the operations of digital financial products. This experience gave me a close view of the processes behind bringing in new users, especially the tasks related to reviewing applications and verifying information.
 
-That work depends on two things the end user never sees: a **clear process** (what is reviewed, in what order, what to do in each situation) and a **tool** that supports it without forcing people to remember rules or look for information in several places.
+When certain applications require manual review, people’s experience depends as much on the interfaces they use as on the tools and procedures internal teams work with. In this context, I took part in developing processes and tools to organize those tasks.
 
-Before this role I worked as an onboarding agent at another fintech, verifying users and requesting additional information. Knowing the task from the inside helped me anticipate where reviews got stuck.
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I took part in building and designing the back office for reviewers, with IT and Product.</li><li>I designed and planned manual verification flows and processes.</li><li>I worked with Support on cases that required contacting the user.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>It was a three-month role in 2022, at the start of my career.</li><li>There was no formal usability study. The flows and wireframes on this page are illustrative reconstructions with fictitious data.</li></ul></div>
-</div>
+Drawing on my onboarding experience, I worked with the Technology and Product teams on building a back office to manage verification requests. My knowledge of the operation let me contribute information about the reviewers’ needs, the situations they had to resolve and the specifics of manual review. I also helped define the workflows for those tasks.
+
+<h3>Scope</h3>
+<ul><li>It was a three-month role, in 2022, at the start of my career. It is not a formal UX research project or one led from a senior position.</li><li>The flows and wireframes on this page are illustrative reconstructions with fictitious data: they do not reproduce internal validation rules, controls or original screens.</li></ul>
+
 </section>
 
 <section id="flow" markdown="1">
@@ -180,19 +183,34 @@ The tool had to fit the task: find the next case, have the information needed to
 </figure>
 </section>
 
+<section id="perspective" markdown="1">
+## A perspective I brought into my practice
+
+Working in operations helped me understand that the needs of the people working inside an organization are also part of a product’s experience. Internal tools, the allocation of responsibilities and how processes are organized can affect the quality of service end users receive.
+
+This experience sparked my interest in product design and in understanding the processes that keep products running.
+</section>
+
 <section id="results" markdown="1">
-## Results and status
+## Outcome and scope
+
+I took part in developing an internal tool and designing manual review flows together with the teams responsible for implementing them. The experience was a first approach to process design based on direct knowledge of operational needs.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Contribution to designing and building the back office and to planning manual verification flows, with IT, Product and Support.</p></li>
-<li>{% include status.html type="pending" %}<p>There are no documented metrics on productivity, review times or errors, so no quantitative results are claimed.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>There are no documented metrics on productivity, review times or errors, so no quantitative results are claimed.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-This is an early case with a limited scope. I include it because that's where I started looking at the internal process **behind what the user sees**, something I later used in onboarding research and in service design.
+My time in operations still shapes how I approach research. When I analyze an experience, I want to understand what happens in front of the interface and also the processes, decisions and tools that make that interaction possible. This perspective later evolved into my UX Research and Service Design practice.
 
-Today I would add validation with reviewers on prototypes and a time-per-state log to measure where applications pile up.
+Today I would add validation with reviewers using prototypes and a log of time per status to measure where applications pile up.
+
 </section>

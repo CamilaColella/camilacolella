@@ -1,66 +1,73 @@
 ---
 lang: en
 ref: research-ops
-order: 4
+order: 5
 featured: true
-featured_order: 4
+featured_order: 5
 permalink: /en/cases/research-ops/
-short_title: "Research capabilities in product teams"
-title: "Building research capabilities in product teams"
+short_title: "Research Ops"
+title: "Research Ops: building a sustainable research practice"
 description: "Research Ops case. A UX Research handbook, templates, a repository with a taxonomy and quality criteria at a fintech; research embedded in Scrum roadmap planning in insurance; AI-assisted frameworks and workflows at a co-creation lab."
-dek: "In fintech, insurance and consulting I ran into the same problems: studies that were hard to reuse, inconsistent criteria and requests that arrived after the decision was made. I developed a UX Research handbook, templates and a repository, brought research into Scrum teams' planning and designed AI-assisted frameworks and workflows."
-card: "I designed handbooks, templates, a repository and criteria so research can be found and reused, and brought it into Scrum teams' planning. Three interventions, in fintech, insurance and consulting."
+dek: "Working with different product teams, I identified recurring challenges that had little to do with running studies: scattered information, documentation criteria that varied between projects and research requests that arrived after some decisions had already been made. I started addressing them through Research Ops, with resources that brought order to the practice without making it rigid."
+card: "Research Ops practices to improve research consistency, knowledge reuse and how research feeds into teams’ decision-making."
 capabilities: [research-ops]
-context: Fintech, insurance and consulting · three interventions
-role: UX Researcher · process design and methodological support
+context: "Fintech, insurance and technology consulting · cross-cutting practice"
+tags: [Research Operations, Knowledge Management, Enablement, Research Strategy, Process Design]
+period: "Since 2023"
+role: "Design of standards, processes, documentation and methodological resources"
 methods:
   - { icon: audit, label: "Audit of studies and deliverables" }
   - { icon: ladder, label: "Maturity diagnosis" }
   - { icon: flow, label: "Stage-based working system" }
 status_type: delivered
-status_label: Handbook and practices delivered · adoption not quantified
+status_label: "Handbook, repository and research practices developed"
 summary:
   problem: Research depended on ad hoc requests, inconsistent formats and individual memory. Learnings were hard to find and reuse.
   decision: What to standardize, what to keep flexible and how to fit research into product teams' rhythm without making it bureaucratic.
   contribution: I mapped how research was done, wrote and documented the UX Research handbook, templates, repository and criteria, embedded research in Scrum planning, and design AI-assisted frameworks and workflows at the Lab.
   method: Internal audit of studies and deliverables, maturity diagnosis by dimension and design of a stage-based working system. I started with the diagnosis so as not to standardize blindly.
-  outcome: "Handbook, templates, repository and planning practices delivered. Less rework and more autonomy are qualitative observations: there are no comparable adoption indicators."
+  outcome: "Handbook, templates, repository and research built into agile team planning. Adoption was not measured with indicators."
 toc:
-  - { id: context, label: Context and problem }
-  - { id: role, label: My role and scope }
-  - { id: diagnosis, label: Maturity diagnosis }
-  - { id: system, label: Working system }
-  - { id: repository, label: Repository and taxonomy }
-  - { id: agile, label: Embedding in Scrum }
-  - { id: ai, label: AI-assisted workflows }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context" }
+  - { id: role, label: "My contribution" }
+  - { id: diagnosis, label: "Standardizing in fintech" }
+  - { id: system, label: "Working system" }
+  - { id: repository, label: "Repository and taxonomy" }
+  - { id: agile, label: "Integrating with agile teams" }
+  - { id: ai, label: "Capabilities in consulting" }
+  - { id: principles, label: "Principles" }
+  - { id: results, label: "Results and scope" }
+  - { id: reflection, label: "Professional reflection" }
 related: [sistema-escucha-b2b, laboratorio-cocreacion, onboarding-fintech]
 og_image: /assets/og/en/research-ops.png
 ---
 <section id="context" markdown="1">
-## Context and problem
+## Context
 
-Research Ops is the least visible part of research work: how studies are requested and planned, where findings end up and how they connect to decisions. When that isn't solved, every study starts from scratch.
+As I worked with different product teams, I identified recurring challenges that did not depend only on how studies were run.
 
-This case brings together **three initiatives** that addressed a shared challenge:
+Information from a study could end up scattered, documentation criteria varied between projects and research needs came up when certain decisions had already been made. These situations made it hard to reuse learnings and to integrate research into the teams’ usual way of working.
 
-- **Fintech:** UX Research handbook, templates, repository and tracking dashboards for the Experience team.
-- **Insurance:** embedding research in Scrum teams' planning.
-- **Consulting:** frameworks, processes and AI-assisted workflows for the co-creation lab.
+I started addressing these needs through Research Ops, developing resources that brought order to the practice without turning it into an overly rigid process.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I ran an internal audit of studies, deliverables and workflows.</li><li>I wrote and documented the UX Research handbook with processes, methods by type of question and quality criteria.</li><li>I designed templates, the repository taxonomy and dashboards linking studies to metrics.</li><li>I embedded research planning in Scrum teams' roadmap.</li><li>I design AI-assisted frameworks and workflows for the Lab.</li></ul></div>
-<div><h3>What was implemented</h3><ul><li><strong>Implemented:</strong> handbook, templates and repository at the fintech; research in Scrum planning in insurance.</li><li><strong>Designed or partly in use:</strong> AI-assisted frameworks and workflows at the Lab.</li><li><strong>Not documented:</strong> a formal intake and prioritization process. It appears as a need in the diagnosis, not as an implemented component.</li></ul></div>
-</div>
+I designed frameworks, templates and methodological resources to make it easier to plan, run, document and hand over research. The work took place in different organizations and evolved according to the needs of each context.
+
+<h3>What was implemented in each context</h3>
+<ul><li><strong>Fintech:</strong> handbook, templates, repository and tracking dashboards, implemented.</li><li><strong>Insurance:</strong> research built into the Scrum teams’ planning, implemented.</li><li><strong>Consulting:</strong> frameworks and AI-assisted workflows for the lab, designed or in partial use.</li><li><strong>Not documented:</strong> a formal intake and prioritization process. It appears as a need in the diagnosis, not as an implemented component.</li></ul>
+
 </section>
 
 <section id="diagnosis" markdown="1">
-## Maturity diagnosis
+## Standardizing research in fintech
+
+In a first stage, I wrote a UX Research handbook to set shared criteria for running studies. The goal was to build a reference that organized the different research stages, made it easier to choose methods and improved the consistency of deliverables.
+
+I worked on planning formats, documentation criteria, how results were organized and follow-up mechanisms, based on a diagnosis of how studies were being done.
 
 <figure class="artifact" aria-labelledby="r1-t">
 {% include artifact-head.html id="r1" kind="reconstruction" title="Diagnosis by dimension: observed situation and goal" question="Where was value lost in the research cycle?" %}
@@ -81,6 +88,7 @@ This case brings together **three initiatives** that addressed a shared challeng
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> prioritizing components based on the operational needs identified. Summarized reconstruction of the fintech's internal audit.</figcaption>
 </figure>
+
 </section>
 
 <section id="system" markdown="1">
@@ -142,9 +150,11 @@ This case brings together **three initiatives** that addressed a shared challeng
 </section>
 
 <section id="agile" markdown="1">
-## Embedding research in Scrum
+## Integrating research into product teams
 
-In insurance, research requests arrived once the solution was already decided. Once research was part of the teams' planning, questions started to come up earlier.
+Later, in an insurance setting, I worked on bringing research into the dynamics of agile teams. The opportunity was to connect research questions with the needs of product squads, so that research would not run as an activity disconnected from the roadmap.
+
+This experience let me go deeper into designing shared working sessions, communicating findings and connecting research, hypotheses and decisions.
 
 <figure class="artifact" aria-labelledby="r4-t">
 {% include artifact-head.html id="r4" kind="illustrative" title="Research within the planning cycle" question="When in the cycle does a research question need to come in to arrive on time?" %}
@@ -162,12 +172,15 @@ In insurance, research requests arrived once the solution was already decided. O
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> fewer last-minute requests and continuity in research work. Illustrative example of how it fit together; not a real calendar.</figcaption>
 </figure>
+
 </section>
 
 <section id="ai" markdown="1">
-## AI-assisted workflows
+## Building methodological capabilities in consulting
 
-At the co-creation lab I integrate skills, agents and automations into research, analysis and knowledge management. AI handles the repeatable tasks; **a person makes the methodological decisions**.
+In my current practice, the scope of Research Ops expanded to building resources for discovery, service design and facilitation projects. I work on methodological proposals, templates, criteria for designing workshops and systematization mechanisms that can be adapted to projects with different needs.
+
+I also use artificial intelligence tools to support research and information management tasks, while keeping professional judgment and reviewing the results.
 
 <figure class="artifact" aria-labelledby="r5-t">
 {% include artifact-head.html id="r5" kind="illustrative" title="Where AI assists and where a person reviews" question="How do you use AI in synthesis without losing rigor or traceability?" %}
@@ -186,23 +199,41 @@ At the co-creation lab I integrate skills, agents and automations into research,
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> setting rules for AI use that preserve the traceability of evidence. Illustrative example of the approach; it doesn't describe tools or client data.</figcaption>
 </figure>
+
+</section>
+
+<section id="principles" markdown="1">
+## Principles that guide my practice
+
+- **Traceability.** Keep the link between the research question, the evidence, the findings and the decisions.
+- **Consistency.** Set common criteria without imposing a single method on different problems.
+- **Reuse.** Make previous knowledge easy to access before starting a new study.
+- **Autonomy.** Provide resources so that other team members can take on research practices with quality criteria.
+- **Integration.** Connect research planning with product and business needs.
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Results and scope
+
+Across these experiences I developed handbooks, frameworks, planning resources, documentation formats and proposals for integrating research into work processes. These initiatives show how my practice evolved from running individual studies to building the conditions that keep research going.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>UX Research handbook, plan, interview, report and synthesis templates, a repository with taxonomy and dashboards linking studies to metrics.</p></li>
 <li>{% include status.html type="delivered" %}<p>Research planning embedded in Scrum teams' roadmap in insurance.</p></li>
-<li>{% include status.html type="expected" %}<p>Less rework on guides and reports, and more autonomy to run studies to the same standard. These are expected benefits; there were only qualitative observations, no measurement.</p></li>
-<li>{% include status.html type="pending" %}<p>There are no comparable indicators of adoption, time saved or reuse of findings.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Expected impact: less rework on guides and reports, and more autonomy to run studies to the same standard. These are expected benefits; there were only qualitative observations, no measurement.</li>
+<li>There are no comparable indicators of adoption, time saved or reuse of findings.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-The main limitation is measurement: I designed the system but didn't measure its adoption with indicators. Today I would include two simple metrics from the start: the share of studies with a complete plan and the number of findings reused per quarter.
+I want Research Ops to work as infrastructure for decision-making. A standard is valuable when it makes work easier, improves the quality of evidence and lets learnings circulate between teams.
 
-Each component started from a specific problem in the diagnosis, aiming to reduce operational effort and support team autonomy.
+The main limitation is measurement: I designed the system but did not measure its adoption with indicators. Today I would include two simple metrics from the start: the share of studies with a complete plan and the number of findings reused per quarter.
+
 </section>

@@ -1,19 +1,21 @@
 ---
 lang: en
 ref: onboarding-fintech
-order: 3
+order: 4
 featured: true
-featured_order: 3
+featured_order: 4
 permalink: /en/cases/fintech-onboarding/
 short_title: "Onboarding and activation at a fintech"
 title: "Fintech onboarding: understanding drop-off to guide activation"
 description: "UX Research and Product Analytics case at a fintech. I triangulated funnel data, interviews, usability tests and a market benchmark to explain drop-off during identity verification and define hypotheses and tracking metrics."
-dek: "Behavioral data showed at which steps people abandoned a fintech's sign-up, but not why. I designed and led research that combined funnel analysis, interviews and moderated tests, keeping the product's regulatory constraints in view. The findings guided which improvements to prioritize and defined hypotheses and metrics to track how onboarding evolved."
-card: "The funnel showed where sign-up broke down, but not why. I combined funnel data, interviews and tests, and the work ended in prioritized improvements with metrics and tracking dashboards."
+dek: "Onboarding is one of the first moments of interaction between a person and a digital financial product. Besides creating an account, it has to meet identification and verification requirements that can add effort, uncertainty and friction. The organization needed to understand why some people abandoned sign-up and what opportunities there were to improve how new users were brought in."
+card: "Research on a critical user sign-up flow. I combined behavioral analysis, interviews and usability tests to understand drop-off and guide improvements related to trust, understanding and progress."
 why: it combines qualitative research, funnel analysis and interface design criteria in a critical, regulated flow.
 capabilities: [research, discovery]
-context: Fintech · sign-up and activation of new users
-role: UX Researcher · I designed and led generative and evaluative research
+context: "Fintech · work with Product and Design"
+tags: [UX Research, Mixed Methods, Product Analytics, Usability Testing, Product Strategy]
+period: "2023–2024"
+role: "UX Researcher · generative and evaluative research, funnel analysis and metric definition"
 methods:
   - { icon: funnel, label: "Funnel analysis" }
   - { icon: interview, label: "Interviews" }
@@ -26,51 +28,53 @@ summary:
   decision: Which onboarding changes to prioritize and how to measure whether they worked.
   contribution: I designed and led the research, combined quantitative and qualitative data, formulated improvement hypotheses and defined metrics and tracking dashboards.
   method: Funnel analysis to find where sign-up broke down, interviews to understand why, moderated think-aloud tests to observe behavior, and a benchmark to separate regulation from product choices. None of them explained drop-off on its own.
-  outcome: The team prioritized improvements in clarity, trust, error recovery and progress, with a measurement framework in Tableau and Looker Studio. The retention result will be published once verified.
+  outcome: "Improvements prioritized in how requirements are communicated, how errors are handled and how progress is shown, with tracking metrics defined. The retention result will be published once verified."
 toc:
-  - { id: context, label: Context and problem }
-  - { id: decision, label: The decision at stake }
-  - { id: role, label: My role and scope }
-  - { id: method, label: Research design }
-  - { id: triangulation, label: Triangulation }
-  - { id: market, label: Benchmark and experience map }
-  - { id: findings, label: Findings }
-  - { id: design, label: From findings to design }
-  - { id: measurement, label: Hypotheses and measurement }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: method, label: "Methodological approach" }
+  - { id: triangulation, label: "Triangulation" }
+  - { id: market, label: "Benchmark and experience map" }
+  - { id: findings, label: "Findings" }
+  - { id: design, label: "From findings to design" }
+  - { id: measurement, label: "Hypotheses and measurement" }
+  - { id: results, label: "Results and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [back-office-validacion, research-ops, app-productores]
 og_image: /assets/og/en/onboarding-fintech.png
 ---
 <section id="context" markdown="1">
-## Context and problem
+## Context and challenge
 
-Completing sign-up is a precondition for accessing the product. The process includes **identity verification** with regulatory requirements the team couldn't simplify on its own.
+Onboarding is one of the first moments of interaction between a person and a digital financial product.
 
-The product team had funnel metrics and knew where users dropped, but not why. Without that, it was hard to decide what to change without touching mandatory controls.
-</section>
+Besides allowing people to create an account, it has to meet identification and verification requirements that can add effort, uncertainty and friction to the experience.
 
-<section id="decision" markdown="1">
-## The decision at stake
+In this context, the organization needed to understand why some people abandoned sign-up and what opportunities there were to improve how new users were brought in.
 
-<p class="pull">Which sign-up friction comes from design and which from regulatory control, and which should be tackled first?</p>
+Funnel data showed the critical moments of the journey, but it needed to be complemented with evidence about the experience of the people trying to complete the process.
 
-We also needed to know **what could be changed**. For each difficult step, we worked out whether the problem was the requirement, how it was explained, or an interface error.
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I designed and led generative and evaluative research.</li><li>I combined funnel analysis with qualitative findings.</li><li>I formulated improvement hypotheses and criteria for copy, feedback and flow states.</li><li>I defined success metrics and built tracking dashboards in Tableau and Looker Studio.</li><li>I presented findings to stakeholders and facilitated the definition of hypotheses and metrics.</li></ul></div>
-<div><h3>With whom</h3><ul><li>Product prioritized the changes.</li><li>Design and engineering implemented the improvements. The wireframes on this page are illustrations, not the final screens.</li></ul></div>
-</div>
+I designed and led research that combined qualitative and quantitative methods to understand behavior during onboarding.
+
+I worked with the Product and Design teams to connect the friction points identified with improvement hypotheses, prioritization criteria and tracking metrics, and I built tracking dashboards in Tableau and Looker Studio.
+
+Besides detecting usability issues, I wanted to understand how the conditions of the flow could affect whether people continued the process. Product prioritized the changes and Design and Engineering implemented them; the wireframes on this page are illustrations, not the final screens.
+
 </section>
 
 <section id="method" markdown="1">
-## Research design
+## Methodological approach
 
-Each method covered one part of the problem. First I used the data to find where sign-up broke down, then I talked to people to understand why, and finally I watched how they used the flow.
+1. **Behavioral analysis.** Review of the onboarding funnel to identify drop-off points and stages that needed further research.
+2. **Generative research.** Interviews to explore expectations, perceptions of security and difficulties experienced during sign-up.
+3. **Evaluative research.** Moderated usability tests to observe interactions, doubts, errors and recovery strategies.
+4. **Triangulation.** Contrasting behavioral patterns with qualitative evidence to formulate improvement hypotheses.
+5. **Handover to Product.** Definition of design recommendations and criteria to monitor how the flow evolved.
 
 <figure class="artifact" aria-labelledby="o1-t">
 {% include artifact-head.html id="o1" kind="reconstruction" title="Research plan: segments, methods and questions" question="Who did we need to hear from, and with which method, to explain drop-off?" %}
@@ -92,6 +96,7 @@ Each method covered one part of the problem. First I used the data to find where
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> comparing people who completed with people who abandoned, not just describing one group's problems. Reconstruction of the plan; participant counts and funnel rates are not published.</figcaption>
 </figure>
+
 </section>
 
 <section id="triangulation" markdown="1">
@@ -164,13 +169,15 @@ The research started from four hypotheses: that unclear information caused drop-
 </section>
 
 <section id="findings" markdown="1">
-## Findings
+## Key findings
 
-1. **Identity verification created distrust.** People didn't know why the data was requested or what would happen to it.
-2. **Errors weren't actionable.** Messages said something had failed, but not how to fix it, which led to retries and drop-off.
-3. **Progress was invisible.** Without an indication of steps and what was pending, sign-up felt longer than it was.
+The analysis identified three dimensions of the experience that could contribute to drop-off:
 
-All three were problems of **understanding and trust** in a process with mandatory controls. Since those steps couldn't be removed, the proposal was to explain them better.
+- **Trust:** understanding why personal information is requested and what happens to it.
+- **Recovery:** understanding what happened when an error occurred and how to continue.
+- **Progress:** knowing how far one has come and what is left to complete.
+
+These dimensions showed that the difficulty of onboarding depended on more than the number of steps. It was also related to people’s ability to anticipate what would happen, interpret the system’s requests and regain control when something went wrong.
 
 <figure class="artifact" aria-labelledby="o2d-t">
 {% include artifact-head.html id="o2d" kind="illustrative" title="From signals to findings: how the sources were grouped" question="Which explanation repeated across the funnel, interviews and tests?" %}
@@ -198,12 +205,25 @@ All three were problems of **understanding and trust** in a process with mandato
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> treating as a finding only what repeated across all three sources, and moving straight to a design hypothesis. Illustrative: notes summarize study patterns and are not participant quotes.</figcaption>
 </figure>
+
 </section>
 
 <section id="design" markdown="1">
-## From findings to design
+## From findings to design opportunities
 
-I translated the findings into design criteria for copy, feedback and flow states. The sequence compares the observed pattern with the proposed design direction.
+<div class="table-scroll" role="region" aria-label="Evidence and opportunities" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Evidence identified</th><th scope="col">Opportunity</th></tr></thead>
+<tbody>
+<tr><th scope="row">Doubts about the request for personal data.</th><td data-label="Opportunity">Explain the purpose and context of verification.</td></tr>
+<tr><th scope="row">Error messages that did not offer enough guidance.</th><td data-label="Opportunity">Add specific feedback and recovery options.</td></tr>
+<tr><th scope="row">Difficulty anticipating how long the process would take.</th><td data-label="Opportunity">Make progress and expected effort more visible.</td></tr>
+<tr><th scope="row">Friction during critical stages of sign-up.</th><td data-label="Opportunity">Prioritize interventions by their relation to observed drop-off.</td></tr>
+</tbody>
+</table>
+</div>
+
+The sequence compares the observed pattern with the proposed design direction.
 
 <figure class="artifact" aria-labelledby="o3-t">
 {% include artifact-head.html id="o3" kind="illustrative" title="Sign-up journey: observed pattern and design direction" question="How does each finding translate into an interface decision?" %}
@@ -239,6 +259,7 @@ I translated the findings into design criteria for copy, feedback and flow state
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> giving each finding a concrete, testable translation in the interface. Illustrative wireframes built for this portfolio: they don't reproduce product screens or prove authorship of the final interface.</figcaption>
 </figure>
+
 </section>
 
 <section id="measurement" markdown="1">
@@ -266,17 +287,28 @@ So the improvements could be evaluated, each hypothesis was tied to a primary me
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Results
+
+The research guided the prioritization of improvements related to how requirements were communicated, how errors were handled and how progress through the flow was shown.
+
+It also helped set criteria to monitor user behavior and evaluate how the changes performed through product metrics.
 
 <ul class="outcomes">
 <li>{% include status.html type="decision" %}<p>The team prioritized improvements in clarity, trust, error recovery and progress visibility during sign-up.</p></li>
 <li>{% include status.html type="delivered" %}<p>Triangulated findings, benchmark and experience map, improvement hypotheses, copy and state criteria, success metrics and tracking dashboards in Tableau and Looker Studio.</p></li>
-<li>{% include status.html type="pending" %}<p>A retention result was reported after the improvements. It will be published once its definition, cohort, period, source and the share attributable to this research are verified.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>A retention result was reported after the improvements. It will be published once its definition, cohort, period, source and the share attributable to this research are verified.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-Qualitative findings explain mechanisms, but they can't estimate how much each friction point contributes to total drop-off. That's why the study closed with hypotheses to measure after each change.
+In regulated products, improving the experience doesn’t always mean removing steps. Sometimes the opportunity lies in reducing the uncertainty around requirements that cannot be removed.
+
+This project strengthened my interest in combining qualitative research and behavioral analytics to understand how a product experience is built. Qualitative findings explain mechanisms but cannot estimate how much each friction point contributes to total drop-off, which is why the study closed with hypotheses to measure after each change.
+
 </section>

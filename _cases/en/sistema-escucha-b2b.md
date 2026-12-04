@@ -6,67 +6,96 @@ featured: true
 featured_order: 1
 permalink: /en/cases/b2b-listening-system/
 short_title: "B2B listening and feedback system"
-title: "Designing a B2B feedback listening and management system"
+title: "From measuring satisfaction to designing a B2B listening system"
 description: "CX and service design case at a B2B consultancy. I reframed a CSAT request as a listening system with AS-IS and TO-BE blueprints, instruments, taxonomy, routing rules, automations and a pilot still to be validated."
-dek: "A technology consultancy needed to understand client satisfaction and anticipate risks in the relationship. The initial request was a CSAT survey. In interviews with Operations and service owners I found that feedback existed but arrived fragmented, with no one to record, classify and close it. I led the research and methodological design to reframe the scope and design a listening system with measurement, traceability, owners and follow-up."
-card: "A request for a satisfaction survey became a customer listening system: blueprints, instruments, routing rules, owners and automations. MVP designed; pilot pending."
+dek: "A technology consultancy needed to understand its clients’ satisfaction and have information to improve the quality of its services. The initial request was a CSAT survey. Before defining questions, scales or tools, I researched how the client experience was built, what information was available and how it circulated within the organization."
+card: "Design of a customer listening system that grew out of reframing a request to measure satisfaction. The project combines organizational research, service blueprinting, co-creation and process design to turn feedback into traceable information and improvement opportunities."
 why: it's the most complete service design and CX case, and shows how I move from diagnosis to an operating model with clear owners.
 capabilities: [service-cx, research, facilitation, discovery]
-context: B2B technology consultancy · internal Operations project
-role: "Research, service design and workshop facilitation"
+context: "B2B technology consulting and services · Leadership, Operations, service owners and cross-functional areas"
+tags: [Service Design, CX Strategy, Voice of Customer, Strategic Research, Facilitation]
+period: "2026 · ongoing"
+role: "Senior UX Researcher and facilitator · discovery, research, methodological design and process design"
 methods:
   - { icon: interview, label: "Semi-structured interviews" }
   - { icon: affinity, label: "Affinity mapping" }
   - { icon: blueprint, label: "AS-IS and TO-BE service blueprint" }
   - { icon: workshop, label: "Workshops" }
 status_type: delivered
-status_label: "System and MVP designed · dry run and pilot pending"
+status_label: "System and MVP designed · next stage: dry run and pilot"
 summary:
   problem: Information about client satisfaction existed, but it arrived through informal conversations, at different times, with no shared criteria and no one responsible for closing the loop.
   decision: Whether a CSAT survey was enough or a full listening and management process was needed, and how to implement it without overloading teams.
   contribution: I researched the current process with leads and operational contacts, facilitated workshops, and designed the listening architecture, instruments, taxonomy, routing rules, automations and the MVP, dry run and pilot plan.
   method: Semi-structured interviews and affinity mapping to understand the process; AS-IS and TO-BE service blueprints to make it visible; workshops to agree on owners.
-  outcome: The system is designed and the MVP defined. Dry run and pilot are pending; there are no measured satisfaction, coverage or retention results yet.
+  outcome: "Listening system designed and MVP defined after reframing the initial request. Next stage: validation through a dry run and a pilot."
 toc:
-  - { id: context, label: Context and problem }
-  - { id: decision, label: The decision at stake }
-  - { id: role, label: My role and scope }
-  - { id: plan, label: Research plan }
-  - { id: synthesis, label: From observations to patterns }
-  - { id: blueprint, label: AS-IS and TO-BE blueprint }
-  - { id: architecture, label: Listening architecture }
-  - { id: instruments, label: Instruments }
-  - { id: management, label: Taxonomy and routing }
-  - { id: automation, label: Automation and dashboards }
-  - { id: implementation, label: MVP, pilot and roadmap }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: decision, label: "Reframing the problem" }
+  - { id: role, label: "My contribution" }
+  - { id: approach-steps, label: "Methodological approach" }
+  - { id: plan, label: "Research plan" }
+  - { id: synthesis, label: "From observations to patterns" }
+  - { id: key-findings, label: "Key findings" }
+  - { id: blueprint, label: "AS-IS and TO-BE blueprint" }
+  - { id: architecture, label: "From findings to design" }
+  - { id: instruments, label: "Instruments" }
+  - { id: management, label: "Taxonomy and routing" }
+  - { id: automation, label: "Automation and dashboards" }
+  - { id: implementation, label: "MVP and scaled model" }
+  - { id: results, label: "Results and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [research-ops, laboratorio-cocreacion, back-office-validacion]
 og_image: /assets/og/en/sistema-escucha-b2b.png
 ---
 <section id="context" markdown="1">
-## Context and problem
+## Context and challenge
 
-At a consultancy that serves other companies, each client relationship rests on long projects involving several teams. Operations needed to know how those relationships were doing to anticipate problems, and the initial request was specific: **implement a customer satisfaction (CSAT) survey**.
+A technology consultancy needed to put in place a way to understand its clients’ satisfaction and to have information that would help improve the quality of its services.
 
-The information, however, already existed. It came through conversations with account leads, comments in follow-up meetings or one-off complaints. The problem was that it arrived at different times, under different criteria, with no shared record and no one responsible for closing it.
+The initiative started with a specific request: **build a CSAT survey**. Before defining questions, scales or measurement tools, it was necessary to understand how the client experience was built, what information was available and how it circulated within the organization.
+
+In a B2B service model, satisfaction depends on more than a product or a single interaction. It is built over relationships that involve different service models, counterparts, teams and touchpoints.
+
+The challenge was to design a system that could account for that diversity without adding an operational burden that would get in the way of adoption.
+
 </section>
 
 <section id="decision" markdown="1">
-## The decision at stake
+## Reframing the problem
 
-<p class="pull">Was measuring satisfaction enough, or did someone need to own the response to each signal?</p>
+The initial question was focused on measurement:
 
-With a survey alone, the organization would have a number and no one in charge of responding. The decision was **what listening process it needed** and which part could be implemented first without overloading the teams.
+<p class="pull">How can we know how satisfied our clients are?</p>
+
+During the diagnosis, I reframed it into a broader one:
+
+<p class="pull">How can we build a system to understand, record and manage the client experience in a consistent, actionable and sustainable way?</p>
+
+This shift added to the measurement instrument the processes, responsibilities and decisions needed to sustain it.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I planned and ran research on the current process.</li><li>I synthesized with affinity mapping and built the AS-IS blueprint.</li><li>I designed and facilitated workshops to agree on the TO-BE and owners.</li><li>I designed instruments, taxonomy, routing rules and close-the-loop.</li><li>I specified automations, tracking views and the MVP, dry run and pilot plan.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>The diagnosis and design are done. Implementation and measurement are pending.</li><li>The artifacts are reconstructions with no client data.</li></ul></div>
-</div>
+I led the research and methodological design together with the co-creation team, working with Operations leads, service owners and representatives from different areas.
+
+My work covered reframing the problem, designing and analyzing interviews, mapping existing processes, designing collaborative sessions and progressively defining the listening model.
+
+Throughout the project I worked on two complementary dimensions: understanding the client experience and designing the organizational conditions needed for that information to turn into action.
+
+</section>
+
+<section id="approach-steps" markdown="1">
+## Methodological approach
+
+1. **Understand the existing system.** Semi-structured interviews with Operations leads and client relationship owners.
+2. **Identify patterns.** Qualitative analysis of the interviews, clustering of findings and identification of differences between service models.
+3. **Map the experience and the operation.** AS-IS service blueprints to understand listening moments, actors, channels and internal processes.
+4. **Build a shared view.** Design and facilitation of a two-hour cross-functional co-creation lab.
+5. **Design the system.** Definition of instruments, eligibility criteria, responsibilities, feedback loops and roadmap.
+6. **Prepare validation.** Design of a scoped MVP and planning of an internal dry run and a pilot with clients.
 </section>
 
 <section id="plan" markdown="1">
@@ -122,6 +151,27 @@ With a survey alone, the organization would have a number and no one in charge o
 </figure>
 </section>
 
+<section id="key-findings" markdown="1">
+## Key findings
+
+The research showed that teams were already listening to their clients: they held follow-up meetings, operational conversations and commercial contacts. The difficulty lay in how that information was recorded, shared and interpreted.
+
+<div class="table-scroll" role="region" aria-label="Findings and implications" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Finding</th><th scope="col">Implication</th></tr></thead>
+<tbody>
+<tr><th scope="row">Listening existed, but it was spread across different channels.</th><td data-label="Implication">Information needed to be systematized without duplicating interactions.</td></tr>
+<tr><th scope="row">Service renewals or the absence of complaints were read as signs of satisfaction.</th><td data-label="Implication">Direct evidence of the client’s perception was needed.</td></tr>
+<tr><th scope="row">Knowledge of each account depended on its usual contacts.</th><td data-label="Implication">Information had to be accessible and traceable for other owners.</td></tr>
+<tr><th scope="row">Operational contacts and decision-makers assessed different aspects of the service.</th><td data-label="Implication">Instruments had to account for the type of counterpart.</td></tr>
+<tr><th scope="row">Part of the feedback was resolved informally, without a record or systematic follow-up.</th><td data-label="Implication">A management and closing loop had to be designed.</td></tr>
+</tbody>
+</table>
+</div>
+
+These findings shifted the focus from isolated measurement toward building an organizational listening capability.
+</section>
+
 <section id="blueprint" markdown="1">
 ## AS-IS and TO-BE blueprint
 
@@ -169,9 +219,19 @@ The blueprint made visible what happened behind the client relationship. The seq
 </section>
 
 <section id="architecture" markdown="1">
-## Listening architecture
+## From findings to service design
 
-I separated **two kinds of listening**, which answer different questions, and connected them in a shared record.
+Based on the diagnosis, I designed a model that connected listening moments with internal management processes. The proposal included:
+
+- a short survey, with comparable indicators and questions adapted to the type of counterpart;
+- criteria to decide when and whom to ask;
+- recording and classification of the information collected;
+- separate owners for running the measurement and managing feedback;
+- routing and follow-up loops;
+- a *close the loop* mechanism to follow through on the situations identified;
+- criteria to visualize results and spot improvement opportunities.
+
+The system separates **two types of listening**, which answer different questions, and connects them in a shared record.
 
 <figure class="artifact" aria-labelledby="e4-t">
 {% include artifact-head.html id="e4" kind="reconstruction" title="Periodic and operational listening: moments and triggers" question="When to ask, whom, and for what purpose?" %}
@@ -190,6 +250,7 @@ I separated **two kinds of listening**, which answer different questions, and co
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> avoiding over-surveying and giving each question a defined use. Reconstruction: the structure follows the design decision; cadences and thresholds are to be validated in the pilot.</figcaption>
 </figure>
+
 </section>
 
 <section id="instruments" markdown="1">
@@ -340,7 +401,16 @@ So the system wouldn't depend on people's memory, I specified an automated workf
 </section>
 
 <section id="implementation" markdown="1">
-## MVP, dry run, pilot and roadmap
+## Designing for adoption: MVP and scaled model
+
+One of the project’s main criteria was to keep the system, from its first implementation, from depending on ongoing manual logging by operational teams.
+
+A more exhaustive model would capture information at different moments of the client relationship, but its feasibility depended on team availability, keeping data up to date and taking on new responsibilities. That is why I proposed a phased implementation that separates the MVP scope from the features and processes that could be added later.
+
+<div class="role-split">
+<div><h3>MVP · validate the basics</h3><p>CSAT survey, identification of counterparts, management of negative and neutral feedback, defined owners and follow-up.</p></div>
+<div><h3>Scaled model · expand listening capacity</h3><p>Feedback logging in existing meetings, milestone-based measurement, automation and longitudinal analysis.</p></div>
+</div>
 
 <figure class="artifact" aria-labelledby="e9-t">
 {% include artifact-head.html id="e9" kind="reconstruction" title="Implementation roadmap and status of each component" question="What's done, what's designed and what still needs validation?" %}
@@ -356,22 +426,34 @@ So the system wouldn't depend on people's memory, I specified an automated workf
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> agreeing that validation would cover the whole process, not just sending the survey: the dry run tests routing, owners and closing before involving clients.</figcaption>
 </figure>
+
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Results and project status
+
+The project built a shared diagnosis of existing listening practices and defined a system that brings together measurement, feedback management and continuous improvement.
+
+The MVP, measurement instruments, allocation of responsibilities and operating process were designed. Implementation is planned for a later stage of simulation and piloting. Effects on satisfaction, retention, service quality and operational efficiency have not been measured yet.
 
 <ul class="outcomes">
-<li>{% include status.html type="observed" %}<p>Diagnosis: feedback existed, but had no shared record, classification criteria or owner for closing it.</p></li>
+<li>{% include status.html type="research" %}<p>Diagnosis: feedback existed, but had no shared record, classification criteria or owner for closing it.</p></li>
 <li>{% include status.html type="decision" %}<p>Reframe accepted: the project moved from "implementing a survey" to designing a listening system with periodic and operational listening.</p></li>
 <li>{% include status.html type="delivered" %}<p>AS-IS and TO-BE blueprints, instruments, taxonomy, routing and ownership matrix, automation and views specification, and dry run and pilot plan.</p></li>
-<li>{% include status.html type="expected" %}<p>Detect problems before renewal, close the loop with clients and channel sales opportunities.</p></li>
-<li>{% include status.html type="pending" %}<p>Dry run and pilot. Satisfaction, coverage, closing times and effects on retention have not been measured yet.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Expected impact: detect problems before renewal, close the loop with clients and channel sales opportunities.</li>
+<li>Dry run and pilot. Satisfaction, coverage, closing times and effects on retention have not been measured yet.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-The system is designed but not yet tested in operation. The main risk lies in **adoption of the process**: that owners close cases and that listening isn't felt as extra work. That's why the plan starts with a dry run and a small MVP.
+This project shows why I believe that researching an experience also means understanding the system that sustains it.
+
+A survey can produce valuable information, but it doesn’t guarantee that an organization can interpret it and act on it. Designing the conditions for that to happen was as important as defining what to measure.
+
 </section>

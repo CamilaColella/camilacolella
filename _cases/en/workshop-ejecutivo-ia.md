@@ -3,69 +3,75 @@ lang: en
 ref: workshop-ejecutivo-ia
 order: 8
 featured: false
-featured_order: 4
 permalink: /en/cases/executive-ai-workshop/
-short_title: "Executive facilitation on AI adoption"
-title: "Executive research and facilitation to explore AI adoption opportunities"
+short_title: "Co-creation with technology leaders"
+title: "Designing a co-creation experience for technology leaders"
 description: "Strategic facilitation and research case. Desk research on executive tensions, design of a workshop with technology leaders, thematic analysis of what they produced and translation of AI adoption barriers into service opportunities."
-dek: "I helped design a co-creation experience with 20 technology and product leaders on the challenges of adopting AI. My work combined audience research, content and activity design, co-facilitation and thematic analysis. The challenge was to hold a conversation that mattered to executives and identify support opportunities without steering answers toward a commercial solution."
-card: "I researched the audience and designed the content and activities of a workshop with 20 leaders. Analyzing what was produced in the room led to five service hypotheses and a new line of research on AI governance."
+dek: "A consultancy and a technology company wanted to create a space for leaders from different industries to discuss their challenges with technology transformation. The session had to be relevant for participants and, at the same time, generate knowledge to identify needs and opportunities for support."
+card: "Design of a co-creation experience with executives to understand the organizational challenges of adopting artificial intelligence. The initiative combined prior research, strategic facilitation and analysis of service opportunities."
 why: it shows the full arc of strategic facilitation, from prior research to commercial application, with explicit limits on what can be inferred.
 capabilities: [facilitation, discovery]
-context: B2B session with 20 technology and product leaders from different industries, co-organized with a technology vendor
-role: "Audience research, content and activity design, co-facilitation and synthesis"
+context: "Technology and B2B consulting · 20 technology, product and business leaders from different organizations"
+tags: [Strategic Facilitation, Audience Research, Co-creation, AI Adoption, Business Discovery]
+period: "2026"
+role: "UX Researcher and facilitator · audience research, methodological design, co-facilitation and analysis"
 methods:
   - { icon: desk, label: "Desk research" }
   - { icon: workshop, label: "Low-exposure activities" }
   - { icon: coding, label: "Thematic analysis" }
-status_type: recommendation
-status_label: Analysis completed · opportunities to validate
+status_type: research
+status_label: "Workshop held and research analyzed"
 summary:
   problem: Conversations about AI with executives tend to stay at the level of tools. The session needed participants to state their own problems without feeling exposed in front of competitors.
   decision: What kind of support to offer after the session, and how to design future co-creation experiences with executive audiences.
   contribution: I did the research that adapted findings on needs, concerns, communication style and AI trends to this audience, and turned it into the workshop content, presentation and activities. I took part in facilitation and in the synthesis for the final report.
   method: Desk research to anticipate tensions, low-exposure activities to produce evidence live, and thematic analysis comparing group and individual actions.
-  outcome: An exploratory reading of adoption barriers and five types of support as service hypotheses. It led to research on AI governance. No verified sales conversions.
+  outcome: "Five AI adoption challenges identified with 20 leaders. They led to a research project on AI governance."
 toc:
-  - { id: context, label: Context and goals }
-  - { id: role, label: My role and the team's }
-  - { id: desk, label: Prior desk research }
-  - { id: design, label: Methodological design }
-  - { id: activities, label: Activities in the room }
-  - { id: analysis, label: Thematic analysis }
-  - { id: findings, label: Findings and evidence level }
-  - { id: opportunities, label: From findings to services }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: desk, label: "Prior research" }
+  - { id: design, label: "Designing the experience" }
+  - { id: activities, label: "Activities in the room" }
+  - { id: analysis, label: "Analysis of the results" }
+  - { id: findings, label: "Problems prioritized" }
+  - { id: opportunities, label: "New opportunities" }
+  - { id: results, label: "Results and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [gobernanza-ia, rediseno-workshop-tecnico, laboratorio-cocreacion]
 og_image: /assets/og/en/workshop-ejecutivo-ia.png
 ---
 <section id="context" markdown="1">
-## Context and goals
+## Context and challenge
 
-The consultancy's co-creation lab, together with a technology vendor, organized an in-person workshop with 20 technology and product leaders from organizations in different industries. The topic was AI adoption.
+As part of a joint initiative between a consultancy and a technology company, the goal was to create a space for leaders from different industries to discuss their challenges with technology transformation.
 
-The session had **two goals that could clash**:
+The session had to offer a relevant experience to participants and, at the same time, generate knowledge to identify needs and opportunities for support.
 
-- **Internal:** improve the ability to design workshops that show the value of co-creation.
-- **Commercial:** learn participants' interests, maturity and support needs.
+Working with executives posed a particular challenge. The dynamic had to account for time constraints, differences between organizational contexts and the sensitivity of sharing internal problems in front of people from other companies.
 
-If the session felt like a sales pitch, neither goal would be met. It had to be useful to attendees and, at the same time, give the consultancy useful information.
 </section>
 
 <section id="role" markdown="1">
-## My role and the team's
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I researched the needs, concerns, communication styles and AI trends of leaders in Argentina and Latin America.</li><li>I adapted those findings to the audience: I defined the workshop's content, presentation and activities, with opening questions and facilitation recommendations.</li><li>I took part in facilitating the in-person session.</li><li>I analyzed what the workshop produced and put together the synthesis for the final report.</li></ul></div>
-<div><h3>Team work</h3><ul><li>Facilitation and event production were shared with the lab team.</li><li>The relationship with the technology vendor and sales follow-up were handled by other areas.</li></ul></div>
-</div>
+I took part in the audience research, the methodological design of the session, its facilitation and the subsequent analysis of the results.
+
+My work aimed to build an experience that let people explore real problems without steering the conversation toward a predefined technology or commercial solution.
+
+<h3>Team work</h3>
+<ul><li>Facilitation and event production were shared with the lab team.</li><li>The relationship with the technology company and commercial follow-up were handled by other areas.</li></ul>
+
 </section>
 
 <section id="desk" markdown="1">
-## Prior desk research
+## Prior research
 
-Before designing prompts, I reviewed public reports from consultancies and institutions (2023 to 2025) to understand the tensions leaders in the region were facing. I wanted to **anticipate which topics would open conversation and which would expose participants**.
+I carried out desk research on the main tensions facing technology and business leaders in Argentina and Latin America. The analysis drew on industry studies, digital transformation trends and references on technology modernization, security, talent, efficiency and the adoption of new technologies.
+
+From these inputs, I identified the relevant topics and wrote prompt questions to guide the conversation.
+
+The prior research served two purposes: putting participants’ likely needs in context and giving the facilitation team criteria to dig deeper into topics that came up during the session.
 
 <figure class="artifact" aria-labelledby="w1-t">
 {% include artifact-head.html id="w1" kind="reconstruction" title="Eight executive tensions and how they were used in the design" question="Which tensions did leaders share, and which were good starting points?" %}
@@ -89,13 +95,12 @@ Before designing prompts, I reviewed public reports from consultancies and insti
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> starting from shared pain points that don't expose competitive advantages, and letting topics related to the vendor's offering come from participants. Reconstruction of the desk research document; third-party figures are omitted.</figcaption>
 </figure>
 
-The same desk research identified three second-order patterns that set the session's tone: **simultaneous urgency** (several transformations at once with no capacity to sequence them), a **gap between decision and implementation**, and the region as an **environment of constant adaptation**, which is also a capability.
 </section>
 
 <section id="design" markdown="1">
-## Methodological design
+## Designing the experience
 
-Three design decisions responded to the audience: little time, high exposure to sales events and the possible presence of competitors at the same table.
+The workshop combined moments of exchange, individual exploration, group work and convergence. The approach aimed to help participants move from general concerns to specific problems, their possible causes and the actions needed to address them.
 
 <figure class="artifact" aria-labelledby="w2-t">
 {% include artifact-head.html id="w2" kind="reconstruction" title="Methodological agenda and session protocol" question="How do you get honest conversation between executives who may compete with each other?" %}
@@ -120,6 +125,7 @@ Three design decisions responded to the audience: little time, high exposure to 
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> letting participants share real problems without revealing sensitive information. Reconstruction: the prompts quoted come from the question bank I designed; the protocol summarizes the recommendations to the facilitation team.</figcaption>
 </figure>
+
 </section>
 
 <section id="activities" markdown="1">
@@ -170,9 +176,19 @@ The session opened with a live poll, to level the group, and continued with thre
 </section>
 
 <section id="analysis" markdown="1">
-## Thematic analysis
+## Analysis of the results
 
-After the session I analyzed three sources: the live poll, the group actions and the individual actions. I coded each action by theme, grouped patterns and compared them across teams and levels.
+Twenty leaders took part, organized in 5 working groups, and recorded 25 group actions in addition to their individual actions. These are workshop records, not implemented initiatives.
+
+The subsequent synthesis identified a set of challenges related to adopting artificial intelligence:
+
+- **Defining value:** difficulty identifying relevant use cases and deciding which problem to solve before choosing a solution.
+- **Governance:** the need to define owners, decision criteria and structures to coordinate initiatives.
+- **Organizational adoption:** challenges related to internal capabilities, communication, training and changes in work practices.
+- **Security and trust:** concerns about access, compliance, information protection and the reliability of results.
+- **Measuring return:** the need to connect AI investments with business goals and evaluation criteria.
+
+A particularly relevant observation was how rarely end users’ needs were mentioned explicitly when discussing AI initiatives. This opened a line of reflection on the role research, discovery and service design could play in defining technology solutions.
 
 <figure class="artifact" aria-labelledby="w4-t">
 {% include artifact-head.html id="w4" kind="reconstruction" title="From workshop output to proposal" question="How was what the room produced turned into service hypotheses?" %}
@@ -214,12 +230,26 @@ After the session I analyzed three sources: the live poll, the group actions and
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> comparing both levels and seeing which themes needed organizational support. Reconstruction with representative examples; the number of actions is not published.</figcaption>
 </figure>
+
 </section>
 
 <section id="findings" markdown="1">
-## Findings and evidence level
+## Main problems prioritized
 
-The main opportunity was **supporting organizations as they move from experimentation to governed, measurable adoption**.
+Each group chose one problem to work on in depth:
+
+<div class="table-scroll" role="region" aria-label="Problems prioritized by the groups" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Problem prioritized</th><th scope="col">Groups</th></tr></thead>
+<tbody>
+<tr><th scope="row">Defining where AI creates value</th><td data-label="Groups">3 of 5</td></tr>
+<tr><th scope="row">Justifying return on investment</th><td data-label="Groups">1 of 5</td></tr>
+<tr><th scope="row">Security and compliance</th><td data-label="Groups">1 of 5</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note"><strong>Unit of analysis:</strong> workshop groups. It does not represent the distribution of needs in the market.</p>
 
 <figure class="artifact" aria-labelledby="w5-t">
 {% include artifact-head.html id="w5" kind="reconstruction" title="Patterns and the scope of each claim" question="What can and can't be claimed from a workshop?" %}
@@ -242,10 +272,15 @@ The main opportunity was **supporting organizations as they move from experiment
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> separating what was observed in the room from what was interpreted in analysis, and avoiding presenting as a trend what came out of a single session.</figcaption>
 </figure>
+
 </section>
 
 <section id="opportunities" markdown="1">
-## From findings to services
+## From findings to new opportunities
+
+The results led to support hypotheses related to evaluating use cases, AI governance, internal adoption, risk management and defining value.
+
+They also gave rise to a [second strategic research project](/en/cases/ai-governance/), aimed at understanding how organizations with advanced adoption experience were structuring their governance models.
 
 <figure class="artifact" aria-labelledby="w6-t">
 {% include artifact-head.html id="w6" kind="reconstruction" title="Map of support opportunities" question="What kind of service would answer the needs we found, and what still had to be validated?" %}
@@ -265,6 +300,7 @@ The main opportunity was **supporting organizations as they move from experiment
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> proposing that the lab position itself at the stage before implementation: sorting out problems, aligning actors, prioritizing use cases and building a cross-area roadmap.</figcaption>
 </figure>
+
 </section>
 
 <section id="results" markdown="1">
@@ -272,16 +308,22 @@ The main opportunity was **supporting organizations as they move from experiment
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Desk research with tensions, opening questions and protocol; synthesis of the live poll; analysis of group and individual activities; a report with patterns and opportunities.</p></li>
-<li>{% include status.html type="recommendation" %}<p>Avoid a generic AI implementation pitch and structure conversations and services around the adoption problems identified.</p></li>
+<li>{% include status.html type="research" %}<p>Avoid a generic AI implementation pitch and structure conversations and services around the adoption problems identified.</p></li>
 <li>{% include status.html type="decision" %}<p>The synthesis led to dedicated research on AI governance, presented as <a href="/en/cases/ai-governance/">its own case</a>.</p></li>
-<li>{% include status.html type="pending" %}<p>Converted leads, sales or actual adoption of the proposals have not been verified.</p></li>
+</ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Converted leads, sales or actual adoption of the proposals have not been verified.</li>
 </ul>
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-A workshop yields a lot of information, but it is biased: those who take part are the ones who accepted the invitation, in a setting organized by vendors. That's why the analysis was presented as an exploratory reading and not as a market diagnosis.
+Facilitating executive sessions requires designing both the conversation and the conditions for that conversation to produce knowledge.
 
-For the commercial side, it worked better to let each participant put their own problem into words than to present them with a solution.
+In this project, the prior research made it possible to build a relevant framing, and the collaborative dynamic let us explore needs from the perspective of the people who had to make decisions. The opportunity lay in connecting both sources of information without turning the workshop into a guided commercial validation.
+
+A workshop yields a lot of information, but it is biased: those who attend accepted the invitation, in a setting organized by vendors. That is why the analysis was presented as an exploratory reading and not as a market diagnosis.
+
 </section>

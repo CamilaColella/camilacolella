@@ -4,60 +4,66 @@ ref: portfolio-comercial
 order: 7
 featured: false
 permalink: /en/cases/service-portfolio-strategy/
-short_title: "A consultancy's service offering"
-title: "Market research applied to designing a service offering"
+short_title: "Service strategy"
+title: "Turning market research into a service strategy"
 description: "Business strategy and service design case. An offering benchmark, triangulation of buying signals and the design of a service architecture organized by problem, deliverable and expected outcome, with criteria for what to validate before investing."
-dek: "Following the study on demand for capabilities, I analyzed how a technology consultancy's offering could evolve. I combined a benchmark, value proposition analysis and market signals to separate communication opportunities, capability development needs and hypotheses that required commercial validation. I recommended organizing the offering by client problems and starting with reversible initiatives before larger organizational changes."
-card: "A consultancy was considering new practices. Based on an offering benchmark and buying signals, I recommended first organizing services by problem and validating buyer and margin before retraining teams."
+dek: "As a follow-up to a study on how UX, CX and Product roles were evolving, the next step was to analyze how those capabilities could become value propositions for clients: which needs existing services could address, which called for adjusting positioning and which required more research before building new capabilities."
+card: "Applied research to assess positioning opportunities and the evolution of a service offering, connecting market signals, potential client needs and organizational capabilities."
 capabilities: [strategy, discovery]
-context: Technology and experience consultancy · follow-up to the role demand study
-role: Benchmark, source triangulation and offering proposal design
+context: "Technology consulting · follow-up to a strategic research project"
+tags: [Service Strategy, Business Research, Competitive Intelligence, Strategic Consulting, Opportunity Mapping]
+period: "2026"
+role: "Benchmark, opportunity assessment and conceptual offering design"
 methods:
   - { icon: benchmark, label: "Offering benchmark" }
   - { icon: desk, label: "Triangulation with the demand study" }
   - { icon: matrix, label: "Problem, capability and deliverable map" }
-status_type: recommendation
-status_label: Recommendations made · commercial validation pending
+status_type: research
+status_label: "Recommendations and validation criteria developed"
 summary:
   problem: The consultancy had research, service design and CX capabilities, but presented them by discipline. For a buyer, that didn't say which problem it solved or what they would get.
   decision: Whether to create new practices or first reorganize and communicate the existing offering, and what to validate before investing in retraining.
   contribution: I benchmarked offerings, contrasted sources with different evidential value, mapped buyer problems against existing capabilities and proposed a service architecture and a prioritization framework.
   method: A benchmark of published offerings and public cases, triangulation with the demand study and a problem–capability–deliverable map. Each source supports different inferences, and none alone proves profitable demand.
-  outcome: Offering lines, evaluation criteria and next steps to test with buyers. Contracts, pipeline, costs and margins were not assessed, so the profitable opportunity remains a hypothesis.
+  outcome: "Criteria to assess service opportunities and positioning recommendations. Commercial validation is the next stage."
 toc:
-  - { id: context, label: Context and question }
-  - { id: role, label: My role and scope }
-  - { id: sources, label: What each source allows }
-  - { id: process, label: From signals to offering }
-  - { id: decision, label: What to do now and what not }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: sources, label: "Approach" }
+  - { id: process, label: "Organizing by problem" }
+  - { id: decision, label: "Assessing before investing" }
+  - { id: results, label: "Outcome and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [demanda-roles, laboratorio-cocreacion, gobernanza-ia]
 og_image: /assets/og/en/portfolio-comercial.png
 ---
 <section id="context" markdown="1">
-## Context and question
+## Context and challenge
 
-The [role demand study](/en/cases/ux-cx-role-demand/) showed which capabilities organizations look for when they hire people. But hiring someone and buying a service are different decisions. The consultancy needed a second reading, focused on its offering:
+As a follow-up to [research on how roles and skills related to UX, CX and Product were evolving](/en/cases/ux-cx-role-demand/), the next need was to analyze how those capabilities could become value propositions for clients.
 
-<p class="pull">Which problems justify hiring an outside firm, and which offering changes should be tested before investing in retraining the team?</p>
+The challenge was to understand which needs could be addressed with existing services, which opportunities required adjusting positioning and which justified further research before developing new capabilities.
 
-The obvious answer was to create new practices. First we needed to see whether the problem was in what the consultancy knew how to do, or in how it communicated it?
+The question moved beyond professional profiles alone to include a commercial and organizational perspective.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>A benchmark of offerings and service models from public sources.</li><li>Triangulation with the demand study and with cases documented by vendors.</li><li>A map of buyer problems, existing capabilities and deliverables.</li><li>A service architecture and a prioritization framework based on evidence and reversibility.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>Internal commercial data: contracts, pipeline, costs and margins.</li><li>The final decision on the offering, which belongs to leadership.</li><li>The names of the firms reviewed, which are omitted.</li></ul></div>
-</div>
+I carried out a comparative analysis of value propositions, delivery models and public cases of services related to research, design and experience. I also built criteria to contrast external signals with the capabilities and conditions needed to offer a service.
+
+My goal was to keep the visibility of a trend or a job title from being automatically read as a validated commercial opportunity.
+
+<h3>Out of scope</h3>
+<ul><li>Internal commercial data: contracts, pipeline, costs and margins.</li><li>The final decision on the offering, which belongs to leadership.</li><li>The names of the firms reviewed, which are omitted.</li></ul>
+
 </section>
 
 <section id="sources" markdown="1">
-## What each source allows
+## Approach
 
-Before recommending anything, I separated what could and couldn't be concluded from each source. A job ad doesn't prove a company will buy a service, and a case published by a vendor doesn't prove market share.
+The research combined an analysis of vendor websites, public project documentation, buyer reviews and references, procurement processes and signals from the job market. These sources were used as complements, respecting their differences: a job posting doesn’t show that a company will buy a service, and a case published by a vendor doesn’t show market representativeness.
 
 <figure class="artifact" aria-labelledby="pc1-t">
 {% include artifact-head.html id="pc1" kind="reconstruction" title="Evidence matrix by source" question="What can each source support, and what doesn't it prove?" %}
@@ -76,12 +82,25 @@ Before recommending anything, I separated what could and couldn't be concluded f
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> making every recommendation state the kind of evidence it rested on. Reconstruction of the analysis criteria; the offerings reviewed are those declared by the firms, not their sales.</figcaption>
 </figure>
+
 </section>
 
 <section id="process" markdown="1">
-## From signals to offering
+## Organizing the offering around problems
 
-The analysis followed four steps.
+One of the criteria developed during the study was to communicate services in terms of the needs they address, while keeping the identity of the disciplines and their specialists.
+
+<div class="table-scroll" role="region" aria-label="Conceptual example of a service architecture" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Problem</th><th scope="col">Capability</th><th scope="col">Expected outcome</th></tr></thead>
+<tbody>
+<tr><th scope="row">Choosing between product alternatives</th><td data-label="Capability">Strategic Research &amp; Discovery</td><td data-label="Expected outcome">Evidence and decision criteria</td></tr>
+<tr><th scope="row">Resolving friction in a service</th><td data-label="Capability">Service Design</td><td data-label="Expected outcome">Redesigned process and experience</td></tr>
+<tr><th scope="row">Understanding recurring client problems</th><td data-label="Capability">CX &amp; Customer Insights</td><td data-label="Expected outcome">Listening and management model</td></tr>
+<tr><th scope="row">Preparing to adopt a technology</th><td data-label="Capability">Discovery &amp; Strategic Facilitation</td><td data-label="Expected outcome">Opportunities, agreements and conditions</td></tr>
+</tbody>
+</table>
+</div>
 
 <figure class="artifact" aria-labelledby="pc2-t">
 {% include artifact-head.html id="pc2" kind="illustrative" title="From market signals to a service architecture" question="How do you go from what the market shows to an offering a buyer understands?" %}
@@ -122,10 +141,19 @@ The analysis followed four steps.
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> turning a benchmark into a concrete proposal that could be debated. Illustrative examples: they don't represent commercial proposals published by the consultancy.</figcaption>
 </figure>
+
 </section>
 
 <section id="decision" markdown="1">
-## What to do now and what not
+## Assessing opportunities before investing
+
+The analysis distinguished three types of decisions:
+
+- **Execute and measure:** reversible adjustments to how the value of services is communicated and presented.
+- **Validate:** positioning hypotheses, client needs and support models.
+- **Don’t decide yet:** structural investments or reskilling without enough evidence.
+
+The prioritization criteria considered the client’s documented need, access to decision-makers, available capabilities, differentiation, delivery feasibility and fit with business goals.
 
 <figure class="artifact" aria-labelledby="pc3-t">
 {% include artifact-head.html id="pc3" kind="concept" title="Decision framework by evidence and reversibility" question="Which moves are safe today, and which need more evidence?" %}
@@ -143,21 +171,33 @@ The analysis followed four steps.
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> keeping a market reading from turning straight into an investment. Conceptual prototype of the proposed framework.</figcaption>
 </figure>
+
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Outcome
+
+The study defined criteria to assess service opportunities and produced recommendations on positioning, how capabilities fit together and commercial validation.
+
+It also established what additional information was needed to move toward broader decisions, including data on client demand, delivery capacity, costs and commercial terms. The commercial hypotheses are not launched offerings or closed sales.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>A positioning and service model benchmark, an evidence matrix, a map of problems, capabilities and deliverables, and prioritized recommendations with go/no-go criteria.</p></li>
-<li>{% include status.html type="recommendation" %}<p>Present the offering by problem, deliverable and expected outcome, and prioritize reversible communication changes before creating practices.</p></li>
-<li>{% include status.html type="hypothesis" %}<p>That CX works as an entry point to other services. It needs testing with buyers.</p></li>
-<li>{% include status.html type="pending" %}<p>Commercial validation. Contracts, pipeline, costs and margins were not assessed.</p></li>
+<li>{% include status.html type="research" %}<p>Present the offering by problem, deliverable and expected outcome, and prioritize reversible communication changes before creating practices.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Hypothesis: that CX works as an entry point to other services. It needs testing with buyers.</li>
+<li>Commercial validation. Contracts, pipeline, costs and margins were not assessed.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-All sources were public and declarative: they show how firms present themselves, not what they sell or at what margin. That's why the main recommendation was **an order of decisions**: prioritize reversible initiatives that are cheap to validate, and leave for later what requires evidence this study didn't have.
+Market research can help identify opportunities, but it doesn’t replace validating a value proposition. In consulting, I think it is important to connect observed needs with an organization’s real ability to respond to them.
+
+The value of the study lay in building a decision framework to move forward on lower-risk opportunities and keep open the questions that still required evidence.
+
 </section>

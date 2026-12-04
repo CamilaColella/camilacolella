@@ -6,67 +6,96 @@ featured: true
 featured_order: 1
 permalink: /casos/sistema-escucha-b2b/
 short_title: "Sistema de escucha y feedback B2B"
-title: "Diseño de un sistema de escucha y gestión de feedback B2B"
+title: "De medir la satisfacción a diseñar un sistema de escucha B2B"
 description: Caso de CX y Service Design en una consultora B2B. Reencuadré un pedido de CSAT como sistema de escucha con blueprints AS-IS y TO-BE, instrumentos, taxonomía, reglas de derivación, automatizaciones y un piloto por validar.
-dek: "Una consultora tecnológica necesitaba conocer la satisfacción de sus clientes y anticipar riesgos en la relación. El pedido inicial era una encuesta CSAT. En las entrevistas con Operaciones y responsables de servicio vi que el feedback existía, pero llegaba fragmentado y sin nadie que lo registrara, clasificara y cerrara. Conduje la investigación y el diseño metodológico para reformular el alcance y diseñar un sistema de escucha con medición, trazabilidad, responsables y seguimiento."
-card: "Un pedido de encuesta de satisfacción terminó en un sistema de escucha de clientes: blueprints, instrumentos, reglas de derivación, responsables y automatizaciones. MVP diseñado; piloto pendiente."
+dek: "Una consultora tecnológica necesitaba conocer la satisfacción de sus clientes y disponer de información para mejorar la calidad de sus servicios. El pedido inicial era una encuesta CSAT. Antes de definir preguntas, escalas o herramientas, investigué cómo se construía la experiencia de los clientes, qué información estaba disponible y cómo circulaba dentro de la organización."
+card: "Diseño de un sistema de escucha de clientes que surgió de la reformulación de un pedido de medición de satisfacción. El proyecto integra investigación organizacional, service blueprinting, cocreación y diseño de procesos para convertir el feedback en información trazable y oportunidades de mejora."
 why: es el caso más completo de Service Design y CX, y muestra cómo paso de un diagnóstico a un modelo operativo con responsables.
 capabilities: [service-cx, research, facilitation, discovery]
-context: Consultora tecnológica B2B · proyecto interno de Operaciones
-role: "Investigación, diseño del servicio y facilitación de workshops"
+context: "Consultoría y servicios tecnológicos B2B · Dirección, Operaciones, responsables de servicio y áreas transversales"
+tags: [Service Design, CX Strategy, Voice of Customer, Strategic Research, Facilitation]
+period: "2026 · en curso"
+role: "Senior UX Researcher y facilitadora · discovery, investigación, diseño metodológico y diseño del proceso"
 methods:
   - { icon: interview, label: "Entrevistas semiestructuradas" }
   - { icon: affinity, label: "Affinity mapping" }
   - { icon: blueprint, label: "Service blueprint AS-IS y TO-BE" }
   - { icon: workshop, label: "Workshops" }
 status_type: delivered
-status_label: "Sistema y MVP diseñados · simulacro y piloto pendientes"
+status_label: "Sistema y MVP diseñados · próxima etapa: simulacro y piloto"
 summary:
   problem: La información sobre la satisfacción de los clientes existía, pero llegaba por conversaciones informales, en momentos distintos, sin criterio común ni responsable de cierre.
   decision: Si alcanzaba con una encuesta de CSAT o había que diseñar un circuito completo de escucha y gestión, y cómo implementarlo sin sobrecargar a los equipos.
   contribution: Investigué el circuito actual con líderes y referentes operativos, facilité workshops, diseñé la arquitectura de escucha, instrumentos, taxonomía, reglas de derivación, automatizaciones y el plan de MVP, simulacro y piloto.
   method: Entrevistas semiestructuradas y affinity mapping para entender el circuito; service blueprint AS-IS y TO-BE para hacerlo visible; workshops para acordar responsables.
-  outcome: "El sistema está diseñado y el MVP definido. Simulacro y piloto pendientes: todavía no hay resultados de satisfacción, cobertura ni retención medidos."
+  outcome: "Sistema de escucha diseñado y MVP definido a partir del reencuadre del pedido inicial. Próxima etapa: validación mediante simulacro y piloto."
 toc:
-  - { id: contexto, label: Contexto y problema }
-  - { id: decision, label: La decisión en juego }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: plan, label: Plan de investigación }
-  - { id: sintesis, label: De observaciones a patrones }
-  - { id: blueprint, label: Blueprint AS-IS y TO-BE }
-  - { id: arquitectura, label: Arquitectura de escucha }
-  - { id: instrumentos, label: Instrumentos }
-  - { id: gestion, label: Taxonomía y derivación }
-  - { id: automatizacion, label: Automatización y tableros }
-  - { id: implementacion, label: MVP, piloto y roadmap }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: decision, label: "Reformular el problema" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: abordaje, label: "Abordaje metodológico" }
+  - { id: plan, label: "Plan de investigación" }
+  - { id: sintesis, label: "De observaciones a patrones" }
+  - { id: hallazgos, label: "Principales hallazgos" }
+  - { id: blueprint, label: "Blueprint AS-IS y TO-BE" }
+  - { id: arquitectura, label: "Del hallazgo al diseño" }
+  - { id: instrumentos, label: "Instrumentos" }
+  - { id: gestion, label: "Taxonomía y derivación" }
+  - { id: automatizacion, label: "Automatización y tableros" }
+  - { id: implementacion, label: "MVP y modelo escalado" }
+  - { id: resultados, label: "Resultados y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [research-ops, laboratorio-cocreacion, back-office-validacion]
 og_image: /assets/og/es/sistema-escucha-b2b.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y problema
+## Contexto y desafío
 
-En una consultora que presta servicios a otras empresas, la relación con cada cliente se sostiene en proyectos largos, con varios equipos involucrados. Operaciones necesitaba saber cómo estaba esa relación para anticipar problemas, y el pedido inicial fue concreto: **implementar una encuesta de satisfacción (CSAT)**.
+Una consultora tecnológica necesitaba implementar un mecanismo para conocer la satisfacción de sus clientes y disponer de información que permitiera mejorar la calidad de sus servicios.
 
-La información, sin embargo, ya existía. Llegaba por conversaciones con líderes de cuenta, comentarios en reuniones de seguimiento o reclamos puntuales. El problema era que se producía en momentos distintos, con criterios distintos y sin un registro común ni alguien responsable de cerrarla.
+La iniciativa comenzó con un pedido concreto: **desarrollar una encuesta CSAT**. Antes de definir preguntas, escalas o herramientas de medición, era necesario comprender cómo se construía la experiencia de los clientes, qué información estaba disponible y cómo circulaba dentro de la organización.
+
+En un modelo de servicios B2B, la satisfacción depende de algo más que un producto o una interacción puntual. Se construye a lo largo de relaciones que involucran diferentes modalidades de servicio, interlocutores, equipos y momentos de contacto.
+
+El desafío consistía en diseñar un sistema que pudiera contemplar esa diversidad sin introducir una carga operativa que dificultara su adopción.
+
 </section>
 
 <section id="decision" markdown="1">
-## La decisión en juego
+## Reformular el problema
 
-<p class="pull">¿Alcanzaba con medir la satisfacción o hacía falta definir quién actúa ante cada señal?</p>
+La pregunta inicial estaba orientada a la medición:
 
-Con una encuesta sola, la organización iba a tener un número y nadie encargado de responder. Había que decidir **qué circuito de escucha necesitaba** y qué parte se podía implementar primero sin cargar de más a los equipos.
+<p class="pull">¿Cómo podemos conocer el nivel de satisfacción de nuestros clientes?</p>
+
+Durante el diagnóstico, la reformulé hacia una perspectiva más amplia:
+
+<p class="pull">¿Cómo podemos construir un sistema que permita comprender, registrar y gestionar la experiencia de los clientes de manera consistente, accionable y sostenible?</p>
+
+Este cambio sumó al instrumento de medición los procesos, responsabilidades y decisiones que debían sostenerlo.
+
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Planifiqué y conduje la investigación del circuito actual.</li><li>Sinteticé con affinity mapping y construí el blueprint AS-IS.</li><li>Diseñé y facilité workshops para acordar el TO-BE y los responsables.</li><li>Diseñé instrumentos, taxonomía, reglas de derivación y close-the-loop.</li><li>Especifiqué automatizaciones, vistas de seguimiento y el plan de MVP, simulacro y piloto.</li></ul></div>
-<div><h3>Alcance y responsabilidades</h3><ul><li>El diagnóstico y el diseño están hechos. La implementación y la medición están pendientes.</li><li>Los artefactos son reconstrucciones sin datos de clientes.</li></ul></div>
-</div>
+Conduje el abordaje de investigación y diseño metodológico junto con el equipo de cocreación, trabajando con líderes de Operaciones, responsables de servicio y referentes de distintas áreas.
+
+Mi intervención abarcó la reformulación del problema, el diseño y análisis de entrevistas, el mapeo de los procesos existentes, el diseño de instancias colaborativas y la definición progresiva del modelo de escucha.
+
+Durante el proyecto trabajé sobre dos dimensiones complementarias: comprender la experiencia del cliente y diseñar las condiciones organizacionales necesarias para que esa información pudiera convertirse en acciones.
+
+</section>
+
+<section id="abordaje" markdown="1">
+## Abordaje metodológico
+
+1. **Entender el sistema existente.** Entrevistas semiestructuradas con líderes de Operaciones y responsables de la relación con clientes.
+2. **Identificar patrones.** Análisis cualitativo de las entrevistas, agrupación de hallazgos e identificación de diferencias entre modalidades de servicio.
+3. **Mapear la experiencia y la operación.** Service blueprints AS-IS para comprender momentos de escucha, actores, canales y procesos internos.
+4. **Construir una visión compartida.** Diseño y facilitación de un laboratorio interdisciplinario de cocreación de dos horas.
+5. **Diseñar el sistema.** Definición de instrumentos, criterios de elegibilidad, responsabilidades, circuitos de feedback y roadmap.
+6. **Preparar la validación.** Diseño de un MVP acotado y planificación de un simulacro interno y un piloto con clientes.
 </section>
 
 <section id="plan" markdown="1">
@@ -122,6 +151,27 @@ Con una encuesta sola, la organización iba a tener un número y nadie encargado
 </figure>
 </section>
 
+<section id="hallazgos" markdown="1">
+## Principales hallazgos
+
+La investigación mostró que los equipos ya escuchaban a sus clientes: mantenían reuniones de seguimiento, conversaciones operativas y contactos comerciales. La dificultad estaba en la forma en que esa información era registrada, compartida e interpretada.
+
+<div class="table-scroll" role="region" aria-label="Hallazgos e implicancias" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Hallazgo</th><th scope="col">Implicancia</th></tr></thead>
+<tbody>
+<tr><th scope="row">La escucha existía, pero estaba distribuida entre diferentes canales.</th><td data-label="Implicancia">Era necesario sistematizar la información sin duplicar interacciones.</td></tr>
+<tr><th scope="row">La renovación de un servicio o la ausencia de reclamos se interpretaban como señales de satisfacción.</th><td data-label="Implicancia">Se requería incorporar evidencia directa de la percepción del cliente.</td></tr>
+<tr><th scope="row">El conocimiento de cada cuenta dependía de sus interlocutores habituales.</th><td data-label="Implicancia">La información debía ser accesible y trazable para otros responsables.</td></tr>
+<tr><th scope="row">Los referentes operativos y los decisores evaluaban aspectos diferentes del servicio.</th><td data-label="Implicancia">Los instrumentos debían considerar el tipo de interlocutor.</td></tr>
+<tr><th scope="row">Parte del feedback se resolvía informalmente, sin registro ni devolución sistemática.</th><td data-label="Implicancia">Era necesario diseñar un circuito de gestión y cierre.</td></tr>
+</tbody>
+</table>
+</div>
+
+Estos hallazgos desplazaron el foco desde la medición aislada hacia la construcción de una capacidad organizacional de escucha.
+</section>
+
 <section id="blueprint" markdown="1">
 ## Blueprint AS-IS y TO-BE
 
@@ -169,9 +219,19 @@ El blueprint hizo visible lo que pasaba detrás de la relación con el cliente. 
 </section>
 
 <section id="arquitectura" markdown="1">
-## Arquitectura de escucha
+## De los hallazgos al diseño del servicio
 
-Separé **dos tipos de escucha**, que responden preguntas distintas, y los conecté en un registro común.
+A partir del diagnóstico, diseñé un modelo que conectara los momentos de escucha con los procesos de gestión interna. La propuesta contempló:
+
+- una encuesta breve, con indicadores comparables y preguntas adaptadas al tipo de interlocutor;
+- criterios para definir cuándo y a quién consultar;
+- registro y clasificación de la información obtenida;
+- responsables diferenciados para la administración de la medición y la gestión del feedback;
+- circuitos de derivación y seguimiento;
+- un mecanismo de *close the loop* para dar continuidad a las situaciones identificadas;
+- criterios para visualizar resultados y detectar oportunidades de mejora.
+
+El sistema separa **dos tipos de escucha**, que responden preguntas distintas, y los conecta en un registro común.
 
 <figure class="artifact" aria-labelledby="e4-t">
 {% include artifact-head.html id="e4" kind="reconstruction" title="Escucha periódica y operativa: momentos y disparadores" question="¿Cuándo preguntar, a quién y con qué propósito?" %}
@@ -190,6 +250,7 @@ Separé **dos tipos de escucha**, que responden preguntas distintas, y los conec
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> evitar encuestar de más y que cada pregunta tuviera un uso definido. Reconstrucción: la estructura sigue la decisión de diseño; cadencias y umbrales quedan para validar en el piloto.</figcaption>
 </figure>
+
 </section>
 
 <section id="instrumentos" markdown="1">
@@ -340,7 +401,16 @@ Para que el sistema no dependiera de la memoria de las personas, especifiqué un
 </section>
 
 <section id="implementacion" markdown="1">
-## MVP, simulacro, piloto y roadmap
+## Diseñar para la adopción: MVP y modelo escalado
+
+Uno de los principales criterios del proyecto fue evitar que el sistema dependiera, desde su implementación inicial, de un registro manual permanente por parte de los equipos operativos.
+
+Un modelo más exhaustivo permitiría obtener información en distintos momentos de la relación con los clientes, pero su viabilidad dependía de la disponibilidad de los equipos, la actualización de los datos y la incorporación de nuevas responsabilidades. Por eso propuse una implementación progresiva, que diferencia el alcance del MVP de las funcionalidades y procesos que podrían incorporarse después.
+
+<div class="role-split">
+<div><h3>MVP · validar el funcionamiento básico</h3><p>Encuesta CSAT, identificación de interlocutores, gestión del feedback negativo y neutro, responsables definidos y seguimiento.</p></div>
+<div><h3>Modelo escalado · ampliar la capacidad de escucha</h3><p>Registro de feedback en reuniones existentes, mediciones por hitos, automatización y análisis longitudinal.</p></div>
+</div>
 
 <figure class="artifact" aria-labelledby="e9-t">
 {% include artifact-head.html id="e9" kind="reconstruction" title="Roadmap de implementación y estado de cada componente" question="¿Qué está hecho, qué está diseñado y qué falta validar?" %}
@@ -356,22 +426,34 @@ Para que el sistema no dependiera de la memoria de las personas, especifiqué un
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> acordar que la validación sería del circuito completo y no solo del envío de la encuesta: el simulacro prueba derivación, responsables y cierre antes de involucrar clientes.</figcaption>
 </figure>
+
 </section>
 
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultados y estado del proyecto
+
+El proyecto permitió construir un diagnóstico compartido sobre las prácticas de escucha existentes y definir un sistema que integra medición, gestión del feedback y mejora continua.
+
+Se avanzó en el diseño del MVP, los instrumentos de medición, la distribución de responsabilidades y el proceso operativo. La implementación está planificada para una etapa posterior de simulación y pilotaje. Los efectos sobre satisfacción, retención, calidad de servicio y eficiencia operativa todavía no fueron medidos.
 
 <ul class="outcomes">
-<li>{% include status.html type="observed" %}<p>Diagnóstico: el feedback existía, pero no tenía registro común, criterio de clasificación ni responsable de cierre.</p></li>
+<li>{% include status.html type="research" %}<p>Diagnóstico: el feedback existía, pero no tenía registro común, criterio de clasificación ni responsable de cierre.</p></li>
 <li>{% include status.html type="decision" %}<p>Reencuadre aceptado: el proyecto pasó de "implementar una encuesta" a diseñar un sistema de escucha con escucha periódica y operativa.</p></li>
 <li>{% include status.html type="delivered" %}<p>Blueprints AS-IS y TO-BE, instrumentos, taxonomía, matriz de derivación y responsables, especificación de automatización y vistas, y plan de simulacro y piloto.</p></li>
-<li>{% include status.html type="expected" %}<p>Detectar problemas antes de la renovación, cerrar el ciclo con los clientes y canalizar oportunidades comerciales.</p></li>
-<li>{% include status.html type="pending" %}<p>Simulacro y piloto. Todavía no se midió satisfacción, cobertura, tiempos de cierre ni efectos en retención.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>Impacto esperado: detectar problemas antes de la renovación, cerrar el ciclo con los clientes y canalizar oportunidades comerciales.</li>
+<li>Simulacro y piloto. Todavía no se midió satisfacción, cobertura, tiempos de cierre ni efectos en retención.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-El sistema está diseñado pero no probado en operación. El riesgo principal está en la **adopción del circuito**: que los responsables cierren los casos y que la escucha no se perciba como una carga extra. Por eso el plan empieza con un simulacro y un MVP acotado.
+Este proyecto muestra por qué considero que investigar una experiencia implica comprender también el sistema que la sostiene.
+
+Una encuesta puede generar información valiosa, pero no garantiza que una organización pueda interpretarla y actuar sobre ella. Diseñar las condiciones para que eso suceda fue tan importante como definir qué medir.
+
 </section>

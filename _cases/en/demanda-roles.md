@@ -1,64 +1,107 @@
 ---
 lang: en
 ref: demanda-roles
-order: 6
+order: 2
 featured: true
-featured_order: 6
+featured_order: 2
 permalink: /en/cases/ux-cx-role-demand/
-short_title: "Demand for UX, CX and Product capabilities"
-title: "Market research on UX, CX and Product capabilities"
+short_title: "Job demand and capabilities"
+title: "From job demand to an organizational capability strategy"
 description: "Market research case. Design of a study of UX, CX and Product job ads in Argentina and Latin America, with inclusion criteria, deduplication, title normalization, coding of responsibilities and limits of inference."
-dek: "A technology consultancy needed to understand which capabilities organizations look for, to guide its team and its offering. I designed an exploratory study of job ads from Argentina and Latin America and changed the unit of analysis from job titles to the responsibilities they describe. That revealed overlaps between profiles and set criteria for a second stage on the commercial offering."
-card: "I designed a study of job ads that separates the job title from the responsibilities it describes, so a consultancy could decide which capabilities to strengthen. It is exploratory: it doesn't estimate market size or trends."
+dek: "A technology consultancy needed to understand how design, research, experience and product roles were evolving. Overlapping responsibilities between disciplines and the variety of job titles made it impossible to read the market from titles alone. I designed a study to tell apart naming changes, real shifts in responsibilities and opportunities that justified organizational decisions."
+card: "Research on how the responsibilities and capabilities demanded in UX, CX and Product are evolving. The study combined job posting analysis, secondary research and benchmarking to inform decisions on positioning, capabilities and organizational development opportunities."
 capabilities: [research, strategy]
-context: Job market in Argentina and Latin America · input for a consultancy's offering decisions
-role: "Study design, coding and analysis"
+context: "Technology consulting and experience services · Argentina and Latin American markets"
+tags: [Market Research, Mixed Methods, Research Strategy, Data Analysis, Business Strategy]
+period: "2026"
+role: "Senior UX Researcher · end-to-end study design, analysis, methodological review and recommendations"
 methods:
   - { icon: desk, label: "Purposive sample of job ads" }
   - { icon: filter, label: "Deduplication and title normalization" }
   - { icon: coding, label: "Coding of responsibilities" }
-status_type: delivered
-status_label: Exploratory research completed
+status_type: research
+status_label: "Exploratory research at an advanced stage"
 summary:
   problem: UX, CX and Product titles aren't equivalent across companies. Reading demand by title led to wrong conclusions about which capabilities were sought.
   decision: Which capabilities to prioritize in the consultancy's offering and profiles, without confusing demand for staff with demand for services.
   contribution: I designed the study, defined markets, searches and criteria, built the taxonomy and the coding of responsibilities, analyzed the data and documented the limits of inference.
   method: Purposive sampling of public job ads, deduplication, title normalization and coding of responsibilities. Coding the ad's content, not just its title, reveals overlaps between roles.
-  outcome: An analytical dataset, a comparison of responsibilities and a reading of capabilities. It doesn't estimate market size or trend. Distributions will be published once verified against the original dataset.
+  outcome: "A functional reading of the capabilities in demand and recommendations to validate opportunities before making structural changes."
 toc:
-  - { id: context, label: Context and question }
-  - { id: role, label: My role and scope }
-  - { id: design, label: Study design }
-  - { id: selection, label: Selection and cleaning }
-  - { id: coding, label: Coding }
-  - { id: analysis, label: Analysis plan }
-  - { id: inference, label: Observation, interpretation and hypothesis }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: capabilities, label: "Capabilities and titles" }
+  - { id: design, label: "Study design" }
+  - { id: selection, label: "Processing" }
+  - { id: coding, label: "Coding" }
+  - { id: analysis, label: "Analysis plan" }
+  - { id: key-findings, label: "Findings" }
+  - { id: inference, label: "Revisiting inferences" }
+  - { id: results, label: "Outcome and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [portfolio-comercial, gobernanza-ia, research-ops]
 og_image: /assets/og/en/demanda-roles.png
 ---
 <section id="context" markdown="1">
-## Context and question
+## Context and challenge
 
-A technology and experience consultancy needed to decide which capabilities to strengthen and how to present its offering. One available source was job demand: which profiles organizations in the region are hiring.
+A technology consultancy needed to understand how roles related to design, research, experience and product were evolving.
 
-Reading it by title was misleading. "UX Designer", "Product Designer" or "CX Analyst" can describe very different jobs depending on the company. So the question was:
+The initial question aimed to identify emerging roles and assess possible needs for reskilling or expanding capabilities. The coexistence of different job titles and overlapping responsibilities between disciplines made it hard to read the market directly from professional titles.
 
-<p class="pull">What work do organizations need done, and how is it split across the profiles they advertise?</p>
+The challenge was to build evidence to distinguish between naming changes, shifts in responsibilities and opportunities that truly justified organizational decisions.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I set the questions, units of analysis and limits of inference.</li><li>I defined markets, search strategy and inclusion and exclusion criteria.</li><li>I built the title and function taxonomy and coded responsibilities.</li><li>I did the descriptive analysis and the report.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>The original dataset and report are not in this repository. Examples on this page are synthetic and don't represent real frequencies.</li><li>Volumes, distributions and cross-tabs will be added once verified.</li></ul></div>
+I designed and carried out a research approach that combined different information sources, units of analysis and classification criteria.
+
+The work included writing the research plan, defining collection criteria, analyzing job descriptions, reviewing results, building matrices and drafting strategic recommendations. An important part of my contribution was revisiting the limits of the inferences as the research progressed.
+
+Sample sizes and specific internal results are not published for confidentiality reasons. The examples on this page are synthetic and do not represent real frequencies.
+
+</section>
+
+<section id="capabilities" markdown="1">
+## First decision: research capabilities as well as titles
+
+During the initial exploration, I noticed that job titles did not always reveal the type of work being requested. Research responsibilities could appear in Product Design, Customer Experience or Product roles, and the same title could cover substantially different functions.
+
+So I reframed the analysis to distinguish between the declared professional family and the responsibilities identified in the job descriptions.
+
+<div class="table-scroll" role="region" aria-label="Example of functional coding" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Title</th><th scope="col">Responsibilities</th><th scope="col">Function</th></tr></thead>
+<tbody>
+<tr><th scope="row">Product Designer</th><td data-label="Responsibilities">Interviews, prototyping, usability</td><td data-label="Function">Product design</td></tr>
+<tr><th scope="row">CX Specialist</th><td data-label="Responsibilities">NPS, feedback, dashboards</td><td data-label="Function">CX Analytics</td></tr>
+<tr><th scope="row">DesignOps</th><td data-label="Responsibilities">Standards, training, processes</td><td data-label="Function">Operations</td></tr>
+<tr><th scope="row">Product Manager</th><td data-label="Responsibilities">Hypotheses, discovery, priorities</td><td data-label="Function">Product</td></tr>
+</tbody>
+</table>
 </div>
+
+<p class="note">Teaching examples based on the categories used. They do not correspond to individual postings in the dataset.</p>
 </section>
 
 <section id="design" markdown="1">
 ## Study design
+
+The approach combined four complementary lines of research. Each source was analyzed in terms of which questions it could answer and which claims could not be derived from it.
+
+<div class="table-scroll" role="region" aria-label="Lines of research" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Line</th><th scope="col">Unit of analysis</th><th scope="col">Purpose</th></tr></thead>
+<tbody>
+<tr><th scope="row">Industry context</th><td data-label="Unit of analysis">Studies and reports</td><td data-label="Purpose">Understand market trends and conditions.</td></tr>
+<tr><th scope="row">Labor demand</th><td data-label="Unit of analysis">Job postings</td><td data-label="Purpose">Identify requested responsibilities and skills.</td></tr>
+<tr><th scope="row">Competitive benchmark</th><td data-label="Unit of analysis">Organizations and published services</td><td data-label="Purpose">Analyze how capabilities and value propositions are communicated.</td></tr>
+<tr><th scope="row">Commercial demand</th><td data-label="Unit of analysis">Documented cases and buying processes</td><td data-label="Purpose">Explore signals of service procurement.</td></tr>
+</tbody>
+</table>
+</div>
 
 <figure class="artifact" aria-labelledby="m1-t">
 {% include artifact-head.html id="m1" kind="reconstruction" title="Questions, units of analysis and limits" question="What would be observed, with which unit, and what couldn't be concluded?" %}
@@ -76,10 +119,13 @@ Reading it by title was misleading. "UX Designer", "Product Designer" or "CX Ana
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> writing down, before collecting, which questions the study could answer and which it couldn't. Reconstruction of the research plan.</figcaption>
 </figure>
+
 </section>
 
 <section id="selection" markdown="1">
-## Selection and cleaning
+## Processing the information
+
+Postings went through a pipeline of retrieval, normalization, deduplication, selection, coding, audit and synthesis.
 
 <figure class="artifact" aria-labelledby="m2-t">
 {% include artifact-head.html id="m2" kind="reconstruction" title="Job ad selection pipeline" question="How do you go from search results to a dataset you can analyze?" %}
@@ -105,6 +151,7 @@ Reading it by title was misleading. "UX Designer", "Product Designer" or "CX Ana
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> making every ad in the dataset unique and comparable. Reconstruction of the procedure; internal volumes per stage are omitted.</figcaption>
 </figure>
+
 </section>
 
 <section id="coding" markdown="1">
@@ -175,8 +222,24 @@ To do that, I separated **the title family from the predominant function**. The 
 </figure>
 </section>
 
+<section id="key-findings" markdown="1">
+## Key findings
+
+**Responsibilities go beyond professional titles.** Research, design, strategy and experience skills could be spread across different role families. This called into question using titles alone as an indicator of the capabilities in demand.
+
+**Generalist profiles are significant.** Within the samples analyzed, Product Design and UX/UI accounted for a large share of postings, and research also appeared as a capability built into other roles. That is why its visibility as a job specialty and its presence as a responsibility had to be analyzed separately.
+
+**Customer Experience shows significant functional diversity.** Roles labeled CX included responsibilities in measurement, customer support, process improvement, service design and product strategy, so analyzing them required looking at the actual functions behind each title.
+
+**Labor demand and commercial demand answer different questions.** A job posting shows which capabilities an organization wants to bring in, but it doesn’t show an intention to buy those same capabilities as an external service. This distinction was key to avoid translating labor trends directly into commercial investment recommendations.
+</section>
+
 <section id="inference" markdown="1">
-## Observation, interpretation and hypothesis
+## Revisiting my own inferences
+
+During the research I found situations where the initial categories could lead to overly broad interpretations. For example, a mention of usability in a job description did not necessarily mean the role included direct research with participants.
+
+Revising the coding criteria made it possible to separate broad textual indicators from more specific research responsibilities. Sample limitations, ambiguous cases and differences between collection strategies were also reviewed. The synthesis separates three levels of evidence: observed data, interpretation and hypothesis to validate.
 
 <figure class="artifact" aria-labelledby="m5-t">
 {% include artifact-head.html id="m5" kind="reconstruction" title="Inference matrix" question="What was observed, what can be interpreted and what needs other evidence?" %}
@@ -194,20 +257,34 @@ To do that, I separated **the title family from the predominant function**. The 
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> avoiding turning frequencies from a purposive sample into market size or trend, and moving the commercial question into a <a href="/en/cases/service-portfolio-strategy/">dedicated study</a>.</figcaption>
 </figure>
+
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Outcome
+
+The research provided a knowledge base to analyze professional capabilities from a functional and contextual perspective.
+
+The recommendations aimed to preserve existing specialties, assess how they matched market needs and validate opportunities before making structural changes. The study also defined new questions about internal capabilities, staffing, commercial demand and project results.
+
+The second stage of this initiative is presented in [Turning market research into a service strategy](/en/cases/service-portfolio-strategy/).
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Research plan and selection criteria, a dataset of ads with functional classification, title and responsibility matrices, and a report of findings and limits of inference.</p></li>
-<li>{% include status.html type="observed" %}<p>In the sample, research is spread across other profiles and CX groups heterogeneous functions: the title alone doesn't explain the role.</p></li>
-<li>{% include status.html type="pending" %}<p>Volumes, distributions and comparisons between markets will be published once verified against the original dataset.</p></li>
+<li>{% include status.html type="research" %}<p>In the sample, research is spread across other profiles and CX groups heterogeneous functions: the title alone doesn't explain the role.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Volumes, distributions and comparisons between markets will be published once verified against the original dataset.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-Job ads express what an organization says it's looking for, not the work that ends up being done. The sample is purposive and can't estimate prevalence or trends. Within those limits, the study made it possible to compare **capabilities rather than titles**, and to separate demand for staff from demand for services, which needed a different study.
+This project let me go deeper into the value of research as a tool to guide organizational decisions. I think it is especially important to distinguish between a market signal, an interpretation and a decision that requires additional evidence.
+
+The quality of a study depends less on the amount of information gathered than on building relevant categories, reviewing their limitations and avoiding conclusions that go beyond what the data can support. Job postings express what an organization says it is looking for, not the work actually done, and a purposive sample cannot estimate prevalence.
+
 </section>

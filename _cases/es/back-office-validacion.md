@@ -4,13 +4,15 @@ ref: back-office-validacion
 order: 12
 featured: false
 permalink: /casos/back-office-validacion/
-short_title: "Procesos internos de validación"
-title: "Diseño de procesos y herramientas internas para la validación de usuarios"
+short_title: "Herramientas internas de validación"
+title: "Diseñar herramientas internas desde la comprensión del trabajo operativo"
 description: Caso de diseño de interacción y procesos en una fintech. Contribuí al diseño de un back office para validadores y a los flujos de revisión manual, estados y excepciones, junto a IT y Producto.
-dek: "En una etapa temprana de mi carrera en fintech participé, junto a Producto e IT, en el diseño de herramientas internas para la revisión manual de solicitudes de alta. Mi experiencia previa en la operación me permitió aportar conocimiento directo sobre las necesidades de los validadores, los flujos, las excepciones y los puntos de contacto con las personas usuarias."
-card: "Participé, junto a IT y Producto, en el diseño de la herramienta interna y los flujos de revisión manual del alta: estados, transiciones y excepciones de cada solicitud."
+dek: "Antes de especializarme en UX Research trabajé en la operación de productos financieros digitales. Cuando una solicitud de alta requiere evaluación manual, la experiencia de las personas depende tanto de las interfaces que usan como de las herramientas y procedimientos con los que trabajan los equipos internos. Participé en el desarrollo de procesos y herramientas para organizar esas tareas."
+card: "Participación en el diseño de un back office para la validación manual de solicitudes de onboarding, incorporando el conocimiento del trabajo operativo a la definición de procesos y herramientas internas."
 capabilities: [service-cx]
-context: Fintech · operación de onboarding
+context: "Fintech · colaboración con Operaciones, Tecnología y Producto"
+tags: [Internal Tools, Process Design, Fintech, Operations, Product Collaboration]
+period: "2022"
 role: Onboarding Analyst · diseño colaborativo con IT y Producto
 methods:
   - { icon: map, label: "Mapeo del proceso operativo" }
@@ -23,36 +25,37 @@ summary:
   decision: Cómo organizar el recorrido de una solicitud, sus estados y sus excepciones para que el equipo pudiera revisarla sin perder trazabilidad.
   contribution: Participé en el diseño y desarrollo del back office para validadores y en el diseño y planificación de los flujos de validación manual, en colaboración con IT, Producto y Soporte.
   method: Mapeo del proceso operativo, user flows, definición de estados y transiciones, y casos de excepción. Mi experiencia previa como agente de onboarding aportó conocimiento directo de la tarea.
-  outcome: Herramienta y flujos diseñados en conjunto con IT y Producto. No hay métricas documentadas de productividad o errores, por lo que no se declaran.
+  outcome: "Herramienta interna y flujos de validación manual diseñados junto con Tecnología y Producto."
 toc:
-  - { id: contexto, label: Contexto operativo }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: flujo, label: Flujo de revisión manual }
-  - { id: estados, label: Estados y transiciones }
-  - { id: excepciones, label: Casos alternativos }
-  - { id: interfaz, label: Arquitectura e interfaz }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: flujo, label: "Flujo de revisión manual" }
+  - { id: estados, label: "Estados y transiciones" }
+  - { id: excepciones, label: "Casos alternativos" }
+  - { id: interfaz, label: "Arquitectura e interfaz" }
+  - { id: perspectiva, label: "Una perspectiva propia" }
+  - { id: resultados, label: "Resultado y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [onboarding-fintech, sistema-escucha-b2b, research-ops]
 og_image: /assets/og/es/back-office-validacion.png
 ---
 <section id="contexto" markdown="1">
-## Contexto operativo
+## Contexto y desafío
 
-En un alta digital, la mayoría de las validaciones se resuelve de forma automática. Las que no, quedan en manos de un equipo que revisa documentación y datos, decide si la solicitud avanza y, si falta algo, se lo pide a la persona.
+Antes de especializarme en UX Research, trabajé en la operación de productos financieros digitales. Esta experiencia me permitió conocer de cerca los procesos que sostienen la incorporación de usuarios, en particular las tareas vinculadas con la revisión de solicitudes y la validación de información.
 
-Ese trabajo depende de dos cosas que el usuario final nunca ve: un **proceso claro** (qué se revisa, en qué orden, qué hacer ante cada situación) y una **herramienta** que lo soporte sin obligar a recordar reglas o buscar información en varios lugares.
+Cuando determinadas solicitudes requieren una evaluación manual, la experiencia de las personas depende tanto de las interfaces que utilizan como de las herramientas y procedimientos con los que trabajan los equipos internos. En este contexto, participé en el desarrollo de procesos y herramientas que permitieran organizar esas tareas.
 
-Antes de este rol trabajé como agente de onboarding en otra fintech, validando usuarios y pidiendo información complementaria. Conocer la tarea desde adentro me ayudó a anticipar dónde se trababa la revisión.
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Participé en el desarrollo y diseño del back office para validadores, junto a IT y Producto.</li><li>Diseñé y planifiqué flujos y procesos de validación manual.</li><li>Colaboré con Soporte en los casos que requerían contacto con la persona usuaria.</li></ul></div>
-<div><h3>Alcance y responsabilidades</h3><ul><li>Fue un rol de tres meses, en 2022, en el inicio de mi carrera.</li><li>No hubo un estudio formal de usabilidad. Los flujos y wireframes de esta página son reconstrucciones ilustrativas con datos ficticios.</li></ul></div>
-</div>
+Desde mi experiencia en onboarding, colaboré con los equipos de Tecnología y Producto en el desarrollo de un back office para la gestión de solicitudes de validación. Mi conocimiento de la operación me permitió aportar información sobre las necesidades de los colaboradores, las situaciones que debían resolver y las particularidades de los procesos de revisión manual. También participé en la definición de los flujos de trabajo asociados a esas tareas.
+
+<h3>Alcance</h3>
+<ul><li>Fue un rol de tres meses, en 2022, en el inicio de mi carrera. No es una investigación formal de UX ni un proyecto liderado desde una posición senior.</li><li>Los flujos y wireframes de esta página son reconstrucciones ilustrativas con datos ficticios: no reproducen reglas internas de validación, controles ni pantallas originales.</li></ul>
+
 </section>
 
 <section id="flujo" markdown="1">
@@ -180,19 +183,34 @@ La herramienta debía responder a la tarea: encontrar el próximo caso, tener a 
 </figure>
 </section>
 
+<section id="perspectiva" markdown="1">
+## Una perspectiva que incorporé a mi práctica
+
+El contacto con las operaciones me permitió comprender que las necesidades de las personas que trabajan dentro de una organización también forman parte de la experiencia de un producto. Las herramientas internas, la distribución de responsabilidades y la organización de los procesos pueden incidir en la calidad del servicio que reciben los usuarios finales.
+
+Esta experiencia despertó mi interés por el diseño de productos y por la comprensión de los procesos que sostienen su funcionamiento.
+</section>
+
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultado y alcance
+
+Participé en el desarrollo de una herramienta interna y en el diseño de flujos de validación manual junto con los equipos responsables de su implementación. La experiencia fue una primera aproximación al diseño de procesos desde el conocimiento directo de las necesidades operativas.
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Contribución al diseño y desarrollo del back office y a la planificación de los flujos de validación manual, junto a IT, Producto y Soporte.</p></li>
-<li>{% include status.html type="pending" %}<p>No hay métricas documentadas de productividad, tiempos de revisión o errores, por lo que no se declaran resultados cuantitativos.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>No hay métricas documentadas de productividad, tiempos de revisión o errores, por lo que no se declaran resultados cuantitativos.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-Es un caso temprano y de alcance acotado. Lo incluyo porque ahí empecé a mirar el proceso interno que hay **detrás de lo que ve el usuario**, algo que después usé en la investigación de onboarding y en Service Design.
+Mi recorrido por la operación sigue influyendo en mi manera de abordar la investigación. Cuando analizo una experiencia, me interesa comprender lo que ocurre frente a la interfaz y también los procesos, decisiones y herramientas que hacen posible esa interacción. Esta perspectiva evolucionó después hacia mi práctica de UX Research y Service Design.
 
 Hoy sumaría una validación con validadores sobre prototipos y un registro de tiempos por estado para medir dónde se acumulan las solicitudes.
+
 </section>

@@ -3,69 +3,75 @@ lang: es
 ref: workshop-ejecutivo-ia
 order: 8
 featured: false
-featured_order: 4
 permalink: /casos/workshop-ejecutivo-ia/
-short_title: "Facilitación ejecutiva sobre adopción de IA"
-title: "Investigación y facilitación ejecutiva para explorar oportunidades de adopción de IA"
+short_title: "Cocreación con líderes de tecnología"
+title: "Diseñar una experiencia de cocreación para líderes de tecnología"
 description: Caso de facilitación estratégica e investigación. Desk research sobre tensiones ejecutivas, diseño de un workshop con líderes de tecnología, análisis temático de su producción y traducción de barreras de adopción de IA en oportunidades de servicio.
-dek: "Participé en el diseño de una experiencia de cocreación con 20 líderes de tecnología y producto sobre los desafíos de adoptar IA. Mi trabajo integró investigación de audiencia, diseño de contenidos y dinámicas, cofacilitación y análisis temático. El desafío era sostener una conversación relevante para perfiles ejecutivos e identificar oportunidades de acompañamiento sin condicionar las respuestas a una solución comercial."
-card: "Investigué a la audiencia y diseñé el contenido y las dinámicas de un workshop con 20 líderes. El análisis de lo producido en sala dio cinco hipótesis de servicio y abrió una investigación sobre gobernanza de IA."
+dek: "Una consultora y una compañía tecnológica buscaban generar un espacio de intercambio con líderes de distintas industrias para comprender sus desafíos frente a la transformación tecnológica. El encuentro tenía que ofrecer una experiencia relevante a los participantes y, al mismo tiempo, generar conocimiento para identificar necesidades y oportunidades de acompañamiento."
+card: "Diseño de una experiencia de cocreación con perfiles ejecutivos para comprender los desafíos organizacionales asociados a la adopción de inteligencia artificial. La iniciativa integró investigación previa, facilitación estratégica y análisis de oportunidades de servicio."
 why: muestra el proceso completo de una facilitación estratégica, desde la investigación previa hasta la aplicación comercial, con límites de inferencia explícitos.
 capabilities: [facilitation, discovery]
-context: Encuentro B2B con 20 líderes de tecnología y producto de distintas industrias, organizado junto a un proveedor tecnológico
-role: "Investigación de audiencia, diseño de contenido y dinámicas, cofacilitación y síntesis"
+context: "Tecnología y consultoría B2B · 20 líderes de tecnología, producto y negocio de distintas organizaciones"
+tags: [Strategic Facilitation, Audience Research, Co-creation, AI Adoption, Business Discovery]
+period: "2026"
+role: "UX Researcher y facilitadora · investigación de audiencia, diseño metodológico, cofacilitación y análisis"
 methods:
   - { icon: desk, label: "Desk research" }
   - { icon: workshop, label: "Dinámicas de baja exposición" }
   - { icon: coding, label: "Análisis temático" }
-status_type: recommendation
-status_label: Análisis completado · oportunidades por validar
+status_type: research
+status_label: "Workshop realizado e investigación analizada"
 summary:
   problem: Las conversaciones sobre IA con ejecutivos suelen quedarse en herramientas. El encuentro necesitaba que los participantes formularan sus propios problemas sin sentirse expuestos frente a competidores.
   decision: Qué propuesta de acompañamiento ofrecer después del encuentro y cómo diseñar futuras experiencias de cocreación con perfiles ejecutivos.
   contribution: Hice la investigación que adaptó los hallazgos sobre necesidades, preocupaciones, tipo de comunicación y tendencias de IA al público, y la traduje en el contenido del workshop, la presentación y las dinámicas. Participé en la facilitación y en la síntesis para el informe final.
   method: Desk research para anticipar tensiones, dinámicas de baja exposición para producir evidencia en vivo y análisis temático comparando acciones grupales e individuales.
-  outcome: Lectura exploratoria de barreras de adopción y cinco tipos de acompañamiento como hipótesis de servicio. Motivó una investigación sobre gobernanza de IA. No hay conversiones comerciales verificadas.
+  outcome: "Cinco desafíos de adopción de IA identificados con 20 líderes. Dieron origen a una investigación sobre gobernanza de IA."
 toc:
-  - { id: contexto, label: Contexto y objetivos }
-  - { id: rol, label: Mi rol y el del equipo }
-  - { id: desk, label: Desk research previo }
-  - { id: diseno, label: Diseño metodológico }
-  - { id: dinamicas, label: Dinámicas en sala }
-  - { id: analisis, label: Análisis temático }
-  - { id: hallazgos, label: Hallazgos y nivel de evidencia }
-  - { id: oportunidades, label: De hallazgos a servicios }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: desk, label: "Investigación previa" }
+  - { id: diseno, label: "Diseño de la experiencia" }
+  - { id: dinamicas, label: "Dinámicas en sala" }
+  - { id: analisis, label: "Análisis de los resultados" }
+  - { id: hallazgos, label: "Problemas priorizados" }
+  - { id: oportunidades, label: "Nuevas oportunidades" }
+  - { id: resultados, label: "Resultados y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [gobernanza-ia, rediseno-workshop-tecnico, laboratorio-cocreacion]
 og_image: /assets/og/es/workshop-ejecutivo-ia.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y objetivos
+## Contexto y desafío
 
-El laboratorio de cocreación de la consultora organizó, junto a un proveedor tecnológico, un workshop presencial con 20 líderes de tecnología y producto de organizaciones de distintas industrias. El tema era la adopción de inteligencia artificial.
+En el marco de una iniciativa conjunta entre una consultora y una compañía tecnológica, se buscaba generar un espacio de intercambio con líderes de distintas industrias para comprender sus desafíos frente a la transformación tecnológica.
 
-El encuentro tenía **dos objetivos que podían chocar**:
+El encuentro debía ofrecer una experiencia relevante para los participantes y, al mismo tiempo, generar conocimiento que permitiera identificar necesidades y oportunidades de acompañamiento.
 
-- **Interno:** mejorar la capacidad de diseñar workshops que demuestren el valor de la cocreación.
-- **Comercial:** identificar intereses, madurez y necesidades de acompañamiento de los participantes.
+Trabajar con perfiles ejecutivos planteaba un desafío particular. La dinámica debía contemplar restricciones de tiempo, diferencias entre contextos organizacionales y la sensibilidad asociada a compartir problemas internos frente a representantes de otras empresas.
 
-Si la sesión se sentía como una presentación comercial, no se cumplía ninguno. Tenía que servirles a los asistentes y, al mismo tiempo, darle información útil a la consultora.
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y el del equipo
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Hice la investigación sobre necesidades, preocupaciones, estilos de comunicación y tendencias de IA de líderes en Argentina y Latinoamérica.</li><li>Adapté esos hallazgos al público: definí el contenido, la presentación y las dinámicas del workshop, con preguntas disparadoras y recomendaciones para la facilitación.</li><li>Participé en la facilitación presencial.</li><li>Analicé la producción del workshop y armé la síntesis para el informe final.</li></ul></div>
-<div><h3>Trabajo colectivo</h3><ul><li>La facilitación y la producción del encuentro fueron trabajo compartido con el equipo del laboratorio.</li><li>La relación con el proveedor tecnológico y el seguimiento comercial estuvieron a cargo de otras áreas.</li></ul></div>
-</div>
+Participé en la investigación previa de la audiencia, el diseño metodológico del encuentro, su facilitación y el análisis posterior de los resultados.
+
+Mi trabajo estuvo orientado a construir una experiencia que permitiera explorar problemas reales sin dirigir la conversación hacia una solución tecnológica o comercial predefinida.
+
+<h3>Trabajo colectivo</h3>
+<ul><li>La facilitación y la producción del encuentro fueron trabajo compartido con el equipo del laboratorio.</li><li>La relación con la compañía tecnológica y el seguimiento comercial estuvieron a cargo de otras áreas.</li></ul>
+
 </section>
 
 <section id="desk" markdown="1">
-## Desk research previo
+## Investigación previa
 
-Antes de diseñar consignas, revisé reportes públicos de consultoras y organismos (2023 a 2025) para entender qué tensiones atravesaban a líderes de la región. Buscaba **anticipar qué temas podían abrir conversación y cuáles exponían a los participantes**.
+Desarrollé un desk research sobre las principales tensiones que atravesaban los líderes de tecnología y negocio en Argentina y Latinoamérica. El análisis integró estudios sectoriales, tendencias de transformación digital y referencias sobre modernización tecnológica, seguridad, talento, eficiencia y adopción de nuevas tecnologías.
+
+A partir de estos insumos, identifiqué los temas relevantes y construí preguntas disparadoras para orientar la conversación.
+
+La investigación previa cumplió dos funciones: contextualizar las posibles necesidades de los participantes y darle al equipo facilitador criterios para profundizar en los temas que surgieran durante el encuentro.
 
 <figure class="artifact" aria-labelledby="w1-t">
 {% include artifact-head.html id="w1" kind="reconstruction" title="Ocho tensiones ejecutivas y su uso en el diseño" question="¿Qué tensiones compartían los líderes y cuáles convenía usar como punto de partida?" %}
@@ -89,13 +95,12 @@ Antes de diseñar consignas, revisé reportes públicos de consultoras y organis
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> elegir como punto de partida los dolores compartidos que no exponen ventajas competitivas, y dejar que los temas vinculados con la oferta del proveedor surgieran de los participantes. Reconstrucción del documento de desk research; se omiten las cifras citadas de terceros.</figcaption>
 </figure>
 
-También aparecieron tres patrones que definieron el tono de la sesión: **urgencia simultánea** (varias transformaciones a la vez, sin capacidad para ordenarlas), **brecha entre decisión e implementación** y la **adaptación constante** como rasgo de la región.
 </section>
 
 <section id="diseno" markdown="1">
-## Diseño metodológico
+## Diseño de la experiencia
 
-Tres decisiones de diseño respondieron a la audiencia: poco tiempo, alta exposición a eventos comerciales y posible presencia de competidores en la misma mesa.
+El workshop combinó instancias de intercambio, exploración individual, trabajo grupal y convergencia. El abordaje buscaba facilitar una transición desde preocupaciones generales hacia la identificación de problemas específicos, sus posibles causas y las acciones necesarias para abordarlos.
 
 <figure class="artifact" aria-labelledby="w2-t">
 {% include artifact-head.html id="w2" kind="reconstruction" title="Agenda metodológica y protocolo de la sesión" question="¿Cómo conseguir conversación honesta entre ejecutivos que pueden competir entre sí?" %}
@@ -120,6 +125,7 @@ Tres decisiones de diseño respondieron a la audiencia: poco tiempo, alta exposi
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que los participantes compartieran problemas reales sin revelar información sensible. Reconstrucción: las consignas citadas provienen del banco de preguntas diseñado; el protocolo resume las recomendaciones al equipo facilitador.</figcaption>
 </figure>
+
 </section>
 
 <section id="dinamicas" markdown="1">
@@ -170,9 +176,19 @@ La sesión empezó con un pulso en vivo con votación, para nivelar al grupo, y 
 </section>
 
 <section id="analisis" markdown="1">
-## Análisis temático
+## Análisis de los resultados
 
-Después del encuentro analicé tres fuentes: el pulso en vivo, las acciones grupales y las acciones individuales. Codifiqué cada acción por tema, agrupé patrones y los comparé entre equipos y entre niveles.
+Participaron 20 líderes, organizados en 5 grupos de trabajo, que registraron 25 acciones grupales además de sus acciones individuales. Son registros del workshop, no iniciativas implementadas.
+
+La síntesis posterior permitió identificar una serie de desafíos relacionados con la adopción de inteligencia artificial:
+
+- **Definición de valor:** dificultad para identificar casos de uso relevantes y establecer qué problema resolver antes de seleccionar una solución.
+- **Gobernanza:** necesidad de definir responsables, criterios de decisión y estructuras que permitan coordinar iniciativas.
+- **Adopción organizacional:** desafíos asociados a capacidades internas, comunicación, capacitación y transformación de las prácticas de trabajo.
+- **Seguridad y confianza:** preocupaciones vinculadas con accesos, cumplimiento, protección de información y confiabilidad de los resultados.
+- **Medición del retorno:** necesidad de conectar las inversiones en IA con objetivos de negocio y criterios de evaluación.
+
+Una observación particularmente relevante fue la escasa presencia explícita de las necesidades de los usuarios finales al discutir iniciativas de IA. Esto abrió una línea de reflexión sobre el rol que podían tener la investigación, el discovery y el diseño de servicios en la definición de soluciones tecnológicas.
 
 <figure class="artifact" aria-labelledby="w4-t">
 {% include artifact-head.html id="w4" kind="reconstruction" title="De la producción del workshop a la propuesta" question="¿Cómo se transformó lo producido en sala en hipótesis de servicio?" %}
@@ -214,12 +230,26 @@ Después del encuentro analicé tres fuentes: el pulso en vivo, las acciones gru
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> comparar los dos niveles y ver qué temas necesitaban acompañamiento de la organización. Reconstrucción con ejemplos representativos; no se publican las cantidades de acciones.</figcaption>
 </figure>
+
 </section>
 
 <section id="hallazgos" markdown="1">
-## Hallazgos y nivel de evidencia
+## Principales problemas priorizados
 
-La oportunidad principal estaba en **acompañar a las organizaciones en el paso de la experimentación a una adopción gobernada y medible**.
+Cada grupo eligió un problema para trabajar en profundidad:
+
+<div class="table-scroll" role="region" aria-label="Problemas priorizados por los grupos" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Problema priorizado</th><th scope="col">Grupos</th></tr></thead>
+<tbody>
+<tr><th scope="row">Definir dónde genera valor la IA</th><td data-label="Grupos">3 de 5</td></tr>
+<tr><th scope="row">Justificar el retorno de inversión</th><td data-label="Grupos">1 de 5</td></tr>
+<tr><th scope="row">Seguridad y cumplimiento</th><td data-label="Grupos">1 de 5</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="note"><strong>Unidad de análisis:</strong> grupos del workshop. No representa la distribución de necesidades del mercado.</p>
 
 <figure class="artifact" aria-labelledby="w5-t">
 {% include artifact-head.html id="w5" kind="reconstruction" title="Patrones y alcance de cada afirmación" question="¿Qué se puede afirmar a partir de un workshop y qué no?" %}
@@ -242,10 +272,15 @@ La oportunidad principal estaba en **acompañar a las organizaciones en el paso 
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> separar lo observado en sala de lo interpretado en el análisis, y evitar presentar como tendencia lo que surgió en un solo encuentro.</figcaption>
 </figure>
+
 </section>
 
 <section id="oportunidades" markdown="1">
-## De hallazgos a servicios
+## De los hallazgos a nuevas oportunidades
+
+Los resultados permitieron formular hipótesis de acompañamiento vinculadas con la evaluación de casos de uso, la gobernanza de IA, la adopción interna, la gestión de riesgos y la definición de valor.
+
+También dieron origen a una [segunda investigación estratégica](/casos/gobernanza-ia/), orientada a comprender cómo organizaciones con experiencias avanzadas de adopción estaban estructurando sus modelos de gobernanza.
 
 <figure class="artifact" aria-labelledby="w6-t">
 {% include artifact-head.html id="w6" kind="reconstruction" title="Mapa de oportunidades de acompañamiento" question="¿Qué tipo de servicio respondería a las necesidades detectadas y qué faltaba validar?" %}
@@ -265,6 +300,7 @@ La oportunidad principal estaba en **acompañar a las organizaciones en el paso 
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> proponer que el laboratorio se posicione en la instancia previa a la implementación: ordenar problemas, alinear actores, priorizar casos de uso y construir un roadmap entre áreas.</figcaption>
 </figure>
+
 </section>
 
 <section id="resultados" markdown="1">
@@ -272,16 +308,22 @@ La oportunidad principal estaba en **acompañar a las organizaciones en el paso 
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Desk research con tensiones, preguntas disparadoras y protocolo; síntesis del pulso en vivo; análisis de dinámicas grupales e individuales; informe con patrones y oportunidades.</p></li>
-<li>{% include status.html type="recommendation" %}<p>Evitar una propuesta genérica de implementación de IA y estructurar conversaciones y servicios alrededor de los problemas de adopción detectados.</p></li>
+<li>{% include status.html type="research" %}<p>Evitar una propuesta genérica de implementación de IA y estructurar conversaciones y servicios alrededor de los problemas de adopción detectados.</p></li>
 <li>{% include status.html type="decision" %}<p>La síntesis motivó una investigación específica sobre gobernanza de IA, presentada como <a href="/casos/gobernanza-ia/">caso propio</a>.</p></li>
-<li>{% include status.html type="pending" %}<p>No se verificaron leads convertidos, ventas ni adopción efectiva de las propuestas.</p></li>
+</ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>No se verificaron leads convertidos, ventas ni adopción efectiva de las propuestas.</li>
 </ul>
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
+
+La facilitación de espacios ejecutivos requiere diseñar tanto la conversación como las condiciones necesarias para que esa conversación produzca conocimiento.
+
+En este proyecto, la investigación previa permitió construir un encuadre relevante, y la dinámica colaborativa hizo posible explorar las necesidades desde la perspectiva de quienes debían tomar decisiones. La oportunidad estuvo en conectar ambas fuentes de información sin convertir el workshop en una instancia de validación comercial dirigida.
 
 Un workshop da mucha información, pero sesgada: participan quienes aceptaron la invitación, en un contexto organizado por proveedores. Por eso el análisis se presentó como lectura exploratoria y no como diagnóstico del mercado.
 
-Para la parte comercial, funcionó mejor que cada participante formulara su propio problema que presentarle una solución.
 </section>

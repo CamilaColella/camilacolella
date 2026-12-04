@@ -1,64 +1,71 @@
 ---
 lang: es
 ref: rediseno-workshop-tecnico
-order: 11
+order: 10
 featured: false
 permalink: /casos/rediseno-workshop-tecnico/
-short_title: "Cocreación con equipos técnicos"
-title: "Adaptación de una metodología de cocreación a equipos técnicos y operativos"
+short_title: "Workshop para una audiencia técnica"
+title: "Rediseñar un workshop para una audiencia técnica"
 description: Caso de facilitación y gestión del cambio. Tras una primera sesión que la audiencia técnica leyó como abstracta, rediseñé encuadre, lenguaje y dinámicas hacia una mesa de dependencias, riesgos y capacidad con outputs operativos.
-dek: "Una propuesta de alineamiento para una entidad financiera no lograba mostrar su valor a equipos de infraestructura, seguridad y operación. Analicé la distancia entre los objetivos de la iniciativa y cómo la había interpretado la audiencia, y reformulé el encuadre, el lenguaje y las dinámicas para trabajar sobre dependencias, riesgos y entregables de seguimiento."
-card: "Una propuesta de cocreación no convenció a equipos de infraestructura y seguridad de una entidad financiera. Rediseñé la sesión con el lenguaje, las dinámicas y los entregables que esa audiencia usa, como el mapa de dependencias."
+dek: "Una entidad financiera evaluaba una iniciativa tecnológica que requería la participación de distintos equipos internos. Como complemento del assessment técnico, se había propuesto un espacio de alineamiento organizacional y operativo, pero la propuesta no lograba transmitir su utilidad a una audiencia principalmente técnica."
+card: "Reformulación de una propuesta de cocreación para equipos técnicos, a partir del análisis de la brecha entre el valor que buscaba ofrecer la iniciativa y la forma en que la interpretaron sus destinatarios."
 capabilities: [facilitation, service-cx]
-context: Entidad financiera · equipos técnicos y operativos
-role: "Diagnóstico, desk research y rediseño de la sesión"
+context: "Servicios financieros · referentes de infraestructura, seguridad, arquitectura y operación"
+tags: [Facilitation, Audience Research, Change Management, Service Design, Stakeholder Alignment]
+period: "2026"
+role: "Diagnóstico de comunicación y rediseño metodológico"
 methods:
   - { icon: audit, label: "Análisis de la audiencia y de la sesión previa" }
   - { icon: desk, label: "Desk research" }
   - { icon: map, label: "Dependency mapping" }
   - { icon: workshop, label: "Rondas estructuradas" }
-status_type: recommendation
-status_label: Rediseño propuesto · resultado operativo no medido
+status_type: delivered
+status_label: "Propuesta de sesión rediseñada"
 summary:
   problem: Una instancia pensada para complementar un assessment técnico con alineamiento operativo fue leída por parte de la audiencia como abstracta, poco técnica y ajena a su día a día.
   decision: Cómo rediseñar la siguiente sesión para que los equipos técnicos la reconocieran como útil y participaran sin que la conversación quedara dominada por jerarquías.
   contribution: Diagnostiqué la brecha de interpretación, hice un mini desk research sobre gestión del cambio, dependency mapping y facilitación, y rediseñé encuadre, lenguaje, dinámicas y outputs.
   method: Análisis de la audiencia y de la sesión previa, desk research en fuentes de práctica (gestión del cambio, equipos IT ágiles, facilitación) y rediseño con matrices y rondas estructuradas.
-  outcome: "Rediseño documentado y propuesto. La reducción de bloqueos o retrabajo es una hipótesis de valor: no hay mediciones de implementación."
+  outcome: "Propuesta metodológica y comunicacional adaptada a una audiencia técnica. Su efecto en la sesión requiere validación."
 toc:
-  - { id: contexto, label: Contexto y problema }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: diagnostico, label: Diagnóstico de la brecha }
-  - { id: reencuadre, label: Reencuadre y lenguaje }
-  - { id: antes-despues, label: Antes y después }
-  - { id: dinamicas, label: Dinámicas rediseñadas }
-  - { id: outputs, label: Outputs y acuerdos }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: diagnostico, label: "La brecha de interpretación" }
+  - { id: reencuadre, label: "Reformular el valor" }
+  - { id: antes-despues, label: "Antes y después" }
+  - { id: dinamicas, label: "Dinámicas rediseñadas" }
+  - { id: outputs, label: "Outputs y acuerdos" }
+  - { id: resultados, label: "Resultado y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [workshop-ejecutivo-ia, laboratorio-cocreacion, discovery-banca]
 og_image: /assets/og/es/rediseno-workshop-tecnico.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y problema
+## Contexto y desafío
 
-La consultora proponía complementar un assessment técnico con una instancia de alineamiento organizacional y operativo entre áreas. En la primera presentación, parte de la audiencia, con perfiles de infraestructura, seguridad, arquitectura y operación, la interpretó como algo abstracto, poco técnico o desconectado de su trabajo.
+Una entidad financiera se encontraba evaluando una iniciativa tecnológica que requería la participación de diferentes equipos internos.
 
-Se podía leer como resistencia. Yo lo tomé como **un problema de encuadre**: si esa audiencia no entendía el valor, había que cambiar cómo se lo presentábamos.
+Como complemento del assessment técnico, se había propuesto un espacio de alineamiento organizacional y operativo orientado a identificar dependencias, restricciones y condiciones necesarias para avanzar.
+
+La propuesta inicial encontró dificultades para transmitir su utilidad a una audiencia principalmente técnica. El lenguaje asociado a la cocreación, el Design Thinking y el alineamiento organizacional podía percibirse como distante de las responsabilidades operativas de los participantes.
+
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Analicé la sesión previa y el perfil de la audiencia.</li><li>Hice un mini desk research en fuentes de práctica sobre gestión del cambio, equipos IT y facilitación.</li><li>Propuse el reencuadre, la traducción del lenguaje, las dinámicas y los outputs.</li></ul></div>
-<div><h3>Alcance y responsabilidades</h3><ul><li>Es un rediseño propuesto: no documento la ejecución de la nueva sesión ni sus resultados.</li><li>La matriz y los ejemplos son ilustrativos y no contienen iniciativas reales.</li></ul></div>
-</div>
+Analicé la propuesta desde la perspectiva de sus destinatarios, identificando posibles diferencias entre la intención del equipo facilitador y la interpretación de los perfiles técnicos. A partir de ese análisis, trabajé en la reformulación del encuadre, los objetivos y la comunicación de las dinámicas, con un mini desk research sobre gestión del cambio, equipos IT y facilitación.
+
+Mi objetivo fue conservar el propósito metodológico de la intervención, adaptando la forma en que se presentaba y se vinculaba con las necesidades de los equipos.
+
 </section>
 
 <section id="diagnostico" markdown="1">
-## Diagnóstico de la brecha
+## Comprender la brecha de interpretación
 
 La audiencia tenía trayectoria en IT tradicional, orientación a estabilidad, control y continuidad, y poca familiaridad con metodologías de diseño o facilitación. Desde ese modelo mental, conceptos como "laboratorio de cocreación" o "visión compartida" no se conectaban con un beneficio concreto.
+
+Las interpretaciones posibles de cada concepto funcionaron como hipótesis para orientar el rediseño; no describen a todos los participantes.
 
 <figure class="artifact" aria-labelledby="t1-t">
 {% include artifact-head.html id="t1" kind="reconstruction" title="Lo que dijimos, lo que pudo interpretarse y cómo decirlo" question="¿Qué palabras generaban distancia y qué beneficio real había detrás de cada una?" %}
@@ -78,18 +85,31 @@ La audiencia tenía trayectoria en IT tradicional, orientación a estabilidad, c
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> explicar al equipo de la consultora por qué la propuesta no conectaba, sin atribuirlo a la actitud de la audiencia. Reconstrucción del tablero de trabajo, anonimizada.</figcaption>
 </figure>
+
 </section>
 
 <section id="reencuadre" markdown="1">
-## Reencuadre y lenguaje
+## Reformular el valor de la intervención
 
-El desk research respaldó la hipótesis con tres ideas de práctica:
+El análisis permitió desplazar el foco desde la explicación de la metodología hacia los problemas que el espacio podía ayudar a resolver.
+
+<div class="table-scroll" role="region" aria-label="Transformación del encuadre" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Encuadre inicial</th><th scope="col">Encuadre propuesto</th></tr></thead>
+<tbody>
+<tr><th scope="row">Alinear equipos</th><td data-label="Encuadre propuesto">Anticipar dependencias entre áreas</td></tr>
+<tr><th scope="row">Construir una visión compartida</th><td data-label="Encuadre propuesto">Identificar condiciones de implementación</td></tr>
+<tr><th scope="row">Generar empatía</th><td data-label="Encuadre propuesto">Comprender restricciones y responsabilidades</td></tr>
+<tr><th scope="row">Cocrear soluciones</th><td data-label="Encuadre propuesto">Reducir incertidumbre y prevenir retrabajo</td></tr>
+</tbody>
+</table>
+</div>
+
+El rediseño se orientó a conectar las actividades con necesidades como la previsibilidad del trabajo, la anticipación de riesgos, la coordinación de capacidades y la reducción de dependencias no identificadas. El desk research lo respaldó con tres ideas de práctica:
 
 1. **La resistencia aparece cuando no está claro el "para qué".** Desde gestión del cambio, una causa central de resistencia es no entender la razón del cambio ni qué se espera de cada persona.
 2. **El dependency mapping es una práctica reconocible para equipos IT.** Trabajar sobre sistemas impactados, riesgos, mitigaciones, responsables y cadencias de seguimiento es lenguaje propio de esos equipos.
 3. **En audiencias jerárquicas hay que diseñar la dinámica de poder.** La opinión de la persona de mayor jerarquía puede dominar la conversación aunque no lo busque (efecto HiPPO).
-
-<p class="pull">De "vamos a cocrear una visión compartida" a "vamos a mapear sistemas, equipos, dependencias, riesgos y responsables para que las iniciativas avancen sin bloqueos".</p>
 
 <figure class="artifact" aria-labelledby="t2-t">
 {% include artifact-head.html id="t2" kind="reconstruction" title="Assessment técnico y mesa de trabajo: qué responde cada uno" question="¿Cómo diferenciar la nueva instancia del assessment que la audiencia ya valoraba?" %}
@@ -101,6 +121,7 @@ El desk research respaldó la hipótesis con tres ideas de práctica:
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> presentar la mesa como complemento del assessment y no como competencia. Reconstrucción del cuadro comparativo original.</figcaption>
 </figure>
+
 </section>
 
 <section id="antes-despues" markdown="1">
@@ -189,9 +210,11 @@ Para limitar el peso de las jerarquías y anticipar bloqueos, la sesión combina
 </section>
 
 <section id="outputs" markdown="1">
-## Outputs y acuerdos
+## Diseño metodológico propuesto
 
-Si los equipos se iban sin nada concreto, se confirmaba la idea de que era una pérdida de tiempo. El rediseño definió outputs operativos y acuerdos mínimos para avanzar:
+La intervención reformulada debía permitir que cada área identificara sus responsabilidades, restricciones y necesidades de información antes de avanzar hacia acuerdos colectivos.
+
+El resultado esperado era un registro compartido de dependencias, condiciones de implementación y próximos pasos, en lugar de una conversación abstracta sobre alineamiento. Los outputs definidos fueron:
 
 - matriz de impacto y dependencias;
 - riesgos por iniciativa;
@@ -201,21 +224,33 @@ Si los equipos se iban sin nada concreto, se confirmaba la idea de que era una p
 - cadencia de seguimiento.
 
 También propuse que el **sponsor interno** abriera y cerrara la sesión, sin monopolizarla, para que el espacio tuviera el respaldo de la organización además del de la consultora.
+
 </section>
 
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultado
+
+Se desarrolló una propuesta metodológica y comunicacional adaptada a las características de la audiencia técnica, con un encuadre orientado a resultados operativos.
+
+La documentación disponible permite acreditar el diagnóstico y el rediseño de la propuesta. Su efecto sobre la participación, la adopción o la ejecución posterior requiere validación.
 
 <ul class="outcomes">
-<li>{% include status.html type="observed" %}<p>Diagnóstico: la brecha estaba en el propósito, el rol esperado de cada área y el output, no en un rechazo a colaborar.</p></li>
+<li>{% include status.html type="research" %}<p>Diagnóstico: la brecha estaba en el propósito, el rol esperado de cada área y el output, no en un rechazo a colaborar.</p></li>
 <li>{% include status.html type="delivered" %}<p>Matriz de traducción del lenguaje, reencuadre, consignas y dinámicas por área, matriz de impacto cruzado y propuesta de readiness, responsables y seguimiento.</p></li>
-<li>{% include status.html type="hypothesis" %}<p>Una sesión con lenguaje operativo y outputs tangibles reduce bloqueos y retrabajo entre áreas.</p></li>
-<li>{% include status.html type="pending" %}<p>No hay mediciones de implementación de la sesión rediseñada.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>Hipótesis: una sesión con lenguaje operativo y outputs tangibles reduce bloqueos y retrabajo entre áreas.</li>
+<li>No hay mediciones de implementación de la sesión rediseñada.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-El diagnóstico se apoyó en la experiencia de una sesión y en fuentes de práctica, no en entrevistas con la audiencia. Con más tiempo, habría validado el nuevo encuadre con dos o tres referentes técnicos antes de la sesión.
+Para mí, una metodología vale en la medida en que responde a un problema y resulta comprensible para quienes deben participar. La adaptación del lenguaje, los formatos y los resultados esperados es una parte central del diseño de una experiencia colaborativa.
+
+En este caso, el aporte estuvo en interpretar una dificultad de comunicación como una oportunidad para revisar el diseño de la intervención. El diagnóstico se apoyó en la experiencia de una sesión y en fuentes de práctica; con más tiempo, habría validado el nuevo encuadre con dos o tres referentes técnicos antes de la sesión.
+
 </section>

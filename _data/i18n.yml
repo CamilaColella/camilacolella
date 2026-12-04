@@ -76,14 +76,11 @@ es:
     synthetic: Datos sintéticos
     anonymized: Original anonimizado
   status:
-    measured: Resultado medido
-    decision: Decisión tomada
-    delivered: Contribución entregada
-    observed: Observación no cuantificada
-    recommendation: Recomendación
-    hypothesis: Hipótesis
-    expected: Impacto esperado
-    pending: Validación pendiente
+    measured: Resultado verificado
+    decision: Decisión informada
+    delivered: Solución diseñada
+    research: Investigación completada
+  next_steps: Qué queda por validar
   legend_status: Cómo leer los resultados
   date_format: "%d/%m/%Y"
 en:
@@ -163,13 +160,10 @@ en:
     synthetic: Synthetic data
     anonymized: Anonymized original
   status:
-    measured: Measured result
-    decision: Decision made
-    delivered: Contribution delivered
-    observed: Unquantified observation
-    recommendation: Recommendation
-    hypothesis: Hypothesis
-    expected: Expected impact
-    pending: Pending validation
+    measured: Verified result
+    decision: Informed decision
+    delivered: Solution designed
+    research: Research completed
+  next_steps: What remains to be validated
   legend_status: How to read the results
   date_format: "%b %d, %Y"

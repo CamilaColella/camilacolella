@@ -1,59 +1,68 @@
 ---
 lang: es
 ref: discovery-banca
-order: 10
+order: 11
 featured: false
 permalink: /casos/discovery-banca-regulada/
 short_title: "Discovery en banca regulada"
-title: "Discovery de producto en entornos financieros regulados"
+title: "Discovery de producto en un ecosistema bancario regulado"
 description: Caso de Product Discovery en banca. Acompañé células de producto para separar fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y traducir evidencia en criterios de alcance y priorización.
-dek: "En banca, la experiencia depende de requisitos regulatorios, políticas de riesgo, sistemas heredados y circuitos de aprobación. Acompañé a células de producto en discovery para distinguir fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y traducir esa complejidad en criterios de alcance, priorización y diseño."
-card: "Acompañé a células de producto de un banco a separar fricciones de experiencia, restricciones regulatorias y dependencias técnicas, y a convertir esa evidencia en criterios de alcance y priorización."
+dek: "En un banco, las decisiones de diseño pueden estar condicionadas por requisitos regulatorios, mecanismos de seguridad, infraestructura tecnológica, procesos internos y circuitos de aprobación. Acompañé a células de producto a comprender las relaciones entre esas dimensiones para evaluar alternativas dentro de las condiciones reales del producto."
+card: "Acompañamiento a equipos de producto en procesos de discovery dentro de un ecosistema financiero regulado, integrando necesidades de usuarios, objetivos de negocio y restricciones técnicas y organizacionales."
 capabilities: [discovery, research]
-context: Banca · productos digitales con requisitos regulatorios
-role: Senior UX Researcher · soporte metodológico a células de producto (vía consultora)
+context: "Banca y servicios financieros · células de Producto, Diseño, Tecnología y referentes de negocio"
+tags: [Product Discovery, UX Research, Regulated Products, Systems Thinking, Stakeholder Management]
+period: "2025–2026"
+role: "Senior UX Researcher · investigación, discovery y acompañamiento metodológico"
 methods:
   - { icon: interview, label: "Entrevistas con stakeholders y usuarios" }
   - { icon: flow, label: "Análisis de flujos" }
   - { icon: coding, label: "Clasificación por tipo de restricción" }
-status_type: delivered
-status_label: Acompañamiento a células de producto
+status_type: research
+status_label: "Acompañamiento a células de producto"
 summary:
   problem: Las células de producto tenían preguntas abiertas sobre flujos e iniciativas en un entorno donde cada cambio debía ser viable para Negocio, Tecnología y Cumplimiento.
   decision: Qué iniciativas priorizar, qué flujos ajustar y qué alcance definir sin ignorar restricciones regulatorias ni dependencias.
   contribution: Relevé contexto, restricciones y perspectivas de stakeholders y usuarios, y ayudé a traducir hallazgos en criterios de priorización, ajustes de flujos y redefinición de iniciativas.
   method: Entrevistas con stakeholders y usuarios, análisis de flujos y clasificación de problemas por tipo de restricción.
-  outcome: Contribución documentada al discovery de las células. Los hallazgos y decisiones específicos por iniciativa son confidenciales y no se publican.
+  outcome: "Criterios para distinguir problemas de experiencia, dependencias y supuestos, usados para definir el alcance de las iniciativas."
 toc:
-  - { id: contexto, label: Contexto y restricciones }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: actores, label: Actores y perspectivas }
-  - { id: clasificar, label: Clasificar el problema }
-  - { id: decidir, label: De evidencia a alcance }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: actores, label: "Las capas del problema" }
+  - { id: clasificar, label: "Abordaje" }
+  - { id: decidir, label: "Contribución a las decisiones" }
+  - { id: resultados, label: "Resultados y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [app-productores, rediseno-workshop-tecnico, gobernanza-ia]
 og_image: /assets/og/es/discovery-banca.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y restricciones
+## Contexto y desafío
 
-Diseñar en un banco implica trabajar con reglas que no dependen del equipo de producto: requisitos regulatorios, políticas de riesgo, controles de seguridad, sistemas heredados y circuitos de aprobación entre áreas. Los ciclos de cambio son más largos y el margen de error, menor.
+El desarrollo de productos bancarios requiere considerar factores que exceden la interacción directa entre las personas y las interfaces digitales.
 
-Por eso no alcanzaba con listar dolores de usuarios. Para cada uno, el equipo necesitaba saber **qué tipo de problema** era, porque de eso dependía quién podía resolverlo y en cuánto tiempo.
+Las decisiones de diseño pueden estar condicionadas por requisitos regulatorios, mecanismos de seguridad, infraestructura tecnológica, procesos internos y circuitos de aprobación. En este contexto, una oportunidad de mejora identificada desde la experiencia de usuario no siempre puede resolverse con una modificación aislada de la interfaz.
+
+El desafío de la investigación consiste en comprender las relaciones entre estas dimensiones y proporcionar información que permita evaluar alternativas dentro de las condiciones reales del producto.
+
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Acompañé células de producto en procesos de discovery.</li><li>Relevé contexto, restricciones y perspectivas internas y de usuarios.</li><li>Asesoré metodológicamente la formulación de preguntas y el análisis de flujos.</li><li>Ayudé a traducir hallazgos en priorización, ajustes de flujos y redefinición de iniciativas.</li></ul></div>
-<div><h3>Alcance y responsabilidades</h3><ul><li>Trabajé desde una consultora, asignada a un banco.</li><li>Las decisiones las tomaron las células de producto.</li><li>Los artefactos muestran el método con ejemplos genéricos.</li></ul></div>
-</div>
+Acompañé a células de producto en iniciativas de investigación y discovery, colaborando en la definición de preguntas, el análisis de flujos y la identificación de necesidades de información.
+
+Mi trabajo estuvo orientado a distinguir entre las dificultades experimentadas por las personas, las restricciones que condicionaban el funcionamiento del producto y las oportunidades sobre las que los equipos podían intervenir. También participé en el diseño de instancias colaborativas para facilitar la comprensión de los problemas y la definición de criterios compartidos.
+
+Trabajé desde una consultora, asignada al banco; las decisiones las tomaron las células de producto.
+
 </section>
 
 <section id="actores" markdown="1">
-## Actores y perspectivas
+## Comprender las distintas capas de un problema
+
+Un problema de experiencia en un producto regulado involucra a actores con perspectivas y responsabilidades distintas.
 
 <figure class="artifact" aria-labelledby="d1-t">
 {% include artifact-head.html id="d1" kind="illustrative" title="Mapa de actores de una iniciativa digital" question="¿Quiénes condicionan una decisión de producto en banca y qué necesita cada uno para aprobarla?" %}
@@ -73,12 +82,15 @@ Por eso no alcanzaba con listar dolores de usuarios. Para cada uno, el equipo ne
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> anticipar qué evidencia necesitaba cada área antes de presentar una propuesta, en lugar de descubrir objeciones al final. Ejemplo ilustrativo de la estructura de análisis; no describe la organización.</figcaption>
 </figure>
+
 </section>
 
 <section id="clasificar" markdown="1">
-## Clasificar el problema antes de proponer
+## Abordaje
 
-Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o es dependencia?** La respuesta cambiaba el tratamiento y el responsable.
+Mi intervención se orientó a organizar el conocimiento existente, identificar incertidumbres y facilitar la delimitación de problemas abordables.
+
+Trabajé las necesidades de usuario en relación con las condiciones del producto y las posibilidades de intervención de los equipos. Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o es dependencia?** Esto permitió construir preguntas de investigación más contextualizadas y aportar criterios para discutir prioridades y alternativas de solución.
 
 <figure class="artifact" aria-labelledby="d2-t">
 {% include artifact-head.html id="d2" kind="illustrative" title="Clasificación de fricciones por tipo de restricción" question="¿Qué se puede cambiar desde el producto y qué requiere otra área?" %}
@@ -97,10 +109,15 @@ Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> evitar recomendaciones inviables y orientar cada hallazgo hacia quien podía resolverlo. Ejemplo ilustrativo: no atribuye hallazgos particulares al cliente.</figcaption>
 </figure>
+
 </section>
 
 <section id="decidir" markdown="1">
-## De evidencia a alcance
+## Contribución a las decisiones de producto
+
+El trabajo de discovery permitió abordar las oportunidades de mejora considerando diferentes dimensiones de factibilidad. Mi aporte consistió en ayudar a los equipos a distinguir entre problemas de experiencia, dependencias que requerían coordinación y supuestos que todavía debían contrastarse.
+
+Desde esta perspectiva, la investigación funcionó como un insumo para la definición del alcance y la planificación del trabajo interdisciplinario.
 
 <figure class="artifact" aria-labelledby="d3-t">
 {% include artifact-head.html id="d3" kind="illustrative" title="Cadena de evidencia a decisión" question="¿Cómo se conecta un hallazgo con una definición de alcance?" %}
@@ -132,6 +149,7 @@ Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que las células discutieran alcance a partir de evidencia y restricciones explícitas. Ejemplo genérico construido para el portfolio; no representa una iniciativa real.</figcaption>
 </figure>
+
 </section>
 
 <section id="resultados" markdown="1">
@@ -139,12 +157,18 @@ Ante cada fricción hacíamos la misma pregunta: **¿esto es diseño, es norma o
 
 <ul class="outcomes">
 <li>{% include status.html type="delivered" %}<p>Acompañamiento metodológico a células de producto y traducción de hallazgos en criterios de priorización, ajustes de flujos y redefinición de iniciativas.</p></li>
-<li>{% include status.html type="pending" %}<p>Las decisiones específicas, cifras de impacto y pantallas no se publican: están sujetas a restricciones de confidencialidad.</p></li>
+</ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>Las decisiones específicas, cifras de impacto y pantallas no se publican: están sujetas a restricciones de confidencialidad.</li>
 </ul>
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-Por confidencialidad, este caso muestra el método y no los resultados. Clasificar cada fricción al principio ayuda a no llevar propuestas que después Cumplimiento o Tecnología no pueden aprobar.
+Trabajar en entornos regulados fortaleció mi comprensión de que una experiencia digital forma parte de un sistema más amplio. Además de identificar necesidades, Research ayuda a los equipos a comprenderlas dentro del contexto en el que deberán tomar decisiones.
+
+Esta perspectiva es una de las bases de mi interés por el pensamiento sistémico y el diseño de servicios. Por confidencialidad, este caso muestra el método y no los resultados de una iniciativa particular.
+
 </section>

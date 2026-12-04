@@ -1,19 +1,21 @@
 ---
 lang: es
 ref: onboarding-fintech
-order: 3
+order: 4
 featured: true
-featured_order: 3
+featured_order: 4
 permalink: /casos/onboarding-fintech/
 short_title: "Onboarding y activación en una fintech"
 title: "Onboarding fintech: comprender el abandono para orientar la activación"
 description: Caso de UX Research y Product Analytics en una fintech. Triangulé funnel, entrevistas y tests de usabilidad para explicar abandonos en la validación de identidad y definir hipótesis y métricas de seguimiento.
-dek: "Los datos de comportamiento mostraban en qué pasos se abandonaba el alta de una fintech, pero no por qué. Diseñé y lideré una investigación que combinó análisis de funnel, entrevistas y tests moderados, sin perder de vista las restricciones regulatorias del producto. Los hallazgos orientaron la priorización de mejoras y definieron hipótesis y métricas para seguir la evolución del onboarding."
-card: "El funnel mostraba dónde se cortaba el alta, pero no por qué. Crucé funnel, entrevistas y tests, y el trabajo terminó en mejoras priorizadas con métricas y tableros de seguimiento."
+dek: "El onboarding es uno de los primeros momentos de interacción entre una persona y un producto financiero digital. Además de crear una cuenta, debe cumplir requisitos de identificación y validación que pueden introducir esfuerzo, incertidumbre y fricciones. La organización necesitaba comprender por qué una parte de las personas abandonaba el alta y qué oportunidades había para mejorar la incorporación de nuevos usuarios."
+card: "Investigación de un flujo crítico de incorporación de usuarios. Combiné análisis de comportamiento, entrevistas y pruebas de usabilidad para comprender el abandono y orientar mejoras vinculadas con confianza, comprensión y progresión."
 why: integra investigación cualitativa, análisis de funnel y criterios de diseño de interfaz en un flujo crítico y regulado.
 capabilities: [research, discovery]
-context: Fintech · alta y activación de nuevos usuarios
-role: UX Researcher · diseñé y lideré la investigación generativa y evaluativa
+context: "Fintech · colaboración con Producto y Diseño"
+tags: [UX Research, Mixed Methods, Product Analytics, Usability Testing, Product Strategy]
+period: "2023–2024"
+role: "UX Researcher · investigación generativa y evaluativa, análisis de funnel y definición de métricas"
 methods:
   - { icon: funnel, label: "Análisis de funnel" }
   - { icon: interview, label: "Entrevistas" }
@@ -26,51 +28,53 @@ summary:
   decision: Qué cambios priorizar en el onboarding y cómo medir si funcionaban.
   contribution: Diseñé y lideré la investigación, crucé datos cuantitativos y cualitativos, formulé hipótesis de mejora y definí métricas y tableros de seguimiento.
   method: Análisis de funnel para ubicar dónde se cortaba el alta, entrevistas para entender por qué y tests moderados con think-aloud para observar el comportamiento, y un benchmark para separar regulación de decisiones de producto. Por separado, ninguno explicaba el abandono.
-  outcome: El equipo priorizó mejoras de claridad, confianza, recuperación de errores y progreso, con un marco de medición en Tableau y Looker Studio. El resultado de retención se publicará cuando esté verificado.
+  outcome: "Mejoras priorizadas en la comunicación de requisitos, el tratamiento de errores y el progreso del flujo, con métricas de seguimiento definidas. El resultado de retención se publicará cuando esté verificado."
 toc:
-  - { id: contexto, label: Contexto y problema }
-  - { id: decision, label: La decisión en juego }
-  - { id: rol, label: Mi rol y alcance }
-  - { id: metodo, label: Diseño metodológico }
-  - { id: triangulacion, label: Triangulación }
-  - { id: mercado, label: Benchmark y mapa de experiencia }
-  - { id: hallazgos, label: Hallazgos }
-  - { id: diseno, label: De hallazgos a diseño }
-  - { id: medicion, label: Hipótesis y medición }
-  - { id: resultados, label: Resultados y estado }
-  - { id: reflexion, label: Limitaciones y reflexión }
+  - { id: contexto, label: "Contexto y desafío" }
+  - { id: rol, label: "Mi contribución" }
+  - { id: metodo, label: "Abordaje metodológico" }
+  - { id: triangulacion, label: "Triangulación" }
+  - { id: mercado, label: "Benchmark y mapa de experiencia" }
+  - { id: hallazgos, label: "Hallazgos" }
+  - { id: diseno, label: "De hallazgos a diseño" }
+  - { id: medicion, label: "Hipótesis y medición" }
+  - { id: resultados, label: "Resultados y estado" }
+  - { id: reflexion, label: "Reflexión profesional" }
 related: [back-office-validacion, research-ops, app-productores]
 og_image: /assets/og/es/onboarding-fintech.png
 ---
 <section id="contexto" markdown="1">
-## Contexto y problema
+## Contexto y desafío
 
-Completar el alta es una condición necesaria para acceder al producto. El proceso incluye una **validación de identidad** con requisitos regulatorios que el equipo no podía simplificar por su cuenta.
+El proceso de onboarding es uno de los primeros momentos de interacción entre una persona y un producto financiero digital.
 
-El equipo de producto tenía métricas del funnel y sabía en qué pasos se perdían usuarios, pero no por qué. Sin eso era difícil decidir qué cambiar sin tocar controles obligatorios.
-</section>
+Además de permitir la creación de una cuenta, debe responder a requisitos de identificación y validación que pueden introducir esfuerzo, incertidumbre y fricciones dentro de la experiencia.
 
-<section id="decision" markdown="1">
-## La decisión en juego
+En este contexto, la organización necesitaba comprender por qué una parte de las personas abandonaba el alta y qué oportunidades existían para mejorar la incorporación de nuevos usuarios.
 
-<p class="pull">¿Qué fricciones del alta dependen del diseño y cuáles del control regulatorio, y cuáles conviene atacar primero?</p>
+Los datos del funnel permitían reconocer momentos críticos del recorrido, pero hacía falta complementarlos con evidencia sobre la experiencia de quienes intentaban completar el proceso.
 
-También había que saber **qué se podía cambiar**. Ante cada paso difícil, distinguimos si el problema era el requisito, cómo se explicaba o un error de interfaz.
 </section>
 
 <section id="rol" markdown="1">
-## Mi rol y alcance
+## Mi contribución
 
-<div class="role-split">
-<div><h3>Mi contribución</h3><ul><li>Diseñé y lideré la investigación generativa y evaluativa.</li><li>Crucé el análisis del funnel con hallazgos cualitativos.</li><li>Formulé hipótesis de mejora y criterios para copy, feedback y estados del flujo.</li><li>Definí métricas de éxito y armé tableros de seguimiento en Tableau y Looker Studio.</li><li>Presenté los hallazgos a stakeholders y facilité la definición de hipótesis y métricas.</li></ul></div>
-<div><h3>Con quiénes</h3><ul><li>Producto priorizó los cambios.</li><li>Diseño e ingeniería implementaron las mejoras. Los wireframes de esta página son ilustraciones, no las pantallas finales.</li></ul></div>
-</div>
+Diseñé y conduje una investigación que integró métodos cualitativos y cuantitativos para comprender el comportamiento durante el onboarding.
+
+Trabajé con los equipos de Producto y Diseño para conectar las fricciones identificadas con hipótesis de mejora, criterios de priorización y métricas de seguimiento, y armé tableros de seguimiento en Tableau y Looker Studio.
+
+Además de detectar problemas de usabilidad, buscaba comprender de qué manera las condiciones del flujo podían incidir en la continuidad del proceso. Producto priorizó los cambios y Diseño e Ingeniería implementaron las mejoras; los wireframes de esta página son ilustraciones, no las pantallas finales.
+
 </section>
 
 <section id="metodo" markdown="1">
-## Diseño metodológico
+## Abordaje metodológico
 
-Cada método cubría una parte del problema. Primero ubiqué en los datos dónde se cortaba el alta, después hablé con personas para entender por qué y por último observé cómo usaban el flujo.
+1. **Análisis de comportamiento.** Revisión del funnel de onboarding para identificar momentos de abandono y etapas que requerían mayor investigación.
+2. **Investigación generativa.** Entrevistas para explorar expectativas, percepciones de seguridad y dificultades experimentadas durante el alta.
+3. **Investigación evaluativa.** Pruebas moderadas de usabilidad para observar interacciones, dudas, errores y estrategias de resolución.
+4. **Triangulación.** Contraste entre los patrones de comportamiento y la evidencia cualitativa para formular hipótesis de mejora.
+5. **Transferencia a Producto.** Definición de recomendaciones de diseño y criterios para monitorear la evolución del flujo.
 
 <figure class="artifact" aria-labelledby="o1-t">
 {% include artifact-head.html id="o1" kind="reconstruction" title="Plan de investigación: segmentos, métodos y preguntas" question="¿A quién había que escuchar y con qué método para explicar el abandono?" %}
@@ -92,6 +96,7 @@ Cada método cubría una parte del problema. Primero ubiqué en los datos dónde
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> comparar a quienes completaron con quienes abandonaron, y no solo describir los problemas de un grupo. Reconstrucción del plan; no se publican cantidades de participantes ni tasas del funnel.</figcaption>
 </figure>
+
 </section>
 
 <section id="triangulacion" markdown="1">
@@ -164,13 +169,15 @@ La investigación partió de cuatro hipótesis: que la información poco clara p
 </section>
 
 <section id="hallazgos" markdown="1">
-## Hallazgos
+## Hallazgos principales
 
-1. **La validación de identidad generaba desconfianza.** Las personas no sabían para qué se pedían los datos ni qué iba a pasar con ellos.
-2. **Los errores no eran accionables.** Los mensajes informaban que algo había fallado, pero no cómo corregirlo, y eso producía reintentos y abandonos.
-3. **El progreso era invisible.** Sin una indicación de pasos y pendientes, el alta se percibía más larga de lo que era.
+El análisis permitió identificar tres dimensiones de la experiencia que podían contribuir al abandono:
 
-Los tres eran problemas de **comprensión y confianza** en un proceso con controles obligatorios. Como esos pasos no se podían quitar, la propuesta fue explicarlos mejor.
+- **Confianza:** comprender por qué se solicita información personal y qué ocurre con ella.
+- **Recuperación:** entender qué ocurrió frente a un error y cómo continuar.
+- **Progreso:** reconocer cuánto se avanzó y qué queda por completar.
+
+Estas dimensiones mostraron que la dificultad del onboarding dependía de algo más que la cantidad de pasos. También estaba relacionada con la capacidad de las personas para anticipar lo que ocurriría, interpretar las solicitudes del sistema y recuperar el control ante una dificultad.
 
 <figure class="artifact" aria-labelledby="o2d-t">
 {% include artifact-head.html id="o2d" kind="illustrative" title="De señales a hallazgos: cómo se agruparon las fuentes" question="¿Qué explicación se repetía en el funnel, las entrevistas y los tests?" %}
@@ -198,12 +205,25 @@ Los tres eran problemas de **comprensión y confianza** en un proceso con contro
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> tomar como hallazgo solo lo que se repetía en las tres fuentes y pasar directo a una hipótesis de diseño. Ilustrativo: las notas resumen patrones del estudio, no son citas de participantes.</figcaption>
 </figure>
+
 </section>
 
 <section id="diseno" markdown="1">
-## De hallazgos a diseño
+## De los hallazgos a las oportunidades de diseño
 
-Traduje los hallazgos en criterios de diseño para copy, feedback y estados del flujo. La secuencia compara el patrón observado con la dirección de diseño propuesta.
+<div class="table-scroll" role="region" aria-label="Evidencia y oportunidades" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Evidencia identificada</th><th scope="col">Oportunidad</th></tr></thead>
+<tbody>
+<tr><th scope="row">Dudas respecto de la solicitud de datos personales.</th><td data-label="Oportunidad">Explicar el propósito y contexto de la validación.</td></tr>
+<tr><th scope="row">Mensajes de error insuficientemente orientativos.</th><td data-label="Oportunidad">Incorporar feedback específico y alternativas de recuperación.</td></tr>
+<tr><th scope="row">Dificultad para anticipar la duración del proceso.</th><td data-label="Oportunidad">Mejorar la visibilidad del progreso y las expectativas de esfuerzo.</td></tr>
+<tr><th scope="row">Fricciones durante etapas críticas del alta.</th><td data-label="Oportunidad">Priorizar intervenciones según su relación con el abandono observado.</td></tr>
+</tbody>
+</table>
+</div>
+
+La secuencia compara el patrón observado con la dirección de diseño propuesta.
 
 <figure class="artifact" aria-labelledby="o3-t">
 {% include artifact-head.html id="o3" kind="illustrative" title="Recorrido del alta: patrón observado y dirección de diseño" question="¿Cómo se traduce cada hallazgo en una decisión de interfaz?" %}
@@ -239,6 +259,7 @@ Traduje los hallazgos en criterios de diseño para copy, feedback y estados del 
 </div>
 <figcaption class="artifact__cap"><strong>Qué permitió:</strong> que cada hallazgo tuviera una traducción concreta y testeable en la interfaz. Wireframes ilustrativos construidos para este portfolio: no reproducen pantallas del producto ni prueban la autoría de la interfaz final.</figcaption>
 </figure>
+
 </section>
 
 <section id="medicion" markdown="1">
@@ -266,17 +287,28 @@ Para que las mejoras pudieran evaluarse, cada hipótesis se vinculó con una mé
 </section>
 
 <section id="resultados" markdown="1">
-## Resultados y estado
+## Resultados
+
+La investigación orientó la priorización de mejoras relacionadas con la comunicación de requisitos, el tratamiento de errores y la progresión del flujo.
+
+También contribuyó a establecer criterios para monitorear el comportamiento de los usuarios y evaluar la evolución de las intervenciones mediante métricas de producto.
 
 <ul class="outcomes">
 <li>{% include status.html type="decision" %}<p>El equipo priorizó mejoras de claridad, confianza, recuperación de errores y visibilidad del progreso en el alta.</p></li>
 <li>{% include status.html type="delivered" %}<p>Hallazgos triangulados, hipótesis de mejora, criterios de copy y estados, métricas de éxito y tableros de seguimiento en Tableau y Looker Studio.</p></li>
-<li>{% include status.html type="pending" %}<p>Hay un resultado de retención reportado tras las mejoras. Se publicará cuando estén verificadas su definición, cohorte, período, fuente y la parte atribuible a esta investigación.</p></li>
 </ul>
+<h3 class="next-steps">Qué queda por validar</h3>
+<ul>
+<li>Hay un resultado de retención reportado tras las mejoras. Se publicará cuando estén verificadas su definición, cohorte, período, fuente y la parte atribuible a esta investigación.</li>
+</ul>
+
 </section>
 
 <section id="reflexion" markdown="1">
-## Limitaciones y reflexión
+## Reflexión profesional
 
-Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total. Por eso el estudio cerró con hipótesis para medir después de cada cambio.
+En productos regulados, mejorar la experiencia no siempre significa eliminar pasos. En ocasiones, la oportunidad está en reducir la incertidumbre asociada a requisitos que no pueden suprimirse.
+
+Este proyecto fortaleció mi interés por integrar investigación cualitativa y analítica de comportamiento para comprender cómo se construye una experiencia de producto. Los hallazgos cualitativos explican mecanismos, pero no permiten estimar cuánto aporta cada fricción al abandono total; por eso el estudio cerró con hipótesis para medir después de cada cambio.
+
 </section>

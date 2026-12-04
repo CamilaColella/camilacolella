@@ -32,6 +32,7 @@
 .status--measured { --sc: var(--s-measured); --sb: var(--s-measured-bg); }
 .status--decision { --sc: var(--s-decision); --sb: var(--s-decision-bg); }
 .status--delivered { --sc: var(--s-delivered); --sb: var(--s-delivered-bg); }
+.status--research { --sc: var(--s-observed); --sb: var(--s-observed-bg); }
 .status--observed { --sc: var(--s-observed); --sb: var(--s-observed-bg); }
 .status--recommendation { --sc: var(--s-recommendation); --sb: var(--s-recommendation-bg); }
 .status--hypothesis { --sc: var(--s-hypothesis); --sb: var(--s-hypothesis-bg); }
@@ -123,7 +124,8 @@
 .case-head h1 { max-width: 22ch; margin-top: var(--sp-3); }
 .case-head .lead { margin-top: var(--sp-5); }
 .case-meta { display: grid; gap: var(--sp-4); margin-top: var(--sp-6); padding-top: var(--sp-5); border-top: var(--bw) solid var(--c-line); }
-@media (min-width: 48em) { .case-meta { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 48em) { .case-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64em) { .case-meta { grid-template-columns: 1.4fr 0.6fr 1.4fr 1fr; } }
 .case-meta dt { font-size: var(--fs-xs); font-weight: 700; color: var(--c-muted); text-transform: uppercase; letter-spacing: 0.05em; }
 .case-meta dd { margin: var(--sp-1) 0 0; font-weight: 600; }
 
@@ -275,4 +277,9 @@
 .hero__aside .areas li { font-weight: 400; font-size: var(--fs-sm); color: var(--c-ink-2); }
 .hero__aside .areas strong { display: block; font-size: var(--fs-base, 1rem); color: var(--c-ink); font-weight: 600; }
 .about { max-width: 68ch; margin: 0 0 var(--sp-6); }
+.about p + p { margin-top: var(--sp-3); }
 .about__sub { font-size: var(--fs-h3); margin: 0 0 var(--sp-4); }
+
+.case-meta__result { grid-column: 1 / -1; }
+.case-meta__result dd { font-weight: 400; max-width: 75ch; }
+.next-steps { margin-top: var(--sp-3); }

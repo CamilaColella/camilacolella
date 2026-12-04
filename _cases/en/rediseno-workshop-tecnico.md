@@ -1,64 +1,71 @@
 ---
 lang: en
 ref: rediseno-workshop-tecnico
-order: 11
+order: 10
 featured: false
 permalink: /en/cases/technical-workshop-redesign/
-short_title: "Co-creation with technical teams"
-title: "Adapting a co-creation method for technical and operations teams"
+short_title: "Workshop for a technical audience"
+title: "Redesigning a workshop for a technical audience"
 description: "Facilitation and change management case. After a first session that a technical audience read as abstract, I redesigned the framing, language and activities into a working session on dependencies, risks and capacity with operational outputs."
-dek: "An alignment proposal for a financial institution wasn't getting its value across to infrastructure, security and operations teams. I analyzed the gap between the initiative's goals and how the audience had read it, and reworked the framing, language and activities around dependencies, risks and follow-up outputs."
-card: "A co-creation proposal didn't land with a financial institution's infrastructure and security teams. I redesigned the session with the language, activities and outputs that audience uses, such as a dependency map."
+dek: "A financial institution was evaluating a technology initiative that required the participation of different internal teams. As a complement to the technical assessment, an organizational and operational alignment session had been proposed, but the proposal failed to convey its usefulness to a mainly technical audience."
+card: "Reworking a co-creation proposal for technical teams, based on an analysis of the gap between the value the initiative aimed to offer and how its audience interpreted it."
 capabilities: [facilitation, service-cx]
-context: Financial institution · technical and operations teams
-role: "Diagnosis, desk research and session redesign"
+context: "Financial services · infrastructure, security, architecture and operations leads"
+tags: [Facilitation, Audience Research, Change Management, Service Design, Stakeholder Alignment]
+period: "2026"
+role: "Communication diagnosis and methodological redesign"
 methods:
   - { icon: audit, label: "Analysis of the audience and previous session" }
   - { icon: desk, label: "Desk research" }
   - { icon: map, label: "Dependency mapping" }
   - { icon: workshop, label: "Structured rounds" }
-status_type: recommendation
-status_label: Redesign proposed · operational result not measured
+status_type: delivered
+status_label: "Session proposal redesigned"
 summary:
   problem: A session meant to complement a technical assessment with operational alignment was read by part of the audience as abstract, not technical and unrelated to their daily work.
   decision: How to redesign the next session so technical teams would see it as useful and take part without the conversation being dominated by hierarchy.
   contribution: I diagnosed the interpretation gap, did short desk research on change management, dependency mapping and facilitation, and redesigned the framing, language, activities and outputs.
   method: Analysis of the audience and the previous session, desk research in practitioner sources (change management, agile IT teams, facilitation) and a redesign with matrices and structured rounds.
-  outcome: "Redesign documented and proposed. Fewer blockers or less rework is a value hypothesis: there are no implementation measurements."
+  outcome: "Methodological and communication proposal adapted to a technical audience. Its effect on the session requires validation."
 toc:
-  - { id: context, label: Context and problem }
-  - { id: role, label: My role and scope }
-  - { id: diagnosis, label: Diagnosing the gap }
-  - { id: reframe, label: Reframing and language }
-  - { id: before-after, label: Before and after }
-  - { id: activities, label: Redesigned activities }
-  - { id: outputs, label: Outputs and agreements }
-  - { id: results, label: Results and status }
-  - { id: reflection, label: Limitations and reflection }
+  - { id: context, label: "Context and challenge" }
+  - { id: role, label: "My contribution" }
+  - { id: diagnosis, label: "The interpretation gap" }
+  - { id: reframe, label: "Reframing the value" }
+  - { id: before-after, label: "Before and after" }
+  - { id: activities, label: "Redesigned activities" }
+  - { id: outputs, label: "Outputs and agreements" }
+  - { id: results, label: "Outcome and status" }
+  - { id: reflection, label: "Professional reflection" }
 related: [workshop-ejecutivo-ia, laboratorio-cocreacion, discovery-banca]
 og_image: /assets/og/en/rediseno-workshop-tecnico.png
 ---
 <section id="context" markdown="1">
-## Context and problem
+## Context and challenge
 
-The consultancy proposed complementing a technical assessment with a session on organizational and operational alignment across areas. In the first presentation, part of the audience, with infrastructure, security, architecture and operations profiles, read it as abstract, not technical or disconnected from their work.
+A financial institution was evaluating a technology initiative that required the participation of different internal teams.
 
-It could be read as resistance. I took it as **a framing problem**: if that audience didn't see the value, we had to change how we presented it.
+As a complement to the technical assessment, an organizational and operational alignment session had been proposed to identify dependencies, constraints and the conditions needed to move forward.
+
+The initial proposal struggled to convey its usefulness to a mainly technical audience. The language of co-creation, Design Thinking and organizational alignment could feel distant from participants’ operational responsibilities.
+
 </section>
 
 <section id="role" markdown="1">
-## My role and scope
+## My contribution
 
-<div class="role-split">
-<div><h3>My contribution</h3><ul><li>I analyzed the previous session and the audience profile.</li><li>I did short desk research in practitioner sources on change management, IT teams and facilitation.</li><li>I proposed the reframe, the language translation, the activities and the outputs.</li></ul></div>
-<div><h3>Scope and responsibilities</h3><ul><li>It's a proposed redesign: I don't document how the new session ran or its results.</li><li>The matrix and examples are illustrative and contain no real initiatives.</li></ul></div>
-</div>
+I analyzed the proposal from the audience’s point of view, identifying possible differences between the facilitation team’s intent and how technical profiles would interpret it. Based on that analysis, I reworked the framing, the objectives and how the activities were communicated, supported by a short desk research on change management, IT teams and facilitation.
+
+My goal was to keep the methodological purpose of the session while adapting how it was presented and connected to the teams’ needs.
+
 </section>
 
 <section id="diagnosis" markdown="1">
-## Diagnosing the gap
+## Understanding the interpretation gap
 
-The audience came from traditional IT, oriented to stability, control and continuity, with little familiarity with design or facilitation methods. From that mental model, concepts such as "co-creation lab" or "shared vision" didn't connect to a concrete benefit.
+The audience had a background in traditional IT, an orientation toward stability, control and continuity, and little familiarity with design or facilitation methods. From that mental model, concepts like "co-creation lab" or "shared vision" did not connect with a concrete benefit.
+
+The possible interpretations of each concept worked as hypotheses to guide the redesign; they don’t describe every participant.
 
 <figure class="artifact" aria-labelledby="t1-t">
 {% include artifact-head.html id="t1" kind="reconstruction" title="What we said, how it could be read and how to say it" question="Which words created distance, and what real benefit was behind each one?" %}
@@ -78,18 +85,31 @@ The audience came from traditional IT, oriented to stability, control and contin
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> explaining to the consultancy team why the proposal didn't land, without blaming the audience's attitude. Anonymized reconstruction of the working board.</figcaption>
 </figure>
+
 </section>
 
 <section id="reframe" markdown="1">
-## Reframing and language
+## Reframing the value of the session
 
-The desk research supported the hypothesis with three practitioner ideas:
+The analysis shifted the focus from explaining the methodology to the problems the session could help solve.
 
-1. **Resistance appears when the "why" isn't clear.** In change management, a central cause of resistance is not understanding the reason for the change or what's expected of each person.
-2. **Dependency mapping is a practice IT teams recognize.** Working on impacted systems, risks, mitigations, owners and follow-up cadence is those teams' own language.
-3. **With hierarchical audiences, the power dynamic has to be designed.** The most senior person's opinion can dominate the conversation even without meaning to (the HiPPO effect).
+<div class="table-scroll" role="region" aria-label="How the framing changed" tabindex="0">
+<table class="matrix matrix--stack">
+<thead><tr><th scope="col">Initial framing</th><th scope="col">Proposed framing</th></tr></thead>
+<tbody>
+<tr><th scope="row">Align teams</th><td data-label="Proposed framing">Anticipate dependencies between areas</td></tr>
+<tr><th scope="row">Build a shared vision</th><td data-label="Proposed framing">Identify implementation conditions</td></tr>
+<tr><th scope="row">Build empathy</th><td data-label="Proposed framing">Understand constraints and responsibilities</td></tr>
+<tr><th scope="row">Co-create solutions</th><td data-label="Proposed framing">Reduce uncertainty and prevent rework</td></tr>
+</tbody>
+</table>
+</div>
 
-<p class="pull">From "let's co-create a shared vision" to "let's map systems, teams, dependencies, risks and owners so initiatives move forward without blockers."</p>
+The redesign connected the activities with needs such as predictable work, anticipating risks, coordinating capabilities and reducing unidentified dependencies. The desk research supported it with three ideas from practice:
+
+1. **Resistance appears when the "why" is unclear.** In change management, a central cause of resistance is not understanding the reason for the change or what is expected of each person.
+2. **Dependency mapping is a practice IT teams recognize.** Working on impacted systems, risks, mitigations, owners and follow-up cadences is these teams’ own language.
+3. **With hierarchical audiences, the power dynamic has to be designed.** The opinion of the most senior person can dominate the conversation even without meaning to (the HiPPO effect).
 
 <figure class="artifact" aria-labelledby="t2-t">
 {% include artifact-head.html id="t2" kind="reconstruction" title="Technical assessment and working session: what each one answers" question="How do you set the new session apart from the assessment the audience already valued?" %}
@@ -101,6 +121,7 @@ The desk research supported the hypothesis with three practitioner ideas:
 </div>
 <figcaption class="artifact__cap"><strong>What it enabled:</strong> presenting the session as a complement to the assessment, not a competitor. Reconstruction of the original comparison.</figcaption>
 </figure>
+
 </section>
 
 <section id="before-after" markdown="1">
@@ -189,33 +210,47 @@ To limit the weight of hierarchy and anticipate blockers, the session combined b
 </section>
 
 <section id="outputs" markdown="1">
-## Outputs and agreements
+## Proposed methodological design
 
-If teams left with nothing concrete, it would confirm the idea that it was a waste of time. The redesign defined operational outputs and minimum agreements to move forward:
+The reworked session had to let each area identify its responsibilities, constraints and information needs before moving toward collective agreements.
+
+The expected result was a shared record of dependencies, implementation conditions and next steps, instead of an abstract conversation about alignment. The outputs defined were:
 
 - impact and dependency matrix;
 - risks per initiative;
 - readiness traffic light;
 - owners and actions;
-- technical topics routed to dedicated sessions;
+- technical topics routed to specific forums;
 - follow-up cadence.
 
-I also proposed that the **internal sponsor** open and close the session without taking it over, so the space had the backing of the organization as well as the consultancy.
+I also proposed that the **internal sponsor** open and close the session, without monopolizing it, so that the space was backed by the organization as well as the consultancy.
+
 </section>
 
 <section id="results" markdown="1">
-## Results and status
+## Outcome
+
+A methodological and communication proposal was developed, adapted to the technical audience and framed around operational results.
+
+The available documentation supports the diagnosis and the redesign of the proposal. Its effect on participation, adoption or later execution requires validation.
 
 <ul class="outcomes">
-<li>{% include status.html type="observed" %}<p>Diagnosis: the gap was in the purpose, each area's expected role and the output, not in an unwillingness to collaborate.</p></li>
+<li>{% include status.html type="research" %}<p>Diagnosis: the gap was in the purpose, each area's expected role and the output, not in an unwillingness to collaborate.</p></li>
 <li>{% include status.html type="delivered" %}<p>Language translation matrix, reframe, prompts and activities by area, cross-impact matrix and a proposal for readiness, owners and follow-up.</p></li>
-<li>{% include status.html type="hypothesis" %}<p>A session with operational language and tangible outputs reduces blockers and rework between areas.</p></li>
-<li>{% include status.html type="pending" %}<p>There are no measurements from implementing the redesigned session.</p></li>
 </ul>
+<h3 class="next-steps">What remains to be validated</h3>
+<ul>
+<li>Hypothesis: a session with operational language and tangible outputs reduces blockers and rework between areas.</li>
+<li>There are no measurements from implementing the redesigned session.</li>
+</ul>
+
 </section>
 
 <section id="reflection" markdown="1">
-## Limitations and reflection
+## Professional reflection
 
-The diagnosis relied on the experience of one session and on practitioner sources, not on interviews with the audience. With more time, I would have validated the new framing with two or three technical leads before the session.
+For me, a methodology is worth as much as its ability to respond to a problem and be understood by the people who need to take part. Adapting language, formats and expected outcomes is a central part of designing a collaborative experience.
+
+In this case, the contribution was to read a communication problem as an opportunity to revisit the design of the session. The diagnosis relied on one previous session and on practice sources; with more time, I would have validated the new framing with two or three technical leads beforehand.
+
 </section>
